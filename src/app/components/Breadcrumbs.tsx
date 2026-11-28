@@ -10,10 +10,5 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
       item: item.href.startsWith("http") ? item.href : `${site}${item.href}`,
     })),
   };
-  return <>
-    <nav aria-label="Breadcrumb" style={{fontSize:".85rem",marginBottom:20,color:"var(--muted)"}}>
-      {items.map((item,index)=><span key={item.href}>{index>0?" / ":""}{index===items.length-1?<span aria-current="page">{item.label}</span>:<Link href={item.href}>{item.label}</Link>}</span>)}
-    </nav>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structuredData)}}/>
-  </>;
+  return <><nav className="site-breadcrumbs" aria-label="Breadcrumb"><ol>{items.map((item,index)=><li key={item.href}>{index===items.length-1?<span aria-current="page">{item.label}</span>:<Link href={item.href}>{item.label}</Link>}</li>)}</ol></nav><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} /></>;
 }
