@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
-export const metadata = { title: "Privacy & Data | PLAY IT FORWARD", description: "Privacy information for the PLAY IT FORWARD project website." };
+export const metadata = { alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/privacy/" }, title: "Privacy & Data | PLAY IT FORWARD", description: "Privacy information for the PLAY IT FORWARD project website." };
 
 export default function PrivacyPage() {
   return <main className="experience-page">

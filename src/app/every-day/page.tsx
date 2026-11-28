@@ -3,6 +3,12 @@ import ThreadsEmbed from "./ThreadsEmbed";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
+export const metadata = {
+  title: "Every Day",
+  description: "Explore music-led fan adventures, creative pilots and production pathways.",
+  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/every-day/" },
+};
+
 export default function EveryDayPage() {
   return <main className="experience-page">
     <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Play It Forward pathways"><Link href="/adventure/">Build an Adventure</Link><Link href="/route/">Tour Map</Link><Link href="#fans">Ink adventures</Link><Link href="#pilots">Music pilots</Link><Link href="#makers">Production</Link><Link href="/">Home</Link></nav></header>

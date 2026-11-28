@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "FILTHY YUCK! — Not a Slave to the Machine | Play It Forward",
-  description: "An interactive, human-led story prototype about creative agency, tools, source IP, and choosing what to make.",
+  title: "FILTHY YUCK!",
+  description: "Explore the NOT A TOY music-led fan adventure.",
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/filthy-yuck/" },
 };
 
-export default function FilthyYuckLayout({ children }: { children: React.ReactNode }) {
+export default function Layout({ children }: { children: ReactNode }) {
   return children;
 }
