@@ -39,7 +39,7 @@ export default function AdventurePage() {
       <h2>What’s your story?</h2>
       <p>NOT A TOY made “DOOMSDAY HOLIDAY.” Bardo Novotny heard it and made <a href="https://soundcloud.com/bardotheunicorn/doomsday-holiday-bardo-remix">his own remix</a>. Follow his credits and you can hear <a href="https://soundcloud.com/bardotheunicorn/bardo-live-at-skydeck">his Nashville set opening for Whethan</a>. Another path leads from the collective’s music to <a href="https://bransonhoog.com/">Branson Hoog’s tattoo work</a>.</p>
       <p>What did the music move you to do? Keep the story for yourself, or build an archive entry for something you made. In the proposed Mayhem virtual hackathon, one person tries the instructions, another documents the rough spots, and the next creator learns from their handoff.</p>
-      <a className="button secondary" href="https://loptrlab.com/mayhem/#archive-handoff">Explore the free Mayhem handoff</a>
+      <a className="button secondary" href="https://loptrlab.com/mayhem/#participate">Explore the free Mayhem handoff</a>
       <details>
         <summary>Could we use this cut in a trailer?</summary>
         <p>Imagine two editors place the same studio-owned cue on opposite sides of a decision. One cut sounds like a warning. The other sounds like regret. Which story would you tell a listener first?</p>
