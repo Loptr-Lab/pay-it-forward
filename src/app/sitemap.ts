@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 const base = "https://loptr-lab.github.io/pay-it-forward";
+// /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
  {url:base+"/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:1},
