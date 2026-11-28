@@ -43,6 +43,14 @@ export function PostShowLinks() {
       <li><strong>Stay connected.</strong> <a href="https://discord.com/invite/TfAFU9rhNn">Join Toys Aren&apos;t Us on Discord</a> or <a href="https://www.bandsintown.com/a/15507516-not-a-toy">follow NOT A TOY on Bandsintown.</a></li>
       <li><strong>Bring the music to your city.</strong> Use the Request a Show / Play My City option on the Bandsintown artist profile when available. Requests are not bookings or ticket commitments.</li>
     </ol>
+    <section className="quest-prompt" aria-labelledby="mood-local-events">
+      <p className="eyebrow">MUSIC DISCOVERY · EXTERNAL RESOURCE</p>
+      <h4 id="mood-local-events">THE TOUR ENDS. THE MUSIC DOESN&apos;T.</h4>
+      <p><strong>MOOD — Music of Our Desire</strong></p>
+      <p>Explore concerts, club nights and festivals by city. Discover local artists and venues, reconnect with the people you met at the concert, and support your local music scene.</p>
+      <a className="text-link" href="https://events.musicofourdesire.com/">EXPLORE EVENTS BY CITY ↗</a>
+      <p className="route-note">Independent resource; no affiliation implied. Coverage varies by city. Confirm prices, access requirements and event details with the organizer before making plans. MOOD manages its own privacy, cookie choices and ticketing.</p>
+    </section>
     <p className="route-note">Independent fan participation. No purchase required. Share only material you have permission to publish. No artist endorsement is implied.</p>
   </article>;
 }
