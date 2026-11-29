@@ -6,6 +6,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const pageUrl = `${site}/music/learn-a-cover/`;
 const renVideoSrc = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment.mp4`;
+const renVideoPoster = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment-poster.jpg`;
 const tutorialUrl = "https://www.youtube.com/watch?v=pZRI3tRsNOk";
 const arrangementUrl = "https://whop.com/don-midi/prod_vrqRU0K4A2zFj/";
 const synthesiaUrl = "https://synthesiagame.com/";
@@ -49,7 +50,7 @@ export default function LearnACoverPage() {
           <p className="music-story-intro">You do not need to be an expert before you begin. A short clip of Ren working through a difficult piece offers a simple encouragement: musicians learn by listening, trying, and figuring things out too. This is our reading of the moment, not a formal Ren lesson or an endorsement of PLAY IT FORWARD.</p>
         </div>
         <figure className="music-cover-hero-video">
-          <video controls playsInline preload="metadata" aria-label="Ren works through a challenging guitar piece">
+          <video controls playsInline preload="metadata" poster={renVideoPoster} aria-label="Ren works through a challenging guitar piece">
             <source src={renVideoSrc} type="video/mp4" />
             Your browser does not support embedded video. <a href={renVideoSrc}>Open the clip</a>.
           </video>
