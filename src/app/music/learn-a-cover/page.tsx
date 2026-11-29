@@ -30,14 +30,14 @@ export default function LearnACoverPage() {
       <Link href="/" className="wordmark">PIF<span>✳</span></Link>
       <nav aria-label="Visitor pathways">
         <Link href="/adventure/">Fan adventure</Link>
-        <Link href="/music/devour/">Music discovery</Link>
+        <Link href="/#next-track">Music discovery</Link>
         <Link href="/route/">Tour map</Link>
       </nav>
     </header>
 
     <Breadcrumbs items={[
       { label: "Home", href: "/" },
-      { label: "Music Discovery", href: "/music/devour/" },
+      { label: "Music Discovery", href: "/#next-track" },
       { label: "Learn a Cover", href: pageUrl },
     ]} />
 
