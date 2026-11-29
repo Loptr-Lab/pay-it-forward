@@ -374,3 +374,12 @@
 .radio-discovery-row .route-cards{grid-template-columns:minmax(0,1fr)}
 .radio-discovery-row .hero-actions{flex-wrap:wrap}
 @media(max-width:700px){.radio-discovery-row{grid-template-columns:minmax(0,1fr);padding:32px 6vw 48px;gap:40px}}
+
+
+/* Learn-a-cover hero: the supplied portrait clip sits at the upper right on wide screens. */
+.music-cover-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,340px);gap:clamp(24px,4vw,56px);align-items:start}
+.music-cover-hero-copy{max-width:70ch}
+.music-cover-hero-video{width:100%;max-width:340px;margin:0;justify-self:end}
+.music-cover-hero-video video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#000;border:1px solid var(--line)}
+.music-cover-hero-video figcaption{margin-top:10px;color:var(--muted);font-size:.8rem;line-height:1.5}
+@media(max-width:720px){.music-cover-hero{grid-template-columns:minmax(0,1fr)}.music-cover-hero-video{grid-row:1;max-width:220px;justify-self:end}.music-cover-hero-copy{grid-row:2}}

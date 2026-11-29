@@ -5,6 +5,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const pageUrl = `${site}/music/learn-a-cover/`;
+const renVideoSrc = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment.mp4`;
 const tutorialUrl = "https://www.youtube.com/watch?v=pZRI3tRsNOk";
 const arrangementUrl = "https://whop.com/don-midi/prod_vrqRU0K4A2zFj/";
 const synthesiaUrl = "https://synthesiagame.com/";
@@ -40,11 +41,20 @@ export default function LearnACoverPage() {
     ]} />
 
     <article>
-      <header className="music-story-hero">
-        <p className="eyebrow">PLAY IT FORWARD · LEARN A COVER</p>
-        <h1>SIT WITH IT.<br/><em>WORK IT OUT.</em></h1>
-        <p className="experience-lede">Choose a song that means something to you. Learn one piece at a time. When you are ready, make the cover yours.</p>
-        <p className="music-story-intro">You do not need to be an expert before you begin. A short clip shared for this page shows Ren pausing with his guitar to work through a difficult piece. That moment offers a simple encouragement: musicians learn by listening, trying, and figuring things out too. This is our reading of the moment, not a formal Ren lesson or an endorsement of PLAY IT FORWARD.</p>
+      <header className="music-story-hero music-cover-hero">
+        <div className="music-cover-hero-copy">
+          <p className="eyebrow">PLAY IT FORWARD · LEARN A COVER</p>
+          <h1>SIT WITH IT.<br/><em>WORK IT OUT.</em></h1>
+          <p className="experience-lede">Choose a song that means something to you. Learn one piece at a time. When you are ready, make the cover yours.</p>
+          <p className="music-story-intro">You do not need to be an expert before you begin. A short clip of Ren working through a difficult piece offers a simple encouragement: musicians learn by listening, trying, and figuring things out too. This is our reading of the moment, not a formal Ren lesson or an endorsement of PLAY IT FORWARD.</p>
+        </div>
+        <figure className="music-cover-hero-video">
+          <video controls playsInline preload="metadata" aria-label="Ren works through a challenging guitar piece">
+            <source src={renVideoSrc} type="video/mp4" />
+            Your browser does not support embedded video. <a href={renVideoSrc}>Open the clip</a>.
+          </video>
+          <figcaption>“Had to sit down and figure this one out.” A brief line from the clip shared for this page. The encouragement is our interpretation; no endorsement is implied.</figcaption>
+        </figure>
       </header>
 
       <section className="music-story-editorial" aria-labelledby="community-title">
