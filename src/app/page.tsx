@@ -28,6 +28,7 @@ export default function Home() {
             <Link className="button primary" href="/every-day/#fans">PLAY A STORY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/route/">EXPLORE THE TOUR <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/music/devour/">LISTEN &amp; DISCOVER</Link>
+            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link>
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
