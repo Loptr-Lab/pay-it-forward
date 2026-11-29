@@ -1,0 +1,118 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Breadcrumbs from "../../components/Breadcrumbs";
+import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
+
+const site = "https://loptr-lab.github.io/pay-it-forward";
+const pageUrl = `${site}/music/learn-a-cover/`;
+const renVideoSrc = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment.mp4`;
+const renVideoPoster = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment-poster.jpg`;
+const tutorialUrl = "https://www.youtube.com/watch?v=pZRI3tRsNOk";
+const arrangementUrl = "https://whop.com/don-midi/prod_vrqRU0K4A2zFj/";
+const synthesiaUrl = "https://synthesiagame.com/";
+const synthesiaImportGuide = "https://www.synthesiagame.com/support/guide/addSongs";
+
+export const metadata: Metadata = {
+  title: "Learn a Cover at Your Own Pace | PLAY IT FORWARD",
+  description: "A beginner-friendly path from loving a song to learning a cover with Synthesia, authorized sheet music or MIDI, and room to make the performance your own.",
+  alternates: { canonical: pageUrl },
+  openGraph: {
+    title: "Learn a Cover at Your Own Pace",
+    description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
+    url: pageUrl,
+    type: "article",
+  },
+};
+
+export default function LearnACoverPage() {
+  return <main className="experience-page music-story-page">
+    <header className="experience-nav">
+      <Link href="/" className="wordmark">PIF<span>✳</span></Link>
+      <nav aria-label="Visitor pathways">
+        <Link href="/adventure/">Fan adventure</Link>
+        <Link href="/music/devour/">Music discovery</Link>
+        <Link href="/route/">Tour map</Link>
+      </nav>
+    </header>
+
+    <Breadcrumbs items={[
+      { label: "Home", href: "/" },
+      { label: "Music Discovery", href: "/music/devour/" },
+      { label: "Learn a Cover", href: pageUrl },
+    ]} />
+
+    <article>
+      <header className="music-story-hero music-cover-hero">
+        <div className="music-cover-hero-copy">
+          <p className="eyebrow">PLAY IT FORWARD · LEARN A COVER</p>
+          <h1>SIT WITH IT.<br/><em>WORK IT OUT.</em></h1>
+          <p className="experience-lede">Choose a song that means something to you. Learn one piece at a time. When you are ready, make the cover yours.</p>
+          <p className="music-story-intro">You do not need to be an expert before you begin. A short clip of Ren working through a difficult piece offers a simple encouragement: musicians learn by listening, trying, and figuring things out too. This is our reading of the moment, not a formal Ren lesson or an endorsement of PLAY IT FORWARD.</p>
+        </div>
+        <figure className="music-cover-hero-video">
+          <video controls playsInline preload="metadata" poster={renVideoPoster} aria-label="Ren works through a challenging guitar piece">
+            <source src={renVideoSrc} type="video/mp4" />
+            Your browser does not support embedded video. <a href={renVideoSrc}>Open the clip</a>.
+          </video>
+          <figcaption>“Had to sit down and figure this one out.” A brief line from the clip shared for this page. The encouragement is our interpretation; no endorsement is implied.</figcaption>
+        </figure>
+      </header>
+
+      <section className="music-story-editorial" aria-labelledby="community-title">
+        <p className="eyebrow">A COMMUNITY QUESTION · A PRACTICAL RESPONSE</p>
+        <h2 id="community-title">START WITH<br/><em>WHAT MOVES YOU.</em></h2>
+        <p>A recent discussion in <a href="https://www.reddit.com/r/ren/" target="_blank" rel="noreferrer">r/ren</a> asked how to approach vocal covers as a way to appreciate Ren’s music. One community reply suggested choosing a song with personal meaning and making it your own. That conversation is a qualitative sign of interest in cover guidance, not a measure of audience size or buying demand.</p>
+        <p>So this page keeps the first step open: sing, play, follow a visualizer, or simply learn how the parts fit together. You can keep practicing privately; sharing is optional.</p>
+        <blockquote>“Had to sit down and figure this one out.”</blockquote>
+        <p className="music-story-caption">A brief line from the clip shared for this page. The encouragement here is our interpretation of that moment.</p>
+      </section>
+
+      <section className="music-story-video" aria-labelledby="tutorial-title">
+        <p className="eyebrow">A WORKING EXAMPLE · NOT A SPOKEN APP TUTORIAL</p>
+        <h2 id="tutorial-title">DOOMSDAY HOLIDAY<br/><em>IN THE FALLING NOTES.</em></h2>
+        <p>The Don Midi video turns “DOOMSDAY HOLIDAY” by NOT A TOY into a piano cover and karaoke-style visualizer. The falling bars show note timing and duration; the keyboard labels make the notes easier to follow. A C♯ minor loop anchors much of the arrangement while the melody and energy change between sections.</p>
+        <div className="music-video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/pZRI3tRsNOk" title="DOOMSDAY HOLIDAY by NOT A TOY — Don Midi piano cover, karaoke and visualizer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+        </div>
+        <p className="music-story-caption">Watch the original on YouTube: <a href={tutorialUrl} target="_blank" rel="noreferrer">DOOMSDAY HOLIDAY — NOT A TOY piano cover and visualizer ↗</a></p>
+      </section>
+
+      <section className="music-story-editorial" aria-labelledby="practice-title">
+        <p className="eyebrow">A SELF-PACED PRACTICE ROUTE</p>
+        <h2 id="practice-title">ONE PART.<br/><em>THEN THE NEXT.</em></h2>
+        <div className="music-story-themes">
+          <section><h3>01 · LISTEN FIRST</h3><p>Choose a section you connect with. Notice the repeated pulse, the bass or chord pattern, and the melody. You can start with the chorus or any passage that feels manageable.</p></section>
+          <section><h3>02 · GET A PLAYABLE ARRANGEMENT</h3><p>The Don Midi listing offers a printable score, editable MusicXML, and a multi-track MIDI with piano, vocal melody, and harmony. The files are sold by the arranger; PLAY IT FORWARD does not host them.</p></section>
+          <section><h3>03 · OPEN IT IN SYNTHESIA</h3><p>Synthesia can use MIDI and MusicXML files. Import the file you obtained, then check how its parts are organized. If the piano hands are combined, Synthesia has a hand-splitting guide.</p></section>
+          <section><h3>04 · PRACTICE YOUR WAY</h3><p>Slow the passage, work on one hand or part at a time, and repeat a short section. Use the vocal melody track as a listening guide, then sing separately with the score’s synced lyrics if that helps.</p></section>
+        </div>
+        <p className="music-story-visual-note"><strong>Make room for your version.</strong> A cover can keep the original mood or change the voice, tempo, instrumentation, or arrangement. Give credit to the song’s creators and the arranger, and check the sharing platform’s rules before you publish a performance.</p>
+        <div className="music-story-links">
+          <a href={arrangementUrl} target="_blank" rel="noreferrer">VIEW DON MIDI’S ARRANGEMENT ↗</a>
+          <a href={synthesiaUrl} target="_blank" rel="noreferrer">SYNTHESIA · OFFICIAL SITE ↗</a>
+          <a href={synthesiaImportGuide} target="_blank" rel="noreferrer">SYNTHESIA · ADDING SONGS GUIDE ↗</a>
+        </div>
+        <p className="music-story-caption">Buying an arrangement is optional. If you choose this one, your purchase goes through the creator’s listing. Product details and availability can change.</p>
+      </section>
+
+      <section className="music-story-collab" aria-labelledby="pathways-title">
+        <p className="eyebrow">A DIFFERENT LEARNING PATH</p>
+        <h2 id="pathways-title">FROM FAN<br/><em>TO COVER.</em></h2>
+        <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. This PLAY IT FORWARD page serves a different starting point: a fan chooses a meaningful song, uses a practice tool or karaoke guide, and develops a personal cover. It does not claim to teach Ren’s method or reproduce a Tarantula lesson.</p>
+        <div className="music-story-themes">
+          <section><h3>LEARN</h3><p>Break a song into parts you can practice at your own pace.</p></section>
+          <section><h3>MAKE</h3><p>Try a voice, instrument, or interpretation that feels like yours.</p></section>
+          <section><h3>SHARE</h3><p>Invite covers and learning notes at any stage, without requiring a polished performance or public post.</p></section>
+          <section><h3>PASS IT ON</h3><p>Link back to the original artist and the arrangement creator so each cover can introduce someone else to the music.</p></section>
+        </div>
+        <p className="music-story-visual-note">Cover education can help fans gather around a song and can create discovery for artists and arrangers. This is a community-building idea, not a promise of audience growth or income.</p>
+        <div className="music-story-links">
+          <Link href="/music/devour/">EXPLORE MORE MUSIC STORIES ↗</Link>
+          <Link href="/adventure/">BUILD A FAN ADVENTURE ↗</Link>
+          <a href="https://www.youtube.com/@NOTATOY" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
+        </div>
+      </section>
+    </article>
+    <SiteDirectoryFooter />
+  </main>;
+}
