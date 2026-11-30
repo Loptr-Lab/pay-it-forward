@@ -109,7 +109,7 @@ export default function LearnACoverPage() {
         <div className="music-story-links">
           <Link href="/music/devour/">EXPLORE MORE MUSIC STORIES ↗</Link>
           <Link href="/adventure/">BUILD A FAN ADVENTURE ↗</Link>
-          <a href="https://www.youtube.com/@NOTATOY" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
+          <a href="https://youtube.com/@notatoyofficial" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
         </div>
       </section>
     </article>
