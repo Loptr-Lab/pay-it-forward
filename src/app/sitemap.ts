@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/every-day/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/field-notes/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.7},
+ {url:base+"/field-notes/who-defines-victory/",lastModified:new Date("2026-12-01"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/there-can-be-more-than-one/",lastModified:new Date("2026-11-28"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/the-art-of-staying-independent/",lastModified:new Date("2026-11-27"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/when-the-pass-is-the-clue/",lastModified:new Date("2026-11-26"),changeFrequency:"monthly",priority:.7},
