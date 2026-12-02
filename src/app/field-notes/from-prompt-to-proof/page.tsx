@@ -43,6 +43,7 @@ export default function Page() {
         <li><strong>The invitation:</strong> What is one clear, optional action a person can take without buying something or giving away their work?</li>
         <li><strong>The small experiment:</strong> What can I make in two weeks with a time and money limit I can afford?</li>
         <li><strong>Access and rights:</strong> What captions, readable visuals, permissions, credits, or alternatives will people need?</li>
+        <li><strong>Career and audience care:</strong> What routines and rest boundaries support my own wellbeing, and what human resources will I share when an audience member needs more support than I can provide?</li>
         <li><strong>The evidence:</strong> What will tell me whether this helped—time spent, revisions, cost, audience responses, meaningful connections, or something else?</li>
         <li><strong>The boundary:</strong> What am I not willing to sacrifice—ownership, rest, privacy, accessibility, or creative control?</li>
       </ul>
