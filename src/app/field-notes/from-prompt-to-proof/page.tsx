@@ -6,7 +6,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "From Prompt to Proof";
 const path = "/field-notes/from-prompt-to-proof/";
 const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
-const description = "A small, measurable AI-video pilot can turn a creator-tool promise into a useful lesson in accessible production and human judgment.";
+const description = "A practical 2027 plan for artists to test creator tools, invite meaningful participation, and build a sustainable Play It Forward practice.";
 
 export const metadata: Metadata = {
   title: title + " | PLAY IT FORWARD",
@@ -22,34 +22,50 @@ export default function Page() {
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]}/>
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 019 · 2 DECEMBER 2026</p>
       <h1 className="editorial-title-wide">FROM PROMPT<br/><em>TO PROOF.</em></h1>
-      <p className="editorial-lede-fluid">A creative tool earns a place in the process when we can show what it helped make, what still needed human judgment, and what another creator can learn from the attempt.</p>
+      <p className="editorial-lede-fluid">Start 2027 with a plan you can play forward: make something, invite people in, learn from the result, and keep the work sustainable.</p>
 
-      <p>I first noticed OiiOii in a video ad while watching <a href="https://youtu.be/9xmsVxev6FE">a YouTube video</a>. I could not retrieve that same ad playback afterward. The Google Ads Transparency Center listing and the ad thumbnail I saved identify the pitch: “Make Kids AI Music Videos,” with consistent characters and synced scenes. The listing names HOGI. AI HK LIMITED as the advertiser and Sinointeractive Digital Marketing Co., Ltd. as the funder. That record identifies the ad; it does not verify the product’s performance.</p>
+      <p>I first noticed OiiOii in a video ad while watching <a href="https://youtu.be/9xmsVxev6FE" target="_blank" rel="noreferrer">a YouTube video</a>. I could not retrieve that same ad playback afterward. The <a href="https://adstransparency.google.com/advertiser/AR04147301587309559809/creative/CR16219429464851873793?region=US" target="_blank" rel="noreferrer">Google Ads Transparency Center record</a> and the thumbnail I saved identify the pitch: “Make Kids AI Music Videos,” with consistent characters and synced scenes. The listing names HOGI. AI HK LIMITED as the advertiser and Sinointeractive Digital Marketing Co., Ltd. as the funder. That record documents the ad; it does not verify the product’s performance.</p>
 
-      <p>OiiOii’s own creator page describes a recurring short-video workflow built around character design, a script with a hook and payoff, music, and scene editing. Those are useful claims to test. They are not yet our results. The ad uses a children’s music-video example; our pilot should use original Loptr Lab material and should not copy its characters or creative.</p>
+      <h2>What the product pages say—and what we need to test</h2>
+      <p>The <a href="https://creatorstoolbox.com/products/oiioii" target="_blank" rel="noreferrer">Creator’s Toolbox listing</a> describes OiiOii as an AI animation team that handles a production pipeline. It labels pricing “Free,” while its FAQ says “free to try”; the directory also notes that prices and availability can change. Artists should check OiiOii’s own current plans, limits, export options, and terms before relying on it.</p>
+      <p>OiiOii’s <a href="https://www.oiioii.ai/blog" target="_blank" rel="noreferrer">blog</a> describes a five-step workflow: shape the story, establish recurring characters, define scenes, generate animation, then add music and edit. Its education guide offers a useful principle: AI should support the production layer while the creator still decides what the lesson or story means. These are the company’s descriptions of its own product, not independent performance findings.</p>
+      <p>The ad’s children’s music-video example is a prompt for testing a workflow, not a template to copy. Our demonstration should use original Loptr Lab material, with the creator choosing the story, character, music, and final edit.</p>
 
-      <h2>The next step in my creative practice</h2>
-      <p>My earlier experiments asked what AI could help generate and how a human coach could keep the work connected to a person’s intention. The work has since widened into stories, interactive systems, and tools designed around agency and access. This next experiment asks a different question: can a creator tool make one small production workflow easier to repeat without taking creative control away from the creator?</p>
-      <p><strong>Human-Centered Creative Systems Architect</strong> is one useful description of that work—not a credential, but a plain-language title for connecting creative intent, accessible tools, and systems other people can inspect and learn from.</p>
+      <h2>Gods of Mayhem introduces Play It Forward</h2>
+      <p>Through <em>Gods of Mayhem</em>, I’m introducing Play It Forward as a way to carry music discovery into participation: a fan can listen, explore a story or a city, and choose whether to take part. The initiative is independent; no artist partnership or endorsement is implied.</p>
+      <p>A company and its tools should serve the people doing the creative work. A bigger output count is not automatically progress. The useful question is whether an artist can keep their agency, reach people who care, and sustain the effort without turning every week into a content treadmill.</p>
 
-      <h2>A small TikTok pilot</h2>
+      <h2>Build your own Play It Forward plan for 2027</h2>
+      <p>Start with one project and one season. Write down your answers before choosing a platform or paying for a tool:</p>
+      <ul>
+        <li><strong>The work:</strong> Which song, story, show, or creative world do I want to move forward?</li>
+        <li><strong>The people:</strong> Who might value it, and what do I know about how they want to participate?</li>
+        <li><strong>The invitation:</strong> What is one clear, optional action a person can take without buying something or giving away their work?</li>
+        <li><strong>The small experiment:</strong> What can I make in two weeks with a time and money limit I can afford?</li>
+        <li><strong>Access and rights:</strong> What captions, readable visuals, permissions, credits, or alternatives will people need?</li>
+        <li><strong>The evidence:</strong> What will tell me whether this helped—time spent, revisions, cost, audience responses, meaningful connections, or something else?</li>
+        <li><strong>The boundary:</strong> What am I not willing to sacrifice—ownership, rest, privacy, accessibility, or creative control?</li>
+      </ul>
+      <p>Then give the year a gentle rhythm. In the first quarter, choose the work and make a prototype. In the second, share it with a clear invitation and learn from responses. In the third, deepen one or two reciprocal connections—with artists, venues, or local communities—with consent and credit. In the fourth, publish what worked and what did not, thank contributors, review costs, and decide what deserves another year. Adjust the pace to your own capacity.</p>
+
+      <h2>A mini lesson: turn a product promise into a test</h2>
       <ol>
-        <li><strong>Choose one original idea.</strong> Use a short music-led moment or story from our own work. Write the intended audience, feeling, and one-sentence takeaway before opening the generator.</li>
-        <li><strong>Make a short, repeatable brief.</strong> Ask for a vertical clip with one recurring character, three connected scenes, a clear opening hook, and a specific musical cue. Keep the same brief for a baseline made with our existing workflow.</li>
-        <li><strong>Review the result as an editor.</strong> Check whether the character remains recognizably the same, scenes follow the story, edits meet the beat, and captions are readable with sound off. Note every correction we had to make.</li>
-        <li><strong>Record the work, not just the output.</strong> Save the prompt, version, export, active production time, revision count, tool cost or trial limit, and any rights or privacy questions we need answered.</li>
-        <li><strong>Publish only after human review.</strong> If the clip is ready, post it to the new Loptr Lab TikTok account and preserve the date and the performance measures TikTok actually makes available. Views alone will not show whether the workflow was accessible, repeatable, or worth using.</li>
+        <li><strong>Write the brief yourself.</strong> Choose one original idea, one intended audience, and one takeaway. Ask for a short vertical piece with one recurring character, three connected scenes, and a musical cue.</li>
+        <li><strong>Review before rendering.</strong> OiiOii’s blog recommends examining the storyboard and revising individual shots. Treat that as a workflow to investigate: does the tool let you correct what is wrong without starting over?</li>
+        <li><strong>Compare the result to your own baseline.</strong> Check character continuity, story clarity, beat alignment, caption readability with sound off, and how much human editing was still needed.</li>
+        <li><strong>Record the whole attempt.</strong> Keep the brief, draft, final export, production time, revision count, current cost or trial limit, and unresolved rights or privacy questions.</li>
+        <li><strong>Share only after human review.</strong> If ready, post the clip on the new Loptr Lab TikTok account and record the measures that account actually provides. Separate the creative result from platform reach; neither alone proves the tool is right for every artist.</li>
       </ol>
-      <p>We have not run or published this pilot yet. The account link and measured results belong in a later update once the account and first test are ready. That keeps a proposed experiment separate from evidence.</p>
+      <p>We have not run or published this pilot yet. The account link and measured results belong in a later update, after the first test. For now, OiiOii is a candidate tool for a focused experiment—not a required tool, an endorsement, or the plan itself.</p>
 
-      <h2>What this teaches</h2>
-      <p>The mini lesson is not “let AI make the video.” It is: name the creative task, turn a product promise into observable requirements, make a controlled sample, inspect the output, and decide what the tool did or did not improve. Character consistency and music synchronization are the ad’s claims; our checklist adds creator control, accessibility, time, revision effort, rights, and repeatability.</p>
-      <p>This is a good candidate for Loptr Lab training because it gives learners a real artifact to examine. They can compare the brief, draft, corrections, final clip, and evidence record. The lesson follows Loptr Lab’s training approach: start from the work, identify barriers and requirements, compare options, verify claims, and keep human judgment in the loop. OiiOii is a test candidate—not a required tool or an endorsement.</p>
-      <p><a href="https://www.oiioii.ai/use-cases/content-creators" target="_blank" rel="noreferrer">OiiOii’s content-creator use case ↗</a> · <a href="https://creatorstoolbox.com/products/oiioii" target="_blank" rel="noreferrer">Creator’s Toolbox listing ↗</a> · <a href="https://adstransparency.google.com/advertiser/AR04147301587309559809/creative/CR16219429464851873793?region=US" target="_blank" rel="noreferrer">Google Ads Transparency Center record ↗</a> · <a href="https://loptrlab.com/training/" target="_blank" rel="noreferrer">Start with your work: Loptr Lab training ↗</a></p>
+      <h2>My advice to artists starting 2027</h2>
+      <p>Begin with the work you want to make and the relationship you want to build. Keep your plan usable if a platform changes, a tool becomes expensive, or an algorithm stops showing your posts. Use AI where it removes a real production barrier; keep the decisions that define your voice with you. Build one small thing, invite people in without pressure, and document what the attempt teaches you.</p>
+      <p>This is also why the experiment can lead into <a href="https://loptrlab.com/training/" target="_blank" rel="noreferrer">Loptr Lab training</a>: learners can practice identifying the task, setting access requirements, comparing a tool with a familiar workflow, and checking claims against evidence. The aim is not to learn one product by heart. It is to learn how to choose tools without handing them the steering wheel.</p>
+      <p><a href="https://www.oiioii.ai/blog/how-to-create-animated-video-ai" target="_blank" rel="noreferrer">OiiOii: “How to Create an Animated Video with AI in 5 Steps” ↗</a> · <a href="https://www.oiioii.ai/blog/ai-educational-video-generator" target="_blank" rel="noreferrer">OiiOii: “AI Educational Video Generator” ↗</a> · <a href="https://www.oiioii.ai/blog" target="_blank" rel="noreferrer">OiiOii blog ↗</a> · <a href="https://creatorstoolbox.com/products/oiioii" target="_blank" rel="noreferrer">Creator’s Toolbox listing ↗</a></p>
 
       <h2>Evidence boundary</h2>
-      <p>The Google listing and screenshot document the ad’s visible headline and attribution. OiiOii’s pages document what the company and directory say the service does. Neither source establishes output quality, pricing beyond a trial, commercial-use permissions, or suitability for our workflow. Those remain open questions for the pilot. The ad appeared during a video according to my viewing experience; the placement itself could not be recovered on a later visit.</p>
-      <p className="editorial-muted">Independent field note. No endorsement, partnership, or affiliation with OiiOii, HOGI. AI HK LIMITED, or Sinointeractive Digital Marketing Co., Ltd. is implied.</p>
+      <p>The ad listing documents its visible headline and attribution. Creator’s Toolbox is a directory listing. The OiiOii blog is first-party product guidance. None of these sources independently establish output quality, ongoing free access, commercial-use permissions, or suitability for our workflow. Those remain questions for the pilot. The ad appeared during a video according to my viewing experience; that exact placement could not be recovered later.</p>
+      <p className="editorial-muted">Independent field note. No endorsement, partnership, or affiliation with OiiOii, HOGI. AI HK LIMITED, Sinointeractive Digital Marketing Co., Ltd., or the creators whose work may be shared through Play It Forward is implied.</p>
     </article>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
