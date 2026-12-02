@@ -1,7 +1,7 @@
 export const dynamic = "force-static";
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
-{"title":"From Prompt to Proof","path":"/field-notes/from-prompt-to-proof/","description":"A measurable AI-video pilot turns a creator-tool promise into a lesson in accessible production and human judgment.","pubDate":"Wed, 02 Dec 2026 12:12:00 GMT"},
+{"title":"From Prompt to Proof","path":"/field-notes/from-prompt-to-proof/","description":"A 2027 Play It Forward plan helps artists test creator tools, invite meaningful participation, and keep the work sustainable.","pubDate":"Wed, 02 Dec 2026 12:12:00 GMT"},
 {"title":"There Can Be More Than One","path":"/field-notes/there-can-be-more-than-one/","description":"Two initiatives, one shared name: what music fundraising reveals about competition, cooperation and the cost of putting people first.","pubDate":"Sat, 28 Nov 2026 17:00:00 GMT"},
 {title:"The Art of Staying Independent",path:"/field-notes/the-art-of-staying-independent/",description:"Complementary audiences, independent artist lifestyles and technical support.",pubDate:"Fri, 27 Nov 2026 16:00:00 GMT"},
 {title:"When the Pass Is the Clue",path:"/field-notes/when-the-pass-is-the-clue/",description:"What two Hunger Games passes taught me about making a souvenir that opens a story.",pubDate:"Thu, 26 Nov 2026 15:00:00 GMT"},
