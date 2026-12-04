@@ -34,11 +34,11 @@ export default function Home() {
         </div>
         <aside className="hero-sidecar" aria-label="Play It Forward trailer and Bandcamp Friday">
           <figure className="hero-trailer" id="trailer">
-            <video controls playsInline preload="none" width={1280} height={720} poster={`${trailerPath}.jpg`} aria-labelledby="hero-trailer-caption">
+            <video controls playsInline preload="none" width={1280} height={720} poster={`${trailerPath}.jpg?v=triptych`} aria-labelledby="hero-trailer-caption">
               <source src={`${trailerPath}.mp4`} type="video/mp4" />
               <a href={`${trailerPath}.mp4`}>Open the Play It Forward trailer</a>
             </video>
-            <figcaption id="hero-trailer-caption">Play It Forward trailer · Music by daddyslittlemortis</figcaption>
+            <figcaption id="hero-trailer-caption">Trailer · Music by daddyslittlemortis</figcaption>
           </figure>
           <BandcampFridayHero />
         </aside>
