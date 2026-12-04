@@ -385,3 +385,27 @@
 .music-cover-hero-video video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#000;border:1px solid var(--line)}
 .music-cover-hero-video figcaption{margin-top:10px;color:var(--muted);font-size:.8rem;line-height:1.5}
 @media(max-width:720px){.music-cover-hero{grid-template-columns:minmax(0,1fr)}.music-cover-hero-video{grid-row:1;max-width:220px;justify-self:end}.music-cover-hero-copy{grid-row:2}}
+
+.wolfs-gambit-wembley .route-card li + li {
+  margin-block-start: 0.65rem;
+}
+
+.wolfs-gambit-wembley .route-card ul {
+  padding-inline-start: 1.4rem;
+}
+
+.wembley-storyboard {
+  margin: 0;
+  align-self: start;
+}
+
+.wembley-storyboard img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wembley-storyboard figcaption {
+  margin-block-start: 0.6rem;
+  color: var(--muted);
+}
