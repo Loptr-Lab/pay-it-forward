@@ -2,7 +2,7 @@ import Link from "next/link";
 import BandcampFridayHero, { BandcampFridayEvent } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
-const heroPhotoSrc = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/not-a-toy-film.webp`;
+const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
 
 export default function Home() {
   return (
@@ -32,8 +32,14 @@ export default function Home() {
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
-        <aside className="hero-sidecar" aria-label="Featured NOT A TOY imagery and Bandcamp Friday">
-          <img className="hero-photo" src={heroPhotoSrc} alt="NOT A TOY portraits arranged in a dark film-strip collage" />
+        <aside className="hero-sidecar" aria-label="Play It Forward trailer and Bandcamp Friday">
+          <figure className="hero-trailer" id="trailer">
+            <video controls playsInline preload="none" width={1280} height={720} poster={`${trailerPath}.jpg`} aria-labelledby="hero-trailer-caption">
+              <source src={`${trailerPath}.mp4`} type="video/mp4" />
+              <a href={`${trailerPath}.mp4`}>Open the Play It Forward trailer</a>
+            </video>
+            <figcaption id="hero-trailer-caption">Play It Forward trailer · Music by daddyslittlemortis</figcaption>
+          </figure>
           <BandcampFridayHero />
         </aside>
       </section>
