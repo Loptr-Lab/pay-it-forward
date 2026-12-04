@@ -53,6 +53,8 @@ export default function DevourPage() {
         <p className="experience-lede">VOILÀ × NOT A TOY · THEATRICAL LYRIC FILM</p>
         <p className="music-story-release">RELEASED NOVEMBER 20, 2026</p>
         <p className="music-story-intro">Two artists, one shared release and a touring connection. DEVOUR illustrates how a collaboration can become a doorway into both artists&apos; worlds. This independent demonstration is for promoters, managers and DIY artists who want to turn existing creative work into lasting, reciprocal discovery.</p>
+        <div className="music-video-frame" id="film-title"><iframe src="https://www.youtube-nocookie.com/embed/QS9RtfARHBc" title="Devour — VOILÀ featuring NOT A TOY, official theatrical lyric film" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
+        <p className="music-story-caption">Watch on YouTube: <a href="https://www.youtube.com/watch?v=QS9RtfARHBc" target="_blank" rel="noreferrer">Devour — VOILÀ featuring NOT A TOY ↗</a></p>
       </header>
       <section className="music-story-editorial" aria-labelledby="growth-title">
         <p className="eyebrow">PLAY IT FORWARD · A PRACTICAL GROWTH EXAMPLE</p>
@@ -66,11 +68,6 @@ export default function DevourPage() {
         </div>
         <p className="music-story-visual-note">These are proposed organic growth practices, not a claim that either artist has adopted this workflow or that Play It Forward has produced measurable growth for them. The collaboration is the example; the implementation is independent.</p>
         <div className="music-story-links"><Link href="/route/">EXPLORE THE TOUR ↗</Link><Link href="/route/#post-show">AFTER THE SHOW ↗</Link></div>
-      </section>
-      <section className="music-story-video" aria-labelledby="film-title">
-        <h2 id="film-title">THE THEATRICAL LYRIC FILM</h2>
-        <div className="music-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/QS9RtfARHBc" title="Devour — VOILÀ featuring NOT A TOY, official theatrical lyric film" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
-        <p className="music-story-caption">Watch on YouTube: <a href="https://www.youtube.com/watch?v=QS9RtfARHBc" target="_blank" rel="noreferrer">Devour — VOILÀ featuring NOT A TOY ↗</a></p>
       </section>
       <section className="music-story-editorial">
         <p className="eyebrow">THE STORY · MYTH · VISUALS</p>
