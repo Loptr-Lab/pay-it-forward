@@ -4,7 +4,35 @@ import WembleyExperiment from "./WembleyExperiment";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
-export const metadata: Metadata = {title:"London — The Wolf's Gambit | Plan B",description:"Explore the Wolf’s Gambit Road to Wembley experiment, follow Ren’s official show updates, and revisit the archived London side quest.",alternates:{canonical:"https://loptr-lab.github.io/pay-it-forward/tour-resilience/london/"}};
+const pageUrl = "https://loptr-lab.github.io/pay-it-forward/tour-resilience/london/";
+const description = "Explore the Wolf’s Gambit Road to Wembley experiment, follow Ren’s official show updates, and revisit the archived London side quest.";
+const socialTitle = "The Wolf’s Gambit · Road to Wembley | PLAY IT FORWARD";
+const socialImage = {
+  url: "https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg",
+  width: 1536,
+  height: 1024,
+  alt: "Play It Forward’s illustrated trailer triptych",
+};
+
+export const metadata: Metadata = {
+  title: "London — The Wolf's Gambit | Plan B",
+  description,
+  alternates: { canonical: pageUrl },
+  openGraph: {
+    type: "website",
+    siteName: "PLAY IT FORWARD",
+    url: pageUrl,
+    title: socialTitle,
+    description,
+    images: [socialImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [{ url: socialImage.url, alt: socialImage.alt }],
+  },
+};
 const wolf="Wolf's Tavern, 195 Evelyn Street, London SE8 5RE, UK";
 const yard="Deptford Market Yard, Deptford High Street, London SE8 4BX, UK";
 const venue="O2 Shepherd's Bush Empire, Shepherd's Bush Green, London W12 8TT, UK";
