@@ -37,7 +37,7 @@ export default function PilotPage() {
       <p className="eyebrow">50 Ways to Leave Another · Play It Forward pilot</p>
       <h1>The Exit Is Still Free</h1>
       <p className="experience-lede">Start with the narrator’s field notes. Follow the key to Room #5. Decide when to leave.</p>
-      <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. Play the full route here, or use the <Link href="/tour-resilience/london/">London side quest</Link> to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
+      <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. The illustrated clue is equally available to anyone who cannot book Room #5 or enter the private garden. Play the full route here, or use the <Link href="/tour-resilience/london/">London side quest</Link> to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
     </section>
     <Pilot start={start} scenes={scenes} />
     <section className="fy-story-wrap" aria-label="Optional references">
@@ -56,7 +56,7 @@ export default function PilotPage() {
         <ul><li><a href="https://www.youtube.com/@RenMakesMusic">Ren’s official channel</a></li><li><a href="https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps">Atlas Obscura — branching story maps</a></li></ul>
       </details>
       <details><summary>Story map (contains spoilers)</summary>
-        <p>Room #5 → Secret Garden → original Obsidian junction and ending, OVO junction, or optional Yellow Door. The Yellow Door opens a separate story in a new tab, with return or exit choices here.</p>
+        <p>Narrator’s Room #5 account OR PIXIE’s portable clue → Secret Garden → original Obsidian junction and ending, OVO junction, or optional Yellow Door. Both entries contain the same information. The Yellow Door opens a separate story in a new tab, with return or exit choices here.</p>
         <p>OVO junction ↔ three tavern records. The festival false lead reconnects to all three. The arena record leads to the cipher or back to the festival. Solving the cipher reveals the Veiled Dominion teaser; leaving without solving reaches the same free exit. Every scene has a path to an ending. This is a narrative map, not a travel route.</p>
       </details>
     </section>
