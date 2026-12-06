@@ -57,7 +57,7 @@ export default function PilotPage() {
       </details>
       <details><summary>Story map (contains spoilers)</summary>
         <p>Room #5 account or PIXIE’s portable clue → Secret Garden; or miss the discovery and choose another adventure. The garden leads to three independent destinations: Obsidian Realm closes at DUET; the Yellow Door leads to Sick Sick Soul, optional free Patreon membership, and the concert announcement; OVO leads to the Wembley mystery.</p>
-        <p>OVO junction ↔ three tavern records. The festival false lead reconnects to all three. The arena record leads to the cipher or back to the festival. Solving the cipher reveals the Unclaimed Crown resolution: both characters choose freedom from vengeance. Leaving without solving is a distinct ending; choosing another music adventure preserves the original NOT A TOY/FILTHY YUCK! route. Every scene has a path to an ending. The concert and membership are optional; this is a narrative map, not a travel route.</p>
+        <p>OVO junction ↔ three tavern records. The festival false lead reconnects to all three. The arena record leads to the cipher or back to the festival. Solving the cipher reveals two Unclaimed Crown resolutions: Violet willingly surrenders to her companion, or they reject the crown together. In both endings they walk away together, free from the spirit’s vengeance. Leaving without solving is a distinct ending; choosing another music adventure preserves the original NOT A TOY/FILTHY YUCK! route. Every scene has a path to an ending. The concert and membership are optional; this is a narrative map, not a travel route.</p>
       </details>
     </section>
   </main>;
