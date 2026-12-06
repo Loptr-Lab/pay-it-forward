@@ -19,7 +19,6 @@ export const tourStops: TourStop[] = [
   { region: "EUROPE", city: "Berlin", country: "Germany", date: "DEC 7, 2026", venue: "ASTRA Kulturhaus", area: "Friedrichshain" },
   { region: "EUROPE", city: "Hamburg", country: "Germany", date: "DEC 8, 2026", venue: "Fabrik", area: "Altona" },
   { region: "EUROPE", city: "Utrecht", country: "Netherlands", date: "DEC 9, 2026", venue: "TivoliVredenburg", area: "Utrecht Centraal / city centre" },
-  { region: "EUROPE", city: "Hamburg", country: "Germany", date: "DEC 10, 2026", venue: "Fabrik", area: "Altona" },
   { region: "NORTH AMERICA", city: "Los Angeles", country: "USA", date: "JAN 29, 2027", venue: "Moroccan Lounge", area: "Arts District" },
   { region: "NORTH AMERICA", city: "Denver", country: "USA", date: "FEB 13, 2027", venue: "Globe Hall", area: "Globeville" },
 ];
