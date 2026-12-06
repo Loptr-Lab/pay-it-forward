@@ -163,12 +163,18 @@ Four lines appear on a fictional card: Evidence is not ownership. X marks a choi
 Veiled Dominion · The unclaimed crown
 A checkerboard floor stretches beneath a crown of fire. Violet feels the spirit of vengeance stir within her. Her companion reaches for her, offering freedom from the burden they have both carried. She can answer him or step away. The crown remains untouched.
 * [Surrender to his embrace and leave together.] -> crown_end
+* [Reject the crown together.] -> crown_rejected
 * [Revisit the earlier receipts.] -> wembley_junction
 * [Leave the mystery without choosing.] -> wembley_exit
 
 === crown_end ===
 The Unclaimed Crown · Resolution
 Violet lets herself fall into his arms. She surrenders to him willingly, not to the vengeance within her. He receives her without demanding the crown. Together they turn their backs on the old reckoning. The spirit's memory remains, but its vengeance no longer governs either of them. They walk away side by side. Their journey here is complete; the concert and the wider Veiled Dominion game are separate invitations.
+-> END
+
+=== crown_rejected ===
+The Unclaimed Crown · Renunciation
+Violet looks at the crown and then at her companion. Neither reaches for it. Together they refuse the power that would bind them to the spirit’s vengeance. The fire recedes. They leave the crown where it rests and walk away side by side, carrying their memories without answering to the old reckoning. Neither needs a throne to choose the other. Their journey here is complete.
 -> END
 
 === wembley_exit ===
