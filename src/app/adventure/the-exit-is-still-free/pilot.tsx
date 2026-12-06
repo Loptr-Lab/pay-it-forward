@@ -28,11 +28,13 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
         <summary>Ask PIXIE to repeat the clue</summary>
         <p>The mark on the Room #5 key is the same mark in the garden. Touch the sigil to see where it leads.</p>
       </details>}
+      {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       <div className="fy-choices">
         {scene.choices.map(({ label, next }) => <button key={label} type="button" onClick={() => move(next)}>{label}</button>)}
       </div>
-      {scene.choices.length === 0 && <div className="fy-ending-actions">
+      {current === "wembley_exit" && <div className="fy-ending-actions"><p>The concert is optional. Follow the real-world guide or stop here.</p><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/adventure/#make-an-adventure">Build your own adventure</Link></div>}
+      {scene.choices.length === 0 && current !== "wembley_exit" && <div className="fy-ending-actions">
         <p>One way to leave another. Walk away from unfinished work and follow what still feels like yours.</p>
         <Link className="button primary" href="/every-day/#fans">Choose another story</Link>
         <a className="button secondary" href="https://notatoymerch.myshopify.com/products/filthy-yuck-comic">Explore the official FILTHY YUCK! comic ↗</a>
