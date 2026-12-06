@@ -24,9 +24,10 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
     <div className="fy-story-panel">
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
+      {(current === "room" || current === "replica") && <p><Link className="fy-official-link" href="/tour-resilience/london/#wolfs-tavern" target="_blank" rel="noopener noreferrer">Read the Wolf’s Gambit travel account (new tab) ↗</Link></p>}
       {current === "garden" && <details>
         <summary>Ask PIXIE to repeat the clue</summary>
-        <p>The mark on the Room #5 key is the same mark in the garden. Touch the sigil to see where it leads.</p>
+        <p>The illustrated copy and the remembered key carry the same fictional mark. Touch the sigil here or follow OVO. No real-world access is necessary.</p>
       </details>}
       {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
