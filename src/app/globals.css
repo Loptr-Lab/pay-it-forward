@@ -467,3 +467,11 @@
 .exit-adventure .exit-story-art figcaption,.exit-adventure .exit-story-art p{font-size:.95rem;line-height:1.55;color:var(--muted);margin:.8rem 0 0;overflow-wrap:anywhere}
 @media(min-width:54rem){.exit-adventure .exit-reader{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
 @media(max-width:53.99rem){.exit-adventure .exit-story-art{max-width:34rem;justify-self:center;width:100%}}
+
+/* Story decisions first; supplemental paths remain accessible as a native disclosure. */
+.exit-adventure .exit-other-choices{margin:.9rem 0 1.5rem;border:1px solid var(--line);border-radius:.5rem;padding:.15rem .85rem}
+.exit-adventure .exit-other-choices summary{font-weight:650;color:var(--muted);font-size:1rem}
+.exit-adventure .exit-other-choices .fy-choices{margin:.3rem 0 .8rem}
+.exit-adventure .exit-other-choices .fy-choices button{font-size:1rem;background:var(--surface);border-color:var(--line)}
+.exit-adventure .exit-story-art .exit-concept-art{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line)}
+.exit-adventure .exit-story-art figcaption{margin:.55rem 0}
