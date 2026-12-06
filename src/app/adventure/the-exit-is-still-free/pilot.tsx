@@ -10,7 +10,7 @@ type Scene = {
   choices: { label: string; next: string }[];
 };
 
-export default function Pilot({ start, scenes }: { start: string; scenes: Record<string, Scene> }) {
+export default function Pilot({ start, scenes, artworkSrc }: { start: string; scenes: Record<string, Scene>; artworkSrc: string }) {
   const [trail, setTrail] = useState<string[]>([start]);
   const heading = useRef<HTMLHeadingElement>(null);
   const current = trail[trail.length - 1];
@@ -87,5 +87,12 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
         <Link href="/every-day/#fans">Choose another story</Link>
       </div>
     </div>
+    <aside className="exit-story-art" aria-label="Story artwork">
+      <figure>
+        <img src={artworkSrc} width={960} height={1021} alt="Four manga concept panels: a Black traveler in a purple coat arrives in London, discovers a chess piece and a Room 5 clue, and meets a companion outside Wembley Arena." decoding="async" />
+        <figcaption>Road to Wembley · Existing manga concept artwork. An atmospheric introduction, not a depiction of every scene or a required clue.</figcaption>
+      </figure>
+      <p>Every clue is also available in the story text.</p>
+    </aside>
   </section>;
 }
