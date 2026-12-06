@@ -10,18 +10,36 @@ type Scene = {
   choices: { label: string; next: string }[];
 };
 
-export default function Pilot({ start, scenes }: { start: string; scenes: Record<string, Scene> }) {
-  const [current, setCurrent] = useState(start);
+export default function Pilot({ start, scenes, artworkSrc }: { start: string; scenes: Record<string, Scene>; artworkSrc: string }) {
+  const [trail, setTrail] = useState<string[]>([start]);
   const heading = useRef<HTMLHeadingElement>(null);
+  const current = trail[trail.length - 1];
   const scene = scenes[current];
+  const atEnding = scene.choices.length === 0;
 
   function move(next: string) {
-    flushSync(() => setCurrent(next));
+    flushSync(() => setTrail(previous => [...previous, next]));
     heading.current?.focus();
   }
 
-  return <section className="fy-story-wrap" aria-label="Play the pilot">
+  function goBack() {
+    if (trail.length < 2) return;
+    flushSync(() => setTrail(previous => previous.slice(0, -1)));
+    heading.current?.focus();
+  }
+
+  function restart() {
+    flushSync(() => setTrail([start]));
+    heading.current?.focus();
+  }
+
+  return <section id="play-story" className="fy-story-wrap exit-reader" aria-label="Play the pilot" tabIndex={-1}>
     <div className="fy-story-panel">
+      <div className="exit-story-tools">
+        <button type="button" onClick={goBack} disabled={trail.length < 2}>← Previous choice</button>
+        <button type="button" onClick={restart}>Restart story</button>
+      </div>
+      <p className="exit-scene-status" role="status">{atEnding ? "Story ending · choose what comes next" : "Your current scene"}</p>
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
       {current === "replica" && <figure>
@@ -46,9 +64,12 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
       {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
       {current === "derry_threshold" && <p><a className="fy-official-link" href="https://github.com/ibloud/sewers-and-shadows-bot/blob/main/docs/CHAPTER-REVIEW.md" target="_blank" rel="noopener noreferrer">Review A Night in Derry — story and gameplay evidence (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
-      <div className="fy-choices">
-        {scene.choices.map(({ label, next }) => <button key={label} type="button" onClick={() => move(next)}>{label}</button>)}
-      </div>
+      {!atEnding && <div className="exit-decisions">
+        <h3>What will you do?</h3>
+        <div className="fy-choices">
+          {scene.choices.map(({ label, next }) => <button key={label} type="button" onClick={() => move(next)}><span className="exit-choice-label">{label}</span><span aria-hidden="true">→</span></button>)}
+        </div>
+      </div>}
       {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
       {current === "missed" && <div className="fy-ending-actions"><Link className="button primary" href="/every-day/#fans">Choose another adventure</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Continue your journey</Link></div>}
       {current === "ren_end" && <div className="fy-ending-actions"><a className="button primary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Official concert and travel information</Link></div>}
@@ -62,8 +83,16 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
         <Link className="button secondary" href="/adventure/#make-an-adventure">Build your own adventure</Link>
       </div>}
       <div className="fy-story-footer">
-        <button type="button" className="fy-small-reset" onClick={() => move(start)}>Restart the pilot</button>
+        <p>You can leave at any time. There is no required ending or score.</p>
+        <Link href="/every-day/#fans">Choose another story</Link>
       </div>
     </div>
+    <aside className="exit-story-art" aria-label="Story artwork">
+      <figure>
+        <img src={artworkSrc} width={960} height={1021} alt="Four manga concept panels: a Black traveler in a purple coat arrives in London, discovers a chess piece and a Room 5 clue, and meets a companion outside Wembley Arena." decoding="async" />
+        <figcaption>Road to Wembley · Existing manga concept artwork. An atmospheric introduction, not a depiction of every scene or a required clue.</figcaption>
+      </figure>
+      <p>Every clue is also available in the story text.</p>
+    </aside>
   </section>;
 }
