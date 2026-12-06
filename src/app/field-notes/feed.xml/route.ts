@@ -1,6 +1,7 @@
 export const dynamic = "force-static";
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"Build the Experience Before You Market the Product","path":"/field-notes/build-the-experience-before-you-market/","description":"The Road to Wembley as a working case study in event-led, playable pre-alpha development: turn a cultural moment into reusable creative work, accessible participation and evidence before scaling a campaign.","pubDate":"Sun, 06 Dec 2026 17:19:00 GMT"},
 {"title":"From Prompt to Proof","path":"/field-notes/from-prompt-to-proof/","description":"A 2027 Play It Forward plan pairs a welcoming holiday campaign with a careful test of creator tools and cross-platform distribution.","pubDate":"Wed, 02 Dec 2026 12:12:00 GMT"},
 {"title":"There Can Be More Than One","path":"/field-notes/there-can-be-more-than-one/","description":"Two initiatives, one shared name: what music fundraising reveals about competition, cooperation and the cost of putting people first.","pubDate":"Sat, 28 Nov 2026 17:00:00 GMT"},
 {title:"The Art of Staying Independent",path:"/field-notes/the-art-of-staying-independent/",description:"Complementary audiences, independent artist lifestyles and technical support.",pubDate:"Fri, 27 Nov 2026 16:00:00 GMT"},
