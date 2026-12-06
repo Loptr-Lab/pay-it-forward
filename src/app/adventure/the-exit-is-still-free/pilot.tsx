@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { scenePanels } from "./scene-panels";
 
 type Scene = {
   title: string;
@@ -21,8 +20,8 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const isSecondary = (choice: Scene["choices"][number]) => navigation.test(choice.label) || (current === "wembley_junction" && ["festival", "empire", "exit"].includes(choice.next)) || (current === "yellow_door" && choice.next === "wembley_junction") || (current === "derry_threshold" && choice.next === "wembley_junction");
   const storyChoices = scene.choices.filter(choice => !isSecondary(choice));
   const primaryChoices = current === "derry_threshold" ? scene.choices.filter(choice => ["yellow_door", "wembley_junction"].includes(choice.next)) : (storyChoices.length ? storyChoices : scene.choices.slice(0, 1)).slice(0, 3);
-  const otherChoices = scene.choices.filter(choice => !primaryChoices.includes(choice));
-  const panel = scenePanels[current];
+  const exitChoices = scene.choices.filter(choice => !primaryChoices.includes(choice) && /^(Leave|Miss the sigil|I didn't find|The garden is inaccessible|Take the exit)/i.test(choice.label));
+  const otherChoices = scene.choices.filter(choice => !primaryChoices.includes(choice) && !exitChoices.includes(choice));
   const renderChoice = ({ label, next }: Scene["choices"][number]) => <button key={label} type="button" onClick={() => move(next)}><span className="exit-choice-label">{label}</span><span aria-hidden="true">→</span></button>;
 
   function move(next: string) {
@@ -76,6 +75,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       {!atEnding && <div className="exit-decisions">
         {primaryChoices.length > 0 && <><h3>What will you do?</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
         {otherChoices.length > 0 && <details key={current} className="exit-other-choices"><summary>{current === "wembley_junction" ? "Other records and ways to leave" : "Other paths, return or leave"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
+        {exitChoices.length > 0 && <div className="fy-choices exit-independent-choices" aria-label="Ways to leave">{exitChoices.map(renderChoice)}</div>}
       </div>}
       {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
       {current === "missed" && <div className="fy-ending-actions"><Link className="button primary" href="/every-day/#fans">Choose another adventure</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Continue your journey</Link></div>}
@@ -95,8 +95,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       </div>
     </div>
     <aside className="exit-story-art" aria-label="Story artwork">
-      {panel && <figure><img src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(panel.svg)}`} width={320} height={180} alt={panel.alt} /><figcaption>Scene illustration · schematic from the production treatment, not final manga artwork.</figcaption></figure>}
-      {current === "frame" && <figure className="exit-concept-art"><img src={artworkSrc} width={960} height={1021} alt="Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena." decoding="async" /><figcaption>Road to Wembley · original concept artwork.</figcaption></figure>}
+      <figure className="exit-concept-art"><img src={artworkSrc} width={960} height={1021} alt="Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena." decoding="async" /><figcaption>Road to Wembley · existing manga concept artwork, not an illustration of every scene.</figcaption></figure>
       <p>All clues and decisions are available in the story text.</p>
     </aside>
   </section>;
