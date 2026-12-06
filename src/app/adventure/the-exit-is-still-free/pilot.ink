@@ -3,12 +3,20 @@
 === frame ===
 Put me in the frame too
 I built a portfolio through Handshake. Those exercises became part of Loptr Lab Training. For Violet’s project, I went to London to see what it takes to cover a show at my own pace. PIXIE lays two cards beside each other. One is a booking. The other says no-show. I remember getting there. “Put me in the frame too,” I tell her. Then I show her the key.
-* [Start with the key to Room #5.] -> room
+* [Read the narrator’s Room #5 account.] -> room
+* [Open PIXIE’s illustrated copy of the key.] -> replica
 
 === room ===
 The Wolf’s Tavern · Room #5
 My room at the Wolf’s Tavern was Number 5. I remember the garden. In this telling, someone has scratched a little rail junction into the back of the key. One line ends at the garden.
 * [Follow the mark to the Secret Garden.] -> garden
+* [Use the illustrated copy instead.] -> replica
+
+=== replica ===
+The portable clue
+PIXIE turns the narrator’s account into a fictional field card: a drawing of the Room #5 key, its rail-junction mark and the garden path. The copy contains everything needed. You can use it from any tavern, a different room, a public place or at home. No physical sigil has been planted; no booking or private access is required.
+* [Follow the illustrated mark to the Secret Garden.] -> garden
+* [Leave freely.] -> exit
 
 === garden ===
 The Secret Garden
@@ -17,6 +25,7 @@ At the turn in the path, the mark from the key appears again. No arrow this time
 * [Follow the second inscription: OVO.] -> wembley_junction
 * [Notice the yellow door.] -> yellow_door
 * [Go back to Room #5.] -> room
+* [Return to the portable clue.] -> replica
 
 === junction ===
 Daddy’s Little Mortis · Obsidian Realm
