@@ -458,3 +458,12 @@
 @media(max-width:45rem){.exit-adventure .exit-nav nav{justify-content:flex-start;flex-basis:100%}.exit-adventure .exit-nav nav a{font-size:.95rem}.exit-adventure .exit-hero h1 em{display:block}.exit-adventure .exit-story-tools button{flex:1 1 9rem}}
 @media(max-width:25rem){.exit-adventure .exit-intro-actions .button{width:100%}.exit-adventure .exit-nav nav{gap:.15rem .8rem}}
 @media(prefers-reduced-motion:reduce){.exit-adventure .button:hover{transform:none}}
+
+/* Complete the reserved reader column with the existing Wembley concept art. */
+.exit-adventure .exit-reader{width:min(90%,72rem);display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:clamp(1rem,3vw,2rem)}
+.exit-adventure .exit-story-art{min-width:0;align-self:start;padding:clamp(.9rem,2vw,1.3rem);border:1px solid var(--line);border-radius:1rem;background:var(--surface)}
+.exit-adventure .exit-story-art figure{margin:0}
+.exit-adventure .exit-story-art img{display:block;width:100%;height:auto;max-width:100%;border-radius:.65rem}
+.exit-adventure .exit-story-art figcaption,.exit-adventure .exit-story-art p{font-size:.95rem;line-height:1.55;color:var(--muted);margin:.8rem 0 0;overflow-wrap:anywhere}
+@media(min-width:54rem){.exit-adventure .exit-reader{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+@media(max-width:53.99rem){.exit-adventure .exit-story-art{max-width:34rem;justify-self:center;width:100%}}
