@@ -22,7 +22,7 @@ PIXIE turns the narrator’s account into a fictional field card: a drawing of t
 
 === missed ===
 The road continues
-The garden never opened for you, and no sigil appeared. You close your notebook and head toward the music. The trip was yours even without the secret. Nothing is owed for the door you never found; another adventure is available whenever you choose.
+Perhaps the garden never opened for you, or you passed through without discovering the sigil. Either way, you did not follow its mark into another realm. You close your notebook and head toward the music. The trip was yours even without the secret. Nothing is owed for the door you never found; another adventure is available whenever you choose.
 -> END
 
 === garden ===
@@ -61,7 +61,7 @@ The countdown ends without a purchase. You leave the unfinished corridor behind.
 
 === exit ===
 The Exit Is Still Free
-Behind you, the clock keeps counting down. Ahead, a gig bill reads NOT A TOY. Underneath, in letters somebody clearly put there by hand: FILTHY YUCK! You put the key in your pocket. “I came to hear the music.”
+You put the ledger aside and turn toward a different musical story. A gig bill reads NOT A TOY. Underneath, in letters somebody clearly put there by hand: FILTHY YUCK! You put the key in your pocket. “I came to hear the music.”
 -> END
 
 === yellow_door ===
@@ -163,7 +163,7 @@ Four lines appear on a fictional card: Evidence is not ownership. X marks a choi
 Veiled Dominion · The unclaimed crown
 A checkerboard floor stretches beneath a crown of fire. The woman sees the spirit of vengeance reflected in polished stone. Her companion reaches out, then stops: he can offer a way out, not decide for her. She places the crown on the stone and refuses the spirit’s command to avenge the past. The fire recedes; her companion walks beside her, no longer bound to the same reckoning. The memory survives, but its vengeance no longer directs their choices. Their immediate conflict is resolved.
 * [Close the ledger and leave together.] -> crown_end
-* [Return to the receipts.] -> wembley_junction
+* [Revisit the earlier receipts.] -> wembley_junction
 
 === crown_end ===
 The Unclaimed Crown · Resolution
