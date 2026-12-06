@@ -44,6 +44,7 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
       </details>}
       {current === "sick_soul" && <p><a className="fy-official-link" href="https://www.patreon.com/cw/renmakesmusic" target="_blank" rel="noopener noreferrer">Join Ren’s Patreon for free (optional, new tab) ↗</a></p>}
       {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
+      {current === "derry_threshold" && <p><a className="fy-official-link" href="https://github.com/ibloud/sewers-and-shadows-bot/blob/main/docs/CHAPTER-REVIEW.md" target="_blank" rel="noopener noreferrer">Review A Night in Derry — story and gameplay evidence (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       <div className="fy-choices">
         {scene.choices.map(({ label, next }) => <button key={label} type="button" onClick={() => move(next)}>{label}</button>)}
