@@ -38,7 +38,7 @@ export default function PilotPage() {
       <nav aria-label="Adventure navigation">
         <Link href="/every-day/#fans">Choose a story</Link>
         <Link href="/adventure/atlas/" target="_blank" rel="noopener noreferrer">Adventure Atlas <span className="exit-nav-note">(new tab)</span></Link>
-        <a href="https://ibloud.github.io/ecosystem/#world-map" target="_blank" rel="noopener noreferrer">World map <span className="exit-nav-note">(new tab)</span></a>
+        <a href="https://ibloud.github.io/sitemap/" target="_blank" rel="noopener noreferrer">World map <span className="exit-nav-note">(new tab)</span></a>
         <Link href="/">Home</Link>
       </nav>
     </header>
@@ -53,7 +53,7 @@ export default function PilotPage() {
         <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. The illustrated clue is equally available to anyone who cannot book Room #5 or enter the private garden. You can also miss the discovery entirely and move on to another adventure. Play the full route here, or use the London side quest to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
       </details>
     </section>
-    <Pilot start={start} scenes={scenes} />
+    <Pilot start={start} scenes={scenes} artworkSrc={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} />
     <section className="fy-story-wrap exit-references" aria-labelledby="exit-references-title">
       <h2 id="exit-references-title">Explore the references</h2>
       <details><summary>London travel and history (optional)</summary>
