@@ -21,7 +21,7 @@ export default function AdventureAtlas() {
       <figure className="route-card">
         <svg viewBox="0 0 340 510" role="img" aria-labelledby="atlas-title atlas-desc" style={{width:"100%",maxWidth:"600px",height:"auto",display:"block",margin:"auto"}}>
           <title id="atlas-title">The Exit Is Still Free — distinct narrative destinations</title>
-          <desc id="atlas-desc">Wolf’s Gambit offers three routes: Room 5 account, portable clue, or missed discovery. The first two lead to the Secret Garden. Missing the discovery leads to another adventure. The garden leads to Obsidian Realm and DUET, the Wembley mystery and either the resolved crown or a free exit, or the Yellow Door and Sick Sick Soul, optional Patreon membership, and the concert announcement. Dotted routes represent returns or alternative discoveries.</desc>
+          <desc id="atlas-desc">Wolf’s Gambit offers three routes: Room 5 account, portable clue, or missed discovery. The first two lead to the Secret Garden. Missing the discovery leads to another adventure. The garden leads to Obsidian Realm and DUET, the Wembley mystery and either of two crown resolutions (voluntary surrender or mutual rejection of the crown), or a free exit, or the Yellow Door and Sick Sick Soul, optional Patreon membership, and the concert announcement. Dotted routes represent returns or alternative discoveries.</desc>
           <defs><marker id="atlas-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="currentColor"/></marker></defs>
           <g fill="none" stroke="currentColor" strokeWidth="1.4" markerEnd="url(#atlas-arrow)">
             <path d="M170 44 V56 H56 V73"/><path d="M170 44 V73"/><path d="M170 44 V56 H284 V73"/>
@@ -63,7 +63,7 @@ export default function AdventureAtlas() {
             <text x="56" y="347">ENDING<tspan x="56" dy="12">DUET</tspan></text>
             <text x="170" y="347">Unclaimed Crown<tspan x="170" dy="12">Conflict resolved</tspan></text>
             <text x="284" y="347">Free Patreon<tspan x="284" dy="12">Optional</tspan></text>
-            <text x="56" y="405">ENDING<tspan x="56" dy="12">Unsolved free exit</tspan></text><text x="170" y="405">ENDING<tspan x="170" dy="12">Crown resolved</tspan></text>
+            <text x="56" y="405">ENDING<tspan x="56" dy="12">Unsolved free exit</tspan></text><text x="170" y="405">ENDING<tspan x="170" dy="12">Two resolutions</tspan></text>
             <text x="284" y="405">ENDING<tspan x="284" dy="12">Concert invitation</tspan></text>
             <text x="170" y="465">ENDING<tspan x="170" dy="12">FILTHY YUCK!</tspan></text>
           </g>
@@ -75,7 +75,7 @@ export default function AdventureAtlas() {
         <li><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link> and <Link href="/tour-resilience/london/#wolfs-tavern">the Wolf’s Gambit travel account</Link>: real-world entry and return.</li>
         <li><Link href="/adventure/the-exit-is-still-free/">The Exit Is Still Free</Link>: Room #5 account or portable clue, then the Secret Garden junction; alternatively, miss the sigil and move on to another adventure.</li>
         <li>Obsidian Realm: the Rebel and Inpatient Corridors lead to a resolved ending at <a href="https://duet.loptrlab.com/">DUET</a>.</li>
-        <li>OVO route: three taverns, festival false lead, Empire Pool and the crown cipher. The crown resolution ends the immediate conflict; leaving without solving is a separate ending. An alternative choice preserves the original NOT A TOY / FILTHY YUCK! adventure.</li>
+        <li>OVO route: three taverns, festival false lead, Empire Pool and the crown cipher. The crown has two resolved endings: voluntary surrender to the companion, or mutual rejection of the crown. Both end with the pair walking away together; leaving without solving is a separate ending. An alternative choice preserves the original NOT A TOY / FILTHY YUCK! adventure.</li>
         <li><a href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/">The Yellow Door</a>: a visitor’s listening journey through Sick Sick Soul, optional music and merchant links, <a href="https://www.patreon.com/cw/renmakesmusic">Ren’s free Patreon membership</a> and <a href="https://www.facebook.com/share/1A5PEJQj44/">our concert announcement</a>. Joining is optional.</li>
       </ol>
     </section>
