@@ -31,16 +31,31 @@ export default function PilotPage() {
     throw new Error("The pilot contains an unresolved Ink divert.");
   }
 
-  return <main className="experience-page fy-page">
+  return <main className="experience-page fy-page exit-adventure" id="adventure-top">
+    <a className="exit-skip" href="#play-story">Skip to story choices</a>
+    <header className="experience-nav exit-nav">
+      <Link href="/" className="wordmark" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
+      <nav aria-label="Adventure navigation">
+        <Link href="/every-day/#fans">Choose a story</Link>
+        <Link href="/adventure/atlas/" target="_blank" rel="noopener noreferrer">Adventure Atlas <span className="exit-nav-note">(new tab)</span></Link>
+        <a href="https://ibloud.github.io/ecosystem/#world-map" target="_blank" rel="noopener noreferrer">World map <span className="exit-nav-note">(new tab)</span></a>
+        <Link href="/">Home</Link>
+      </nav>
+    </header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Every Day", href: "/every-day/" }, { label: "The Exit Is Still Free", href: "/adventure/the-exit-is-still-free/" }]} />
-    <section className="fy-hero">
-      <p className="eyebrow">50 Ways to Leave Another · Play It Forward pilot</p>
-      <h1>The Exit Is Still Free</h1>
-      <p className="experience-lede">Start with the narrator’s field notes. Follow the key to Room #5. Decide when to leave.</p>
-      <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. The illustrated clue is equally available to anyone who cannot book Room #5 or enter the private garden. You can also miss the discovery entirely and move on to another adventure. Play the full route here, or use the <Link href="/tour-resilience/london/">London side quest</Link> to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
+    <section className="fy-hero exit-hero" aria-labelledby="exit-title">
+      <p className="eyebrow">50 Ways to Leave Another · Play It Forward</p>
+      <h1 id="exit-title">The Exit <em>Is Still Free</em></h1>
+      <p className="experience-lede">A key, a secret garden and a choice. Follow the narrator’s field notes from Room #5, or take the illustrated clue. Decide when to leave.</p>
+      <div className="exit-intro-actions"><a className="button primary" href="#play-story">Begin the adventure</a><Link className="button secondary" href="/tour-resilience/london/">London side quest</Link></div>
+      <p className="fy-disclaimer">Interactive prototype · No booking, purchase, sign-in or venue access required.</p>
+      <details className="exit-context"><summary>About the story and its real-world setting</summary>
+        <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. The illustrated clue is equally available to anyone who cannot book Room #5 or enter the private garden. You can also miss the discovery entirely and move on to another adventure. Play the full route here, or use the London side quest to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
+      </details>
     </section>
     <Pilot start={start} scenes={scenes} />
-    <section className="fy-story-wrap" aria-label="Optional references">
+    <section className="fy-story-wrap exit-references" aria-labelledby="exit-references-title">
+      <h2 id="exit-references-title">Explore the references</h2>
       <details><summary>London travel and history (optional)</summary>
         <p>All clues are available in the text. These are ordinary public businesses, not participating puzzle sites. No booking, physical tokens, private access or purchases are needed. Check current transport, access and availability before travel.</p>
         <ul>
@@ -60,5 +75,6 @@ export default function PilotPage() {
         <p>OVO junction ↔ three tavern records. The festival false lead reconnects to all three. The arena record leads to the cipher or back to the festival. Solving the cipher reveals two Unclaimed Crown resolutions: Violet willingly surrenders to her companion, or they reject the crown together. In both endings they walk away together, free from the spirit’s vengeance. Leaving without solving is a distinct ending; choosing another music adventure preserves the original NOT A TOY/FILTHY YUCK! route. Every scene has a path to an ending. The concert and membership are optional; this is a narrative map, not a travel route.</p>
       </details>
     </section>
+    <footer className="experience-footer exit-footer"><p>PLAY IT FORWARD · Independent · Self-paced</p><Link href="/disclosures/">Project &amp; AI disclosure</Link><a href="#adventure-top">Back to top ↑</a></footer>
   </main>;
 }
