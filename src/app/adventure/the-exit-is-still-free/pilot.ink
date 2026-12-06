@@ -5,18 +5,25 @@ Put me in the frame too
 I built a portfolio through Handshake. Those exercises became part of Loptr Lab Training. For Violet’s project, I went to London to see what it takes to cover a show at my own pace. PIXIE lays two cards beside each other. One is a booking. The other says no-show. I remember getting there. “Put me in the frame too,” I tell her. Then I show her the key.
 * [Read the narrator’s Room #5 account.] -> room
 * [Open PIXIE’s illustrated copy of the key.] -> replica
+* [I didn't find a clue. Continue my journey.] -> missed
 
 === room ===
 The Wolf’s Tavern · Room #5
 My room at the Wolf’s Tavern was Number 5. I remember the garden. In this telling, someone has scratched a little rail junction into the back of the key. One line ends at the garden.
 * [Follow the mark to the Secret Garden.] -> garden
 * [Use the illustrated copy instead.] -> replica
+* [The garden is inaccessible; move on.] -> missed
 
 === replica ===
 The portable clue
 PIXIE turns the narrator’s account into a fictional field card: a drawing of the Room #5 key, its rail-junction mark and the garden path. The copy contains everything needed. You can use it from any tavern, a different room, a public place or at home. No physical sigil has been planted; no booking or private access is required.
 * [Follow the illustrated mark to the Secret Garden.] -> garden
-* [Leave freely.] -> exit
+* [Leave without following the clue.] -> missed
+
+=== missed ===
+The road continues
+The garden never opened for you, and no sigil appeared. You close your notebook and head toward the music. The trip was yours even without the secret. Nothing is owed for the door you never found; another adventure is available whenever you choose.
+-> END
 
 === garden ===
 The Secret Garden
@@ -26,13 +33,14 @@ At the turn in the path, the mark from the key appears again. No arrow this time
 * [Notice the yellow door.] -> yellow_door
 * [Go back to Room #5.] -> room
 * [Return to the portable clue.] -> replica
+* [Miss the sigil and move on.] -> missed
 
 === junction ===
 Daddy’s Little Mortis · Obsidian Realm
 You touch the sigil. The garden path becomes a rail line. Every departure board is running a Black Friday countdown. One promises “BECOME YOURSELF. OFFER ENDS AT MIDNIGHT.” Below it, somebody has painted a small arrow toward the exit.
 * [Read the label in The Rebel’s window.] -> rebel
 * [Explore Inpatient Corridors.] -> corridors
-* [Take the exit while the clock is still running.] -> exit
+* [Take the exit while the clock is still running.] -> obsidian_end
 
 === rebel ===
 The Rebel
@@ -43,8 +51,13 @@ There’s one black orchid in the Thanksgiving cornucopia. Nothing else. Above i
 Inpatient Corridors
 A door opens onto half an asylum set. The plaster ends at the edge of an uninked panel. One strip of lettering is still taped to the wall: “Collaboration continued in different directions.” A second door leads back to the same room. The exit arrow is still where you left it.
 * [Return to the junction.] -> junction
-* [Walk out before anyone finishes the sign.] -> exit
+* [Walk out before anyone finishes the sign.] -> obsidian_end
 * [Try the yellow door.] -> yellow_door
+
+=== obsidian_end ===
+Obsidian Realm · DUET
+The countdown ends without a purchase. You leave the unfinished corridor behind. The rail line stops at a board set for two; no throne is owed to either player. You set the key down. Your journey through the Obsidian Realm is complete. DUET is another game, not an obligation or a missing chapter.
+-> END
 
 === exit ===
 The Exit Is Still Free
@@ -53,10 +66,22 @@ Behind you, the clock keeps counting down. Ahead, a gig bill reads NOT A TOY. Un
 
 === yellow_door ===
 The Yellow Door
-A yellow rectangle interrupts the wall. PIXIE recognizes an independent story and listening thread. It holds no required clue. Open it if you wish; this adventure stays open.
+A yellow rectangle interrupts the wall. Beyond it Violet hears music from a realm she knows only through recordings. She is a visitor, not its resident or a member of its court. PIXIE offers an independent listening adventure, not a claim to another artist’s world.
+* [Follow the music to Sick Sick Soul.] -> sick_soul
 * [Return to the garden.] -> garden
 * [Follow OVO.] -> wembley_junction
-* [Leave freely.] -> exit
+* [Leave freely.] -> missed
+
+=== sick_soul ===
+Sick Sick Soul · A visitor at the threshold
+Violet listens. Like a visitor meeting a sovereign in an unfamiliar realm, she can recognize the work without possessing the world that produced it. She leaves the threshold with respect and a new listening thread. The music leads to a public invitation: Ren’s Patreon offers a free membership. Joining is optional and does not grant private access or a role in the story.
+* [Continue to the concert announcement.] -> ren_end
+* [Return to the Yellow Door.] -> yellow_door
+
+=== ren_end ===
+Sick Sick Soul · The invitation
+The listening journey is complete. Violet leaves as herself, having heard the music without claiming a place in someone else’s realm. The public Wembley announcement is there for anyone who wants to follow the artist’s next performance. You may attend, listen elsewhere, or stop here.
+-> END
 
 === wembley_junction ===
 OVO · Three receipts
@@ -68,6 +93,7 @@ A ledger circles three London taverns and a portrait of a crowned spirit. The wo
 * [Compare the arena record.] -> empire
 * [Return to the garden.] -> garden
 * [Leave freely.] -> wembley_exit
+* [Choose another music adventure.] -> exit
 
 === fox ===
 Fox & Goose · The Detours
@@ -135,11 +161,16 @@ Four lines appear on a fictional card: Evidence is not ownership. X marks a choi
 
 === veiled_teaser ===
 Veiled Dominion · The unclaimed crown
-A checkerboard floor stretches beneath a crown of fire. The woman sees the spirit of vengeance reflected in polished stone. Her companion reaches out, then stops: he can offer a way out, not decide for her. She can carry the memory without obeying its command. Beyond them is the silhouette of a stage. The next movement remains unwritten.
-* [Refuse the cycle and take the exit.] -> wembley_exit
-* [Keep the question open.] -> wembley_junction
+A checkerboard floor stretches beneath a crown of fire. The woman sees the spirit of vengeance reflected in polished stone. Her companion reaches out, then stops: he can offer a way out, not decide for her. She places the crown on the stone and refuses the spirit’s command to avenge the past. The fire recedes; her companion walks beside her, no longer bound to the same reckoning. The memory survives, but its vengeance no longer directs their choices. Their immediate conflict is resolved.
+* [Close the ledger and leave together.] -> crown_end
+* [Return to the receipts.] -> wembley_junction
+
+=== crown_end ===
+The Unclaimed Crown · Resolution
+They leave the crown where it rests. Neither has conquered the other. Both have chosen freedom from the cycle of vengeance. Their story here is complete; the concert and the wider Veiled Dominion game are invitations to separate experiences.
+-> END
 
 === wembley_exit ===
 The Exit Is Still Free · Wembley
-PIXIE closes the ledger. The spirit has not been destroyed; its future is not decided. Attend the real concert, listen at home, or stop here. Nobody has earned a claim on your time, identity or money.
+PIXIE closes the ledger at your request. You decide not to pursue the mystery further. You do not claim to have solved it, and you do not owe it another moment. Your journey ends here; the concert announcement is an optional next experience.
 -> END
