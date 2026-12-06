@@ -13,7 +13,7 @@ const synthesiaUrl = "https://synthesiagame.com/";
 const synthesiaImportGuide = "https://www.synthesiagame.com/support/guide/addSongs";
 
 export const metadata: Metadata = {
-  title: "Learn a Cover at Your Own Pace | PLAY IT FORWARD",
+  title: "Learn a Cover at Your Own Pace",
   description: "A beginner-friendly path from loving a song to learning a cover with Synthesia, authorized sheet music or MIDI, and room to make the performance your own.",
   alternates: { canonical: pageUrl },
   openGraph: {
@@ -21,6 +21,13 @@ export const metadata: Metadata = {
     description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
     url: pageUrl,
     type: "article",
+    images: [{ url: `${site}/play-it-forward-trailer.jpg`, alt: "Play It Forward trailer artwork" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Learn a Cover at Your Own Pace",
+    description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
+    images: [`${site}/play-it-forward-trailer.jpg`],
   },
 };
 

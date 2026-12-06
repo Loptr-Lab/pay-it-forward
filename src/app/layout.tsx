@@ -15,9 +15,11 @@ export const metadata: Metadata = {
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Music is a map. Explore cities, discover artists, and make your own fan adventure.",
     url: "https://loptr-lab.github.io/pay-it-forward/",
+    images: [{ url: "https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg", alt: "Play It Forward trailer artwork" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: ["https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg"],
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Explore music, cities, independent artists, and live shows through an accessible, self-paced fan adventure.",
   },
