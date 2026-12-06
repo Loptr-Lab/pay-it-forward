@@ -16,6 +16,13 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const current = trail[trail.length - 1];
   const scene = scenes[current];
   const atEnding = scene.choices.length === 0;
+  // Scene-local, owner-approved concept art. Never use the image as a clue or reveal an ending early.
+  const artRoot = artworkSrc.replace(/road-to-wembley\.webp$/, "story-art/");
+  const contextArt = { src: artworkSrc, width: 960, height: 1021, alt: "Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena.", caption: "Road to Wembley · original journey concept artwork, not a literal illustration of this scene." };
+  const roomArt = { src: artRoot + "wembley-room-5.webp", width: 1000, height: 450, alt: "Violet, with dark curls and a Victorian gown, examines an ornate key beside her companion in a room marked number five.", caption: "Room #5 · manga concept. The story text and portable field card establish the actual clue." };
+  const doorArt = { src: artRoot + "yellow-door-threshold.webp", width: 1000, height: 1250, alt: "Violet pauses beside a luminous doorway with musical imagery beyond it.", caption: "The Yellow Door · fictional threshold concept; the destinations remain independent." };
+  const departureArt = { src: artRoot + "wembley-crown-renunciation.webp", width: 1000, height: 1250, alt: "Violet and her companion walk hand in hand through an arch, leaving a crown behind on a checkerboard floor.", caption: "The Unclaimed Crown · their shared departure; your choice determines how they reached it." };
+  const art = current === "room" || current === "replica" ? roomArt : current === "yellow_door" || current === "sick_soul" ? doorArt : current === "crown_end" || current === "crown_rejected" ? departureArt : contextArt;
   const navigation = /^(Return to|Go back|Revisit|Leave|Miss the sigil|I didn't find|The garden is inaccessible|Read again|Take the exit)/i;
   const isSecondary = (choice: Scene["choices"][number]) => navigation.test(choice.label) || (current === "wembley_junction" && ["festival", "empire", "exit"].includes(choice.next)) || (current === "yellow_door" && choice.next === "wembley_junction") || (current === "derry_threshold" && choice.next === "wembley_junction");
   const storyChoices = scene.choices.filter(choice => !isSecondary(choice));
@@ -74,7 +81,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       {!atEnding && <div className="exit-decisions">
         {primaryChoices.length > 0 && <><h3>What will you do?</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
-        {otherChoices.length > 0 && <details key={current} className="exit-other-choices"><summary>{current === "wembley_junction" ? "Other records and ways to leave" : "Other paths, return or leave"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
+        {otherChoices.length > 0 && <details key={current} className="exit-other-choices"><summary>{current === "wembley_junction" ? "Other records and routes" : "Other paths and return options"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
         {exitChoices.length > 0 && <div className="fy-choices exit-independent-choices" aria-label="Ways to leave">{exitChoices.map(renderChoice)}</div>}
       </div>}
       {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
@@ -95,7 +102,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       </div>
     </div>
     <aside className="exit-story-art" aria-label="Story artwork">
-      <figure className="exit-concept-art"><img src={artworkSrc} width={960} height={1021} alt="Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena." decoding="async" /><figcaption>Road to Wembley · existing manga concept artwork, not an illustration of every scene.</figcaption></figure>
+      <figure key={art.src} className="exit-concept-art"><img src={art.src} width={art.width} height={art.height} alt={art.alt} decoding="async" onError={(event) => { event.currentTarget.hidden = true; }} /><figcaption>{art.caption}</figcaption></figure>
       <p>All clues and decisions are available in the story text.</p>
     </aside>
   </section>;

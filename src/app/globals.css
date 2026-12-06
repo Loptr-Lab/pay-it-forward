@@ -477,3 +477,7 @@
 .exit-adventure .exit-story-art figcaption{margin:.55rem 0}
 
 .exit-adventure .exit-independent-choices{border-top:1px solid var(--line);padding-top:.75rem;margin-top:.75rem}.exit-adventure .exit-independent-choices button{font-weight:400;background:transparent}
+
+/* Local manga artwork changes with the current scene; clues and endings remain in text. */
+.exit-adventure .exit-story-art .exit-concept-art{margin:0;padding:0;border-top:0}
+.exit-adventure .exit-story-art img[hidden]{display:none}
