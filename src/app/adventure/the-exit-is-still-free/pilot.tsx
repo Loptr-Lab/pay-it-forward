@@ -24,15 +24,36 @@ export default function Pilot({ start, scenes }: { start: string; scenes: Record
     <div className="fy-story-panel">
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
+      {current === "replica" && <figure>
+        <svg viewBox="0 0 320 170" role="img" aria-labelledby="clue-title clue-desc" style={{width:"100%",maxWidth:"320px",height:"auto"}}>
+          <title id="clue-title">PIXIE’s fictional Room 5 key and junction mark</title>
+          <desc id="clue-desc">A key marked 5 beside three intersecting lines. One path leads to the Secret Garden; a second is marked OVO. A yellow rectangle represents the optional door.</desc>
+          <rect x="3" y="3" width="314" height="164" rx="9" fill="#20222c" stroke="#d7d6df"/>
+          <g fill="none" stroke="#f1ce63" strokeWidth="6" strokeLinejoin="round"><circle cx="55" cy="66" r="25"/><path d="M80 66 H138 V86 H122 V76 H109 V66"/></g>
+          <text x="55" y="72" fontSize="19" textAnchor="middle" fill="#f1ce63">5</text>
+          <g stroke="#f4f4fa" strokeWidth="3" fill="none"><path d="M170 127 V77 L215 32 M170 77 L262 77 M170 77 L215 127"/></g>
+          <rect x="212" y="111" width="16" height="26" fill="#f1ce63"/>
+          <g fill="#f4f4fa" fontSize="11"><text x="220" y="26">Garden</text><text x="265" y="80">OVO</text><text x="232" y="142">Door</text></g>
+        </svg>
+        <figcaption>The fictional field card is available to every player, not hidden at the hotel.</figcaption>
+      </figure>}
+      {(current === "room" || current === "replica") && <p><Link className="fy-official-link" href="/tour-resilience/london/#wolfs-tavern" target="_blank" rel="noopener noreferrer">Read the Wolf’s Gambit travel account (new tab) ↗</Link></p>}
       {current === "garden" && <details>
         <summary>Ask PIXIE to repeat the clue</summary>
-        <p>The mark on the Room #5 key is the same mark in the garden. Touch the sigil to see where it leads.</p>
+        <p>The illustrated copy and the remembered key carry the same fictional mark. Touch the sigil here or follow OVO. No real-world access is necessary.</p>
       </details>}
+      {current === "sick_soul" && <p><a className="fy-official-link" href="https://www.patreon.com/cw/renmakesmusic" target="_blank" rel="noopener noreferrer">Join Ren’s Patreon for free (optional, new tab) ↗</a></p>}
+      {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       <div className="fy-choices">
         {scene.choices.map(({ label, next }) => <button key={label} type="button" onClick={() => move(next)}>{label}</button>)}
       </div>
-      {scene.choices.length === 0 && <div className="fy-ending-actions">
+      {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
+      {current === "missed" && <div className="fy-ending-actions"><Link className="button primary" href="/every-day/#fans">Choose another adventure</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Continue your journey</Link></div>}
+      {current === "ren_end" && <div className="fy-ending-actions"><a className="button primary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Official concert and travel information</Link></div>}
+      {(current === "crown_end" || current === "crown_rejected") && <div className="fy-ending-actions"><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><a className="button secondary" href="https://duet.loptrlab.com/">Explore DUET ↗</a></div>}
+      {current === "wembley_exit" && <div className="fy-ending-actions"><p>The concert is optional. Follow the real-world guide or stop here.</p><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/adventure/#make-an-adventure">Build your own adventure</Link></div>}
+      {current === "exit" && <div className="fy-ending-actions">
         <p>One way to leave another. Walk away from unfinished work and follow what still feels like yours.</p>
         <Link className="button primary" href="/every-day/#fans">Choose another story</Link>
         <a className="button secondary" href="https://notatoymerch.myshopify.com/products/filthy-yuck-comic">Explore the official FILTHY YUCK! comic ↗</a>

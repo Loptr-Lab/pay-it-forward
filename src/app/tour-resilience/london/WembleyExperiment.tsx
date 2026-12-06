@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const assetBase = process.env.GITHUB_PAGES ? "/pay-it-forward" : "";
 const announcement = "https://www.youtube.com/watch?v=nzUqnJb5Xaw";
@@ -12,8 +13,9 @@ export default function WembleyExperiment() {
       <div className="route-cards route-cards-balanced">
         <article className="route-card">
           <h3>A new Wolf&apos;s Gambit</h3>
-          <p>Start in London or bring your journey from another city. Decide how much time, walking and spending fit your day before you take the Deptford detour. In the proposed story, an upstairs stay unlocks the Secret Garden map and Room 5 adds the sigil clue.</p>
-          <p>The playable interoperability demo is available now. The illustrated travel adventure is in development.</p>
+          <p>Start in London, from another city or at home. Room #5 and the private garden belong to the original travel account, not a booking requirement. PIXIE’s illustrated clue carries the same fictional mark to any location. No physical sigil has been planted at the tavern.</p>
+          <p>Choose the free branching story, or try the separate playable interoperability demo.</p>
+          <p><Link className="button primary" href="/adventure/the-exit-is-still-free/">Begin The Exit Is Still Free ↗</Link></p>
           <p><a className="text-link" href="https://violet.daddyslittlemortis.com/review/wolfs-gambit/">Play the interoperability demo ↗</a></p>
           <p><a className="text-link" href="https://github.com/ibloud/violets-revenge/tree/main/review/wolfs-gambit">View the demo source on GitHub ↗</a></p>
         </article>
@@ -43,6 +45,7 @@ export default function WembleyExperiment() {
           </details>
           <ul>
             <li><a href={announcement}>Open the official announcement on YouTube</a></li>
+            <li><a href="https://www.facebook.com/share/1A5PEJQj44/">Play It Forward — Facebook concert announcement</a></li>
             <li><a href="https://www.ovoarena.co.uk/events/detail/ren">Venue listing and tickets</a></li>
             <li><a href="https://renmakesmerch.com/pages/live-shows">Ren&apos;s official show and ticket updates</a></li>
             <li><a href="https://www.ovoarena.co.uk/visit-us/accessibility">OVO Arena Wembley accessibility information</a></li>

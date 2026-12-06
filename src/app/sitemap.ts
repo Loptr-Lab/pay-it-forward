@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  return [
  {url:base+"/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:1},
  {url:base+"/adventure/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
- ...["/adventure/the-exit-is-still-free/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
+ ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
  {url:base+"/route/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
  {url:base+"/tour-resilience/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.7},
  {url:base+"/culture/unwritten-sister/",lastModified:new Date("2026-11-25"),changeFrequency:"monthly",priority:.8},
@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/every-day/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/field-notes/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.7},
+ {url:base+"/field-notes/build-the-experience-before-you-market/",lastModified:new Date("2026-12-06"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/from-prompt-to-proof/",lastModified:new Date("2026-12-02"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/who-defines-victory/",lastModified:new Date("2026-12-01"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/there-can-be-more-than-one/",lastModified:new Date("2026-11-28"),changeFrequency:"monthly",priority:.7},
