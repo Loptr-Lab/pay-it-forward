@@ -40,5 +40,25 @@ export default function PilotPage() {
       <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. Play the full route here, or use the <Link href="/tour-resilience/london/">London side quest</Link> to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
     </section>
     <Pilot start={start} scenes={scenes} />
+    <section className="fy-story-wrap" aria-label="Optional references">
+      <details><summary>London travel and history (optional)</summary>
+        <p>All clues are available in the text. These are ordinary public businesses, not participating puzzle sites. No booking, physical tokens, private access or purchases are needed. Check current transport, access and availability before travel.</p>
+        <ul>
+          <li>Fox &amp; Goose — <a href="https://www.foxandgoosehotel.co.uk/">hotel and history</a> · <a href="https://www.booking.com/hotel/gb/foxgoosehotel.html">Booking.com</a></li>
+          <li>Drayton Court — <a href="https://www.draytoncourtlondon.co.uk/">hotel and history</a> · <a href="https://www.booking.com/hotel/gb/the-drayton-court.html">Booking.com</a></li>
+          <li>Green Man — <a href="https://www.thegreenmanpubandhotel.london/">pub and hotel</a> · <a href="https://www.booking.com/hotel/gb/the-green-man-pub-and.html">Booking.com</a></li>
+          <li><a href="https://historicengland.org.uk/">Historic England</a> · <a href="https://tfl.gov.uk/plan-a-journey/">TfL journey planner</a></li>
+          <li><a href="https://www.ovoarena.co.uk/events/detail/ren">Official arena event</a> · <a href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook announcement</a></li>
+        </ul>
+      </details>
+      <details><summary>Music and design references (optional)</summary>
+        <p>Independent fan concept, not an official ARG or a claim of affiliation. The 2023 Money Game ARG informs the original puzzle structure. Slaughterhouse, Dead Wax and Secret Garden Party are listening or research leads, not official instructions. No lyrics or film footage are reproduced.</p>
+        <ul><li><a href="https://www.youtube.com/@RenMakesMusic">Ren’s official channel</a></li><li><a href="https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps">Atlas Obscura — branching story maps</a></li></ul>
+      </details>
+      <details><summary>Story map (contains spoilers)</summary>
+        <p>Room #5 → Secret Garden → original Obsidian junction and ending, OVO junction, or optional Yellow Door. The Yellow Door opens a separate story in a new tab, with return or exit choices here.</p>
+        <p>OVO junction ↔ three tavern records. The festival false lead reconnects to all three. The arena record leads to the cipher or back to the festival. Solving the cipher reveals the Veiled Dominion teaser; leaving without solving reaches the same free exit. Every scene has a path to an ending. This is a narrative map, not a travel route.</p>
+      </details>
+    </section>
   </main>;
 }
