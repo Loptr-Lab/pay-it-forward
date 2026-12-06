@@ -66,10 +66,19 @@ You put the ledger aside and turn toward a different musical story. A gig bill r
 
 === yellow_door ===
 The Yellow Door
-A yellow rectangle interrupts the wall. Beyond it Violet hears music from a realm she knows only through recordings. She is a visitor, not its resident or a member of its court. PIXIE offers an independent listening adventure, not a claim to another artist’s world.
+A yellow rectangle interrupts the wall. Music drifts through one opening; in another reflection, rain catches the light beneath an arch. PIXIE identifies two independent experiences, not a single shared world. Violet is free to follow the music, investigate the reflection or return.
 * [Follow the music to Sick Sick Soul.] -> sick_soul
+* [Explore the reflection of Derry.] -> derry_threshold
 * [Return to the garden.] -> garden
 * [Follow OVO.] -> wembley_junction
+* [Leave freely.] -> missed
+
+=== derry_threshold ===
+A Night in Derry · An optional review
+A red reflection flickers beneath the arch. PIXIE identifies a separate fan-made story study: Violet follows a clue, considers two optional games and chooses when to leave. The updated chapter is a review record, not a released crossover. No result or inventory passes between worlds.
+* [Return to the Yellow Door.] -> yellow_door
+* [Return to the garden.] -> garden
+* [Continue toward Wembley.] -> wembley_junction
 * [Leave freely.] -> missed
 
 === sick_soul ===
