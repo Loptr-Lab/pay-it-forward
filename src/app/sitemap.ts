@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  return [
  {url:base+"/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:1},
  {url:base+"/adventure/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
- ...["/adventure/the-exit-is-still-free/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
+ ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
  {url:base+"/route/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
  {url:base+"/tour-resilience/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.7},
  {url:base+"/culture/unwritten-sister/",lastModified:new Date("2026-11-25"),changeFrequency:"monthly",priority:.8},
