@@ -19,7 +19,8 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const atEnding = scene.choices.length === 0;
   const navigation = /^(Return to|Go back|Revisit|Leave|Miss the sigil|I didn't find|The garden is inaccessible|Read again|Take the exit)/i;
   const isSecondary = (choice: Scene["choices"][number]) => navigation.test(choice.label) || (current === "wembley_junction" && ["festival", "empire", "exit"].includes(choice.next)) || (current === "yellow_door" && choice.next === "wembley_junction") || (current === "derry_threshold" && choice.next === "wembley_junction");
-  const primaryChoices = scene.choices.filter(choice => !isSecondary(choice)).slice(0, 3);
+  const storyChoices = scene.choices.filter(choice => !isSecondary(choice));
+  const primaryChoices = current === "derry_threshold" ? scene.choices.filter(choice => ["yellow_door", "wembley_junction"].includes(choice.next)) : (storyChoices.length ? storyChoices : scene.choices.slice(0, 1)).slice(0, 3);
   const otherChoices = scene.choices.filter(choice => !primaryChoices.includes(choice));
   const panel = scenePanels[current];
   const renderChoice = ({ label, next }: Scene["choices"][number]) => <button key={label} type="button" onClick={() => move(next)}><span className="exit-choice-label">{label}</span><span aria-hidden="true">→</span></button>;
@@ -74,7 +75,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       {!atEnding && <div className="exit-decisions">
         {primaryChoices.length > 0 && <><h3>What will you do?</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
-        {otherChoices.length > 0 && <details key={current} className="exit-other-choices" open={primaryChoices.length === 0 ? true : undefined}><summary>{current === "wembley_junction" ? "Other records and ways to leave" : "Other paths, return or leave"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
+        {otherChoices.length > 0 && <details key={current} className="exit-other-choices"><summary>{current === "wembley_junction" ? "Other records and ways to leave" : "Other paths, return or leave"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
       </div>}
       {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
       {current === "missed" && <div className="fy-ending-actions"><Link className="button primary" href="/every-day/#fans">Choose another adventure</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Continue your journey</Link></div>}
