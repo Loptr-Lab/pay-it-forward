@@ -34,7 +34,7 @@ export default function AdventureAtlas() {
           </g>
           <g fill="none" stroke="currentColor" strokeWidth="1.2" strokeDasharray="4 3" markerEnd="url(#atlas-arrow)">
             <path d="M122 294 H113 V236 H121"/><path d="M219 294 H228 V236 H219"/>
-            <path d="M219 236 H230 V410 H219"/>
+            <path d="M119 236 H111 V410 H107"/>
             <path d="M121 236 H111 V470 H120"/>
           </g>
           <g fill="#22252f" stroke="#b3b8c9" strokeWidth="1.1">
@@ -44,7 +44,7 @@ export default function AdventureAtlas() {
             <rect x="5" y="216" width="102" height="40" rx="5"/><rect x="119" y="216" width="102" height="40" rx="5"/><rect x="233" y="216" width="102" height="40" rx="5" stroke="#f2ce58"/>
             <rect x="5" y="274" width="102" height="40" rx="5"/><rect x="119" y="274" width="102" height="40" rx="5"/><rect x="233" y="274" width="102" height="40" rx="5" stroke="#f2ce58"/>
             <rect x="5" y="332" width="102" height="40" rx="5" stroke="#90d7ab"/><rect x="119" y="332" width="102" height="40" rx="5"/><rect x="233" y="332" width="102" height="40" rx="5"/>
-            <rect x="119" y="390" width="102" height="40" rx="5" stroke="#90d7ab"/><rect x="233" y="390" width="102" height="40" rx="5" stroke="#90d7ab"/>
+            <rect x="5" y="390" width="102" height="40" rx="5" stroke="#90d7ab"/><rect x="119" y="390" width="102" height="40" rx="5" stroke="#90d7ab"/><rect x="233" y="390" width="102" height="40" rx="5" stroke="#90d7ab"/>
             <rect x="119" y="450" width="102" height="40" rx="5" stroke="#90d7ab"/>
           </g>
           <g fill="#f7f7fb" fontSize="10" textAnchor="middle">
@@ -63,7 +63,7 @@ export default function AdventureAtlas() {
             <text x="56" y="347">ENDING<tspan x="56" dy="12">DUET</tspan></text>
             <text x="170" y="347">Unclaimed Crown<tspan x="170" dy="12">Conflict resolved</tspan></text>
             <text x="284" y="347">Free Patreon<tspan x="284" dy="12">Optional</tspan></text>
-            <text x="170" y="405">ENDING<tspan x="170" dy="12">Crown or free exit</tspan></text>
+            <text x="56" y="405">ENDING<tspan x="56" dy="12">Unsolved free exit</tspan></text><text x="170" y="405">ENDING<tspan x="170" dy="12">Crown resolved</tspan></text>
             <text x="284" y="405">ENDING<tspan x="284" dy="12">Concert invitation</tspan></text>
             <text x="170" y="465">ENDING<tspan x="170" dy="12">FILTHY YUCK!</tspan></text>
           </g>
