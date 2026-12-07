@@ -20,7 +20,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const scene = scenes[current];
   const atEnding = scene.choices.length === 0;
   const video = videos[current];
-  const musicScene = !!video || ["sick_boi","unwritten_sister"].includes(current);
+  const musicScene = !!video || ["sick_boi","unwritten_sister","listening_windows"].includes(current);
   // Scene-local, owner-approved concept art. Never use the image as a clue or reveal an ending early.
   const artRoot = artworkSrc.replace(/road-to-wembley\.webp$/, "story-art/");
   const contextArt = { src: artworkSrc, width: 960, height: 1021, alt: "Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena.", caption: "Road to Wembley · original journey concept artwork, not a literal illustration of this scene." };

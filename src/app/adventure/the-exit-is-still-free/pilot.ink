@@ -39,7 +39,7 @@ At the turn in the path, the mark from the key appears again. No arrow this time
 Daddy’s Little Mortis · Obsidian Realm
 You touch the sigil. The garden path becomes a rail line. Every departure board is running a Black Friday countdown. One promises “BECOME YOURSELF. OFFER ENDS AT MIDNIGHT.” Violet notices the promise has no explanation of what she must give up. Beneath the board, someone has painted a small arrow toward the exit. Her companion reads the sign, then steps aside so she can see it too. The clock continues without waiting for either of them.
 * [Read the label in The Rebel’s window.] -> rebel
-* [Enter Inpatient Corridors.] -> corridors
+* [Listen to the musical windows.] -> listening_windows
 * [Play DUET at the board.] -> portal_duet
 * [Take the exit while the clock is still running.] -> obsidian_end
 
@@ -48,15 +48,6 @@ The Rebel
 There’s one black orchid in the Thanksgiving cornucopia. Nothing else. Above it, a gilded halo and scales of justice frame the label: “Thou Shalt Not Kill. Terms and Conditions Apply.” The placard says “Fine Print Sold Separately.”
 * [Return to the junction.] -> junction
 
-=== corridors ===
-Inpatient Corridors
-A door opens onto half an asylum set. The plaster ends at the edge of an uninked panel. One strip of lettering is still taped to the wall: “Collaboration continued in different directions.” A second door leads back to the same room. The exit arrow is still where you left it.
-* [Play Cooperative Corridors.] -> portal_corridors
-* [Play the original Yellow Door.] -> portal_yellow
-* [Explore the Sick Boi films.] -> sick_boi
-* [Return to the junction.] -> junction
-* [Walk out before anyone finishes the sign.] -> obsidian_end
-* [Try the yellow door.] -> yellow_door
 
 === obsidian_end ===
 Obsidian Realm · DUET
@@ -71,11 +62,12 @@ You put the ledger aside and turn toward a different musical story. A gig bill r
 === yellow_door ===
 The Yellow Door
 A yellow rectangle interrupts the wall. Music drifts through one opening; in another reflection, rain catches the light beneath an arch. Violet holds the key near the door, then lowers it. She recognizes neither world as her own. PIXIE identifies independent experiences, not a shared official canon. The music opens a second perspective on the road to Wembley.
-* [Follow Ren’s musical perspective.] -> ren_crutch
+* [Open Ren’s listening windows.] -> listening_windows
+* [Follow Ren’s separate musical perspective.] -> ren_crutch
 * [Play the original Yellow Door.] -> portal_yellow
 * [Enter A Night in Derry.] -> portal_derry
 * [Follow the music to Sick Sick Soul.] -> sick_soul
-* [Enter the Sick Boi film world.] -> sick_boi
+* [Observe the Sick Boi film references.] -> sick_boi
 * [Inspect the reflection of Derry.] -> derry_threshold
 * [Return to the garden.] -> garden
 * [Follow OVO.] -> wembley_junction
@@ -93,8 +85,9 @@ A red reflection flickers beneath the arch. Violet notices an arrow beneath it; 
 === sick_soul ===
 Sick Sick Soul · A visitor at the threshold
 Violet listens. Like a visitor meeting a sovereign in an unfamiliar realm, she can recognize the work without possessing the world that produced it. She leaves the threshold with respect and a new listening thread. The music leads to a public invitation: Ren’s Patreon offers a free membership. Joining is optional and does not grant private access or a role in the story.
+* [Open Ren’s listening windows.] -> listening_windows
 * [Follow the four-song narrative toward Wembley.] -> ren_crutch
-* [Enter the Sick Boi film world.] -> sick_boi
+* [Observe the Sick Boi film references.] -> sick_boi
 * [Continue to the concert announcement.] -> ren_end
 * [Return to the Yellow Door.] -> yellow_door
 
@@ -213,10 +206,6 @@ The original Yellow Door
 Enter the independent playable Ink pilot.
 * [Return to the Yellow Door junction.] -> yellow_door
 
-=== portal_corridors ===
-Cooperative Corridors
-Enter the independent board prototype about cooperation, consent and systemic pressure.
-* [Return to Inpatient Corridors.] -> corridors
 
 === portal_duet ===
 DUET
@@ -237,7 +226,7 @@ The June 2026 design preview opens with internal struggle and the offer of suppo
 
 === ren_blind ===
 2 / Blind Eyed
-The listening thread moves from pain toward avoidance and self-medication. Relief and escape are not the same thing. The next video carries the escalation.
+In this separate music-led reading, the listening thread moves from pain toward avoidance and self-medication. Relief and escape are not the same thing. The next video carries the escalation.
 * [Follow the escalation.] -> ren_story
 * [Return to Crutch.] -> ren_crutch
 * [Leave freely.] -> missed
@@ -252,17 +241,17 @@ The musical narrative reaches reckless confidence and false bravado. This chapte
 === ren_wrong ===
 4 / What Went Wrong
 A cautionary fictional account of impaired driving, a crash and its aftermath concludes the four-song sequence. This is not an assertion that the musicians experienced those events. The story can turn toward reflection, the Sick Boi film world or Wembley.
-* [Enter the Sick Boi film world.] -> sick_boi
+* [Open Ren’s island timeline, including Inpatient.] -> portal_ren_path
+* [Explore the Sick Boi film references.] -> sick_boi
 * [Continue toward Wembley.] -> wembley_convergence
 * [Return to So The Story Goes...] -> ren_story
 * [Leave freely.] -> missed
 
 === sick_boi ===
 SICK BOI · 2084
-In the supplied lore, the Great Collapse leaves a world of confinement, surveillance and forced labor. The Dominion pursues a cure; Pandora’s immunity disrupts its system. Her story belongs to that film world, not Veiled Dominion. The independent Inpatient Corridors game explores related questions about consent and institutional pressure.
+In the supplied lore, the Great Collapse leaves a world of confinement, surveillance and forced labor. The Dominion pursues a cure; Pandora’s immunity disrupts its system. Her story belongs to that film world, not Veiled Dominion. Violet observes the public work from outside this film world.
 * [Watch The Flame of Prometheus.] -> sick_flame
 * [Explore Pandora as the Unwritten Sister.] -> unwritten_sister
-* [Play Cooperative Corridors.] -> portal_corridors
 * [Return to the Yellow Door.] -> yellow_door
 * [Leave freely.] -> missed
 
@@ -278,7 +267,6 @@ SICK BOI · Episode 2 — Pandora’s Box
 The supplied scene account moves from confinement through dreamlike rooms, a labyrinth and a facility escape. The masked Rescuer is revealed at the end. The identity of the first-person character and the precise relationship of these scenes to Pandora require source confirmation.
 * [Explore Pandora through the Unwritten Sister.] -> unwritten_sister
 * [Continue to Slaughter House.] -> sick_slaughter
-* [Play Cooperative Corridors.] -> portal_corridors
 * [Return to Episode 1.] -> sick_flame
 * [Leave freely.] -> missed
 
@@ -295,14 +283,66 @@ The prophecy defines Pandora by what her body can offer the future. What would h
 Slaughter House · Ren ft. Kit
 The supplied visual account moves from isolation and coercive medical imagery through chains, confinement and symbolic rupture. The final reveal presents a confrontation with the self; the red dog emblem closes the video. These recurring motifs connect the viewing sequence without asserting literal chronology.
 * [Continue toward Wembley.] -> wembley_convergence
-* [Play Cooperative Corridors.] -> portal_corridors
 * [Return to Pandora’s Box.] -> sick_pandora
 * [Leave freely.] -> missed
 
 === wembley_convergence ===
 Wembley · Two journeys, one destination
-Violet’s route and the music-led route arrive at the same public concert destination. In our fictional framing they remain two perspectives, not evidence of a private meeting, artist participation or official crossover.
+Violet’s route and Ren’s independent musical perspective point toward the same public concert destination. In our fictional framing they remain two perspectives, not evidence of a private meeting, artist participation or official crossover.
 * [Follow Violet’s OVO mystery.] -> wembley_junction
-* [Revisit Ren’s musical perspective.] -> ren_crutch
+* [Follow Ren’s island timeline.] -> portal_ren_path
 * [Return to the Secret Garden.] -> garden
 * [Leave freely.] -> wembley_exit
+
+=== listening_windows ===
+Listening windows · Ren’s experience
+Violet remains outside the events. PIXIE offers three public songs as windows into the independent Inpatient collaboration and its themes. No passage into the institution, shared game or invented Inpatient storyline is implied.
+* [Listen to Lunatic Lullaby.] -> window_lunatic
+* [Listen to Caskets.] -> window_caskets
+* [Listen to Tarantula.] -> window_tarantula
+* [Explore Ren’s island timeline.] -> portal_ren_path
+* [Return to the Yellow Door.] -> yellow_door
+* [Leave freely.] -> missed
+
+=== window_lunatic ===
+Lunatic Lullaby · Listening window
+Violet listens to the collaboration from her own perspective. This is a musical reference, not a scene of Violet experiencing Inpatient.
+* [Return to the listening windows.] -> listening_windows
+* [Continue toward Wembley.] -> wembley_convergence
+* [Leave freely.] -> missed
+
+=== window_caskets ===
+Caskets · Remembrance
+Violet reflects on mortality, memory and letting go. Daddy’s Little Mortis is our independent creative response to the subject of death, not an artist-endorsed brand.
+* [Explore Daddy’s Little Mortis.] -> portal_mortis
+* [Return to the listening windows.] -> listening_windows
+* [Continue toward Wembley.] -> wembley_convergence
+* [Leave freely.] -> missed
+
+=== window_tarantula ===
+Tarantula · Learning
+The collaboration leads to a different kind of discovery: Johnson, our existing scripted music tutor, and the original playable music/code exercise. Neither requires the artist’s participation or reproduces the recording.
+* [Open Johnson.] -> portal_johnson
+* [Play the music/code exercise.] -> portal_tarantula
+* [Return to the listening windows.] -> listening_windows
+* [Leave freely.] -> missed
+
+=== portal_ren_path ===
+Ren’s independent island timeline
+The musical and creative path belongs on Ren’s Rhapsody island.
+* [Return to the listening windows.] -> listening_windows
+
+=== portal_mortis ===
+Daddy’s Little Mortis
+Independent creative work on remembrance.
+* [Return to Caskets.] -> window_caskets
+
+=== portal_johnson ===
+Johnson
+The existing scripted music tutor.
+* [Return to Tarantula.] -> window_tarantula
+
+=== portal_tarantula ===
+Playable music/code exercise
+The existing original music learning prototype.
+* [Return to Tarantula.] -> window_tarantula
