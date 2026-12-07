@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
+import { portals, videos } from "./routes";
 
 type Scene = {
   title: string;
@@ -12,10 +13,14 @@ type Scene = {
 
 export default function Pilot({ start, scenes, artworkSrc }: { start: string; scenes: Record<string, Scene>; artworkSrc: string }) {
   const [trail, setTrail] = useState<string[]>([start]);
+  const [loadedVideo, setLoadedVideo] = useState<string | null>(null);
+  useEffect(() => { const entry = new URLSearchParams(window.location.search).get("scene"); if (entry === "unwritten_sister" && scenes[entry]) setTrail([start, entry]); }, [start, scenes]);
   const heading = useRef<HTMLHeadingElement>(null);
   const current = trail[trail.length - 1];
   const scene = scenes[current];
   const atEnding = scene.choices.length === 0;
+  const video = videos[current];
+  const musicScene = !!video || ["sick_boi","unwritten_sister"].includes(current);
   // Scene-local, owner-approved concept art. Never use the image as a clue or reveal an ending early.
   const artRoot = artworkSrc.replace(/road-to-wembley\.webp$/, "story-art/");
   const contextArt = { src: artworkSrc, width: 960, height: 1021, alt: "Four manga concept panels showing a Black traveler in a purple coat arriving in London, finding a chess piece and a Room 5 clue, and meeting a companion outside Wembley Arena.", caption: "Road to Wembley · original journey concept artwork, not a literal illustration of this scene." };
@@ -26,28 +31,28 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const navigation = /^(Return to|Go back|Revisit|Leave|Miss the sigil|I didn't find|The garden is inaccessible|Read again|Take the exit)/i;
   const isSecondary = (choice: Scene["choices"][number]) => navigation.test(choice.label) || (current === "wembley_junction" && ["festival", "empire", "exit"].includes(choice.next)) || (current === "yellow_door" && choice.next === "wembley_junction") || (current === "derry_threshold" && choice.next === "wembley_junction");
   const storyChoices = scene.choices.filter(choice => !isSecondary(choice));
-  const primaryChoices = current === "derry_threshold" ? scene.choices.filter(choice => ["yellow_door", "wembley_junction"].includes(choice.next)) : (storyChoices.length ? storyChoices : scene.choices.slice(0, 1)).slice(0, 3);
+  const primaryChoices = (storyChoices.length ? storyChoices : scene.choices.slice(0, 1)).slice(0, 3);
   const exitChoices = scene.choices.filter(choice => !primaryChoices.includes(choice) && /^(Leave|Miss the sigil|I didn't find|The garden is inaccessible|Take the exit)/i.test(choice.label));
   const otherChoices = scene.choices.filter(choice => !primaryChoices.includes(choice) && !exitChoices.includes(choice));
-  const renderChoice = ({ label, next }: Scene["choices"][number]) => <button key={label} type="button" onClick={() => move(next)}><span className="exit-choice-label">{label}</span><span aria-hidden="true">→</span></button>;
+  const renderChoice = ({ label, next }: Scene["choices"][number]) => portals[next] ? (portals[next].startsWith("/") ? <Link key={label} className="exit-portal-choice" href={portals[next]} target="_blank" rel="noopener noreferrer"><span className="exit-choice-label">{label} (new tab)</span><span aria-hidden="true">↗</span></Link> : <a key={label} className="exit-portal-choice" href={portals[next]} target="_blank" rel="noopener noreferrer"><span className="exit-choice-label">{label} (new tab)</span><span aria-hidden="true">↗</span></a>) : <button key={label} type="button" onClick={() => move(next)}><span className="exit-choice-label">{label}</span><span aria-hidden="true">→</span></button>;
 
   function move(next: string) {
-    flushSync(() => setTrail(previous => [...previous, next]));
+    flushSync(() => {setLoadedVideo(null);setTrail(previous => [...previous, next]);});
     heading.current?.focus();
   }
 
   function goBack() {
     if (trail.length < 2) return;
-    flushSync(() => setTrail(previous => previous.slice(0, -1)));
+    flushSync(() => {setLoadedVideo(null);setTrail(previous => previous.slice(0, -1));});
     heading.current?.focus();
   }
 
   function restart() {
-    flushSync(() => setTrail([start]));
+    flushSync(() => {setLoadedVideo(null);setTrail([start]);});
     heading.current?.focus();
   }
 
-  return <section id="play-story" className="fy-story-wrap exit-reader" aria-label="Play the pilot" tabIndex={-1}>
+  return <section id="play-story" className={`fy-story-wrap exit-reader${musicScene ? " exit-music-reader" : ""}`} aria-label="Play the pilot" tabIndex={-1}>
     <div className="fy-story-panel">
       <div className="exit-story-tools">
         <button type="button" onClick={goBack} disabled={trail.length < 2}>← Previous choice</button>
@@ -56,6 +61,11 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       <p className="exit-scene-status" role="status">{atEnding ? "Story ending · choose what comes next" : "Your current scene"}</p>
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
+      {video && <section className="exit-video" aria-label={video.title}><h3>{video.title}</h3>{video.warning && <p className="fy-disclaimer">Content note: {video.warning}</p>}{loadedVideo === current ? <iframe title={video.title} src={`https://www.youtube-nocookie.com/embed/${video.id}`} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /> : <button className="button secondary" type="button" onClick={() => setLoadedVideo(current)}>Load video</button>}<p><a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">Watch on YouTube (new tab)</a> · Optional playback; loading connects to YouTube.</p></section>}
+      {current === "sick_boi" && <p><a href="https://youtube.com/playlist?list=PLHbj3Gti2ieMOnRfdDEmwsUEd3KWtzyI8" target="_blank" rel="noopener noreferrer">Sick Boi film playlist (new tab)</a></p>}
+      {(current === "sick_boi" || current === "sick_slaughter") && <details><summary>Clothing and merchandise (optional)</summary><p><a href="https://sickboi.com/" target="_blank" rel="noopener noreferrer">Sick Boi</a> · <a href="https://renmakesmerch.com/" target="_blank" rel="noopener noreferrer">Ren makes merch</a>. No purchase affects the story.</p></details>}
+      {current === "wembley_convergence" && <p><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley travel and concert information</Link></p>}
+      {scene.choices.some(choice => portals[choice.next]) && <p className="fy-disclaimer">Independent adventures open in a new tab. Return to this tab to resume your current scene. No shared scores or inventory.</p>}
       {trail.length > 1 && trail[trail.length - 2] === current && ["fox", "drayton", "green"].includes(current) && <p className="exit-scene-status" role="status">That entry does not match the record. Check the clue again, or return.</p>}
       {current === "replica" && <figure>
         <svg viewBox="0 0 320 170" role="img" aria-labelledby="clue-title clue-desc" style={{width:"100%",maxWidth:"320px",height:"auto"}}>
@@ -76,8 +86,6 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
         <p>The illustrated copy and the remembered key carry the same fictional mark. Touch the sigil here or follow OVO. No real-world access is necessary.</p>
       </details>}
       {current === "sick_soul" && <p><a className="fy-official-link" href="https://www.patreon.com/cw/renmakesmusic" target="_blank" rel="noopener noreferrer">Join Ren’s Patreon for free (optional, new tab) ↗</a></p>}
-      {current === "yellow_door" && <p><a className="fy-official-link" href="https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/" target="_blank" rel="noopener noreferrer">Open the independent Yellow Door pilot (new tab) ↗</a></p>}
-      {current === "derry_threshold" && <p><a className="fy-official-link" href="https://github.com/ibloud/sewers-and-shadows-bot/blob/main/docs/CHAPTER-REVIEW.md" target="_blank" rel="noopener noreferrer">Review A Night in Derry — story and gameplay evidence (new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       {!atEnding && <div className="exit-decisions">
         {primaryChoices.length > 0 && <><h3>What will you do?</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
@@ -86,8 +94,8 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       </div>}
       {current === "obsidian_end" && <div className="fy-ending-actions"><a className="button primary" href="https://duet.loptrlab.com/">Play DUET ↗</a><Link className="button secondary" href="/every-day/#fans">Choose another adventure</Link></div>}
       {current === "missed" && <div className="fy-ending-actions"><Link className="button primary" href="/every-day/#fans">Choose another adventure</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Continue your journey</Link></div>}
-      {current === "ren_end" && <div className="fy-ending-actions"><a className="button primary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Official concert and travel information</Link></div>}
-      {(current === "crown_end" || current === "crown_rejected") && <div className="fy-ending-actions"><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><a className="button secondary" href="https://duet.loptrlab.com/">Explore DUET ↗</a></div>}
+      {current === "ren_end" && <div className="fy-ending-actions"><button className="button primary" type="button" onClick={() => move("wembley_convergence")}>Continue to the shared Wembley scene</button><a className="button primary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">Official concert and travel information</Link></div>}
+      {(current === "crown_end" || current === "crown_rejected") && <div className="fy-ending-actions"><button className="button primary" type="button" onClick={() => move("wembley_convergence")}>Continue to the shared Wembley scene</button><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><a className="button secondary" href="https://duet.loptrlab.com/">Explore DUET ↗</a></div>}
       {current === "wembley_exit" && <div className="fy-ending-actions"><p>The concert is optional. Follow the real-world guide or stop here.</p><Link className="button primary" href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><a className="button secondary" href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook concert announcement ↗</a><Link className="button secondary" href="/adventure/#make-an-adventure">Build your own adventure</Link></div>}
       {current === "exit" && <div className="fy-ending-actions">
         <p>One way to leave another. Walk away from unfinished work and follow what still feels like yours.</p>
@@ -101,9 +109,9 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
         <Link href="/every-day/#fans">Choose another story</Link>
       </div>
     </div>
-    <aside className="exit-story-art" aria-label="Story artwork">
+    {!musicScene && <aside className="exit-story-art" aria-label="Story artwork">
       <figure key={art.src} className="exit-concept-art"><img src={art.src} width={art.width} height={art.height} alt={art.alt} decoding="async" onError={(event) => { event.currentTarget.hidden = true; }} /><figcaption>{art.caption}</figcaption></figure>
       <p>All clues and decisions are available in the story text.</p>
-    </aside>
+    </aside>}
   </section>;
 }

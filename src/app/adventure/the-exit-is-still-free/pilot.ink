@@ -39,7 +39,8 @@ At the turn in the path, the mark from the key appears again. No arrow this time
 Daddy’s Little Mortis · Obsidian Realm
 You touch the sigil. The garden path becomes a rail line. Every departure board is running a Black Friday countdown. One promises “BECOME YOURSELF. OFFER ENDS AT MIDNIGHT.” Violet notices the promise has no explanation of what she must give up. Beneath the board, someone has painted a small arrow toward the exit. Her companion reads the sign, then steps aside so she can see it too. The clock continues without waiting for either of them.
 * [Read the label in The Rebel’s window.] -> rebel
-* [Explore Inpatient Corridors.] -> corridors
+* [Enter Inpatient Corridors.] -> corridors
+* [Play DUET at the board.] -> portal_duet
 * [Take the exit while the clock is still running.] -> obsidian_end
 
 === rebel ===
@@ -50,6 +51,9 @@ There’s one black orchid in the Thanksgiving cornucopia. Nothing else. Above i
 === corridors ===
 Inpatient Corridors
 A door opens onto half an asylum set. The plaster ends at the edge of an uninked panel. One strip of lettering is still taped to the wall: “Collaboration continued in different directions.” A second door leads back to the same room. The exit arrow is still where you left it.
+* [Play Cooperative Corridors.] -> portal_corridors
+* [Play the original Yellow Door.] -> portal_yellow
+* [Explore the Sick Boi films.] -> sick_boi
 * [Return to the junction.] -> junction
 * [Walk out before anyone finishes the sign.] -> obsidian_end
 * [Try the yellow door.] -> yellow_door
@@ -66,16 +70,21 @@ You put the ledger aside and turn toward a different musical story. A gig bill r
 
 === yellow_door ===
 The Yellow Door
-A yellow rectangle interrupts the wall. Music drifts through one opening; in another reflection, rain catches the light beneath an arch. Violet holds the key near the door, then lowers it. She recognizes neither world as her own. PIXIE identifies two independent experiences, not a single shared world. She can listen, investigate the reflection, or choose another path.
+A yellow rectangle interrupts the wall. Music drifts through one opening; in another reflection, rain catches the light beneath an arch. Violet holds the key near the door, then lowers it. She recognizes neither world as her own. PIXIE identifies independent experiences, not a shared official canon. The music opens a second perspective on the road to Wembley.
+* [Follow Ren’s musical perspective.] -> ren_crutch
+* [Play the original Yellow Door.] -> portal_yellow
+* [Enter A Night in Derry.] -> portal_derry
 * [Follow the music to Sick Sick Soul.] -> sick_soul
-* [Explore the reflection of Derry.] -> derry_threshold
+* [Enter the Sick Boi film world.] -> sick_boi
+* [Inspect the reflection of Derry.] -> derry_threshold
 * [Return to the garden.] -> garden
 * [Follow OVO.] -> wembley_junction
 * [Leave freely.] -> missed
 
 === derry_threshold ===
 A Night in Derry · An optional review
-A red reflection flickers beneath the arch. Violet notices an arrow beneath it; the balloon-shaped reflection carries no arrow at all. The clue seems familiar, but that is not proof. PIXIE identifies A Night in Derry as a separate fan-made review chapter where a player follows evidence and can decline both games. The threshold is not yet an entry into a verified released crossover. Violet keeps the key and the decision to leave; no result or inventory passes between worlds.
+A red reflection flickers beneath the arch. Violet notices an arrow beneath it; the balloon-shaped reflection carries no arrow at all. The clue seems familiar, but that is not proof. PIXIE identifies A Night in Derry as a separate fan-made review chapter where a player follows evidence and can decline both games. Violet keeps the key and can enter the independent playable chapter; no score or inventory passes between worlds.
+* [Play A Night in Derry.] -> portal_derry
 * [Return to the Yellow Door.] -> yellow_door
 * [Return to the garden.] -> garden
 * [Continue toward Wembley.] -> wembley_junction
@@ -84,6 +93,8 @@ A red reflection flickers beneath the arch. Violet notices an arrow beneath it; 
 === sick_soul ===
 Sick Sick Soul · A visitor at the threshold
 Violet listens. Like a visitor meeting a sovereign in an unfamiliar realm, she can recognize the work without possessing the world that produced it. She leaves the threshold with respect and a new listening thread. The music leads to a public invitation: Ren’s Patreon offers a free membership. Joining is optional and does not grant private access or a role in the story.
+* [Follow the four-song narrative toward Wembley.] -> ren_crutch
+* [Enter the Sick Boi film world.] -> sick_boi
 * [Continue to the concert announcement.] -> ren_end
 * [Return to the Yellow Door.] -> yellow_door
 
@@ -100,6 +111,7 @@ A ledger circles three London taverns and a portrait of a crowned spirit. Violet
 * [Green Man: the sign.] -> green
 * [Follow the festival slip.] -> festival
 * [Compare the arena record.] -> empire
+* [Meet the musical perspective at Wembley.] -> wembley_convergence
 * [Return to the garden.] -> garden
 * [Leave freely.] -> wembley_exit
 * [Choose another music adventure.] -> exit
@@ -190,3 +202,107 @@ Violet looks at the crown and then at her companion. Neither reaches for it. Tog
 The Exit Is Still Free · Wembley
 PIXIE closes the ledger at your request. You decide not to pursue the mystery further. You do not claim to have solved it, and you do not owe it another moment. Your journey ends here; the concert announcement is an optional next experience.
 -> END
+
+=== portal_derry ===
+A Night in Derry
+Enter the independent playable chapter with Float Chess and Float Cards.
+* [Return to the Yellow Door.] -> yellow_door
+
+=== portal_yellow ===
+The original Yellow Door
+Enter the independent playable Ink pilot.
+* [Return to the Yellow Door junction.] -> yellow_door
+
+=== portal_corridors ===
+Cooperative Corridors
+Enter the independent board prototype about cooperation, consent and systemic pressure.
+* [Return to Inpatient Corridors.] -> corridors
+
+=== portal_duet ===
+DUET
+Enter the separate tactical game.
+* [Return to the Obsidian junction.] -> junction
+
+=== portal_sister ===
+The Unwritten Sister
+Explore the existing Cultural Rabbit Hole research quest.
+* [Return to Pandora’s story.] -> unwritten_sister
+
+=== ren_crutch ===
+Ren’s musical perspective · 1 / Crutch
+The June 2026 design preview opens with internal struggle and the offer of support. This is a fictional reading of the music, not a reconstruction of the artist’s life. The videos are optional; the original text carries the narrative.
+* [Follow the desire for escape.] -> ren_blind
+* [Return to the Yellow Door.] -> yellow_door
+* [Leave freely.] -> missed
+
+=== ren_blind ===
+2 / Blind Eyed
+The listening thread moves from pain toward avoidance and self-medication. Relief and escape are not the same thing. The next video carries the escalation.
+* [Follow the escalation.] -> ren_story
+* [Return to Crutch.] -> ren_crutch
+* [Leave freely.] -> missed
+
+=== ren_story ===
+3 / So The Story Goes...
+The musical narrative reaches reckless confidence and false bravado. This chapter reads the performance as a mask for distress, not evidence about the performers.
+* [Follow the consequences.] -> ren_wrong
+* [Return to Blind Eyed.] -> ren_blind
+* [Leave freely.] -> missed
+
+=== ren_wrong ===
+4 / What Went Wrong
+A cautionary fictional account of impaired driving, a crash and its aftermath concludes the four-song sequence. This is not an assertion that the musicians experienced those events. The story can turn toward reflection, the Sick Boi film world or Wembley.
+* [Enter the Sick Boi film world.] -> sick_boi
+* [Continue toward Wembley.] -> wembley_convergence
+* [Return to So The Story Goes...] -> ren_story
+* [Leave freely.] -> missed
+
+=== sick_boi ===
+SICK BOI · 2084
+In the supplied lore, the Great Collapse leaves a world of confinement, surveillance and forced labor. The Dominion pursues a cure; Pandora’s immunity disrupts its system. Her story belongs to that film world, not Veiled Dominion. The independent Inpatient Corridors game explores related questions about consent and institutional pressure.
+* [Watch The Flame of Prometheus.] -> sick_flame
+* [Explore Pandora as the Unwritten Sister.] -> unwritten_sister
+* [Play Cooperative Corridors.] -> portal_corridors
+* [Return to the Yellow Door.] -> yellow_door
+* [Leave freely.] -> missed
+
+=== sick_flame ===
+SICK BOI · Episode 1 — The Flame of Prometheus
+The supplied reference introduces the film world and the myth of stolen knowledge and defiance. The exact scene-by-scene sequence is still missing; consult the original video.
+* [Continue to Pandora’s Box.] -> sick_pandora
+* [Return to Sick Boi.] -> sick_boi
+* [Leave freely.] -> missed
+
+=== sick_pandora ===
+SICK BOI · Episode 2 — Pandora’s Box
+The supplied scene account moves from confinement through dreamlike rooms, a labyrinth and a facility escape. The masked Rescuer is revealed at the end. The identity of the first-person character and the precise relationship of these scenes to Pandora require source confirmation.
+* [Explore Pandora through the Unwritten Sister.] -> unwritten_sister
+* [Continue to Slaughter House.] -> sick_slaughter
+* [Play Cooperative Corridors.] -> portal_corridors
+* [Return to Episode 1.] -> sick_flame
+* [Leave freely.] -> missed
+
+=== unwritten_sister ===
+Pandora · The Unwritten Sister
+The prophecy defines Pandora by what her body can offer the future. What would her own account say? PIXIE places her story beside Violet’s original Unwritten Sister archetype: neither woman is merely a role assigned by someone else. This is an editorial parallel and a question of agency, not a claim that Pandora is Violet, that they are literal sisters, or that the artists share canon.
+* [Follow Pandora’s film thread.] -> sick_pandora
+* [Explore the Unwritten Sister quest.] -> portal_sister
+* [Continue to Slaughter House.] -> sick_slaughter
+* [Return to the Yellow Door.] -> yellow_door
+* [Leave freely.] -> missed
+
+=== sick_slaughter ===
+Slaughter House · Ren ft. Kit
+The supplied visual account moves from isolation and coercive medical imagery through chains, confinement and symbolic rupture. The final reveal presents a confrontation with the self; the red dog emblem closes the video. These recurring motifs connect the viewing sequence without asserting literal chronology.
+* [Continue toward Wembley.] -> wembley_convergence
+* [Play Cooperative Corridors.] -> portal_corridors
+* [Return to Pandora’s Box.] -> sick_pandora
+* [Leave freely.] -> missed
+
+=== wembley_convergence ===
+Wembley · Two journeys, one destination
+Violet’s route and the music-led route arrive at the same public concert destination. In our fictional framing they remain two perspectives, not evidence of a private meeting, artist participation or official crossover.
+* [Follow Violet’s OVO mystery.] -> wembley_junction
+* [Revisit Ren’s musical perspective.] -> ren_crutch
+* [Return to the Secret Garden.] -> garden
+* [Leave freely.] -> wembley_exit

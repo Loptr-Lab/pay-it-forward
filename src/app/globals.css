@@ -481,3 +481,9 @@
 /* Local manga artwork changes with the current scene; clues and endings remain in text. */
 .exit-adventure .exit-story-art .exit-concept-art{margin:0;padding:0;border-top:0}
 .exit-adventure .exit-story-art img[hidden]{display:none}
+
+.exit-adventure .fy-choices .exit-portal-choice{display:flex;justify-content:space-between;align-items:center;gap:.6rem;min-height:3rem;padding:.85rem 1rem;border:1px solid #696173;border-radius:.5rem;background:#0c0c12;color:var(--text);font-weight:600;font-size:1.0625rem;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+.exit-adventure .fy-choices .exit-portal-choice:hover{border-color:var(--lime);color:var(--lime)}
+.exit-adventure .exit-reader.exit-music-reader{grid-template-columns:minmax(0,1fr);max-width:52rem}
+.exit-adventure .exit-video{margin:1rem 0;min-width:0}
+.exit-adventure .exit-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#09090d}
