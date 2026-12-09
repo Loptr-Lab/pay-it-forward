@@ -65,6 +65,7 @@ export default function Page() {
       <p><strong>The exit is still free. Access should not be an afterthought.</strong></p>
       <p><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link> · <Link href="/field-notes/build-the-experience-before-you-market/">Previous: Field Notes 020</Link></p>
       <p><em>Independent educational commentary, not legal advice. No affiliation with Ren, his management, AEG, AXS or OVO Arena Wembley is claimed. Reported technical difficulties do not establish a legal violation. The actual technical cause, scale and economic losses remain unknown.</em></p>
+      <h2>December 9 follow-up: a separate path to access</h2><p>Public exhibition of a concert feed is a potential licensed extension, not a workaround for ticketing or an announced Wembley broadcast. <Link href="/field-notes/when-the-audience-becomes-the-infrastructure/">Field Notes 022</Link> examines Minneapolis as an independent local pilot, including territorial restrictions, licensing, accessible ticketing and a fallback that does not require Ren.</p>
       <h2>Sources and further reading</h2>
       <ul>
         <li><a href="https://www.reddit.com/r/ren/comments/1yg3iv2/from_connor_rens_manager/">Public repost of statement attributed to Connor, December 8, 2026</a> (including attributed customer accounts).</li>
