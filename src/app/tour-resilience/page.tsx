@@ -39,6 +39,18 @@ export default function TourResiliencePage() {
       <div className="hero-actions"><Link className="button primary" href="/route/">VIEW TOUR MAP ↗</Link><Link className="button secondary" href="/tour-side-quests/">CITY SIDE QUESTS ↗</Link><Link className="button secondary" href="/adventure/#make-an-adventure">BUILD YOUR ADVENTURE ↗</Link></div>
     </section>
 
+    <section className="route-stops" id="minneapolis-pilot" aria-labelledby="minneapolis-title">
+      <p className="eyebrow">REAL-WORLD SCENARIO · PROPOSED FOR REVIEW</p><h2 id="minneapolis-title">MINNEAPOLIS: ONE PERFORMANCE, MORE COMMUNITIES.</h2>
+      <p>Plan B can support a local, artist-independent event with original music, cinematic storytelling and the free adventure. An authorized Wembley satellite screening is an optional extension, not a confirmed broadcast or an event announcement. No Ren participation, venue booking or licensing agreement is assumed.</p>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card"><h3>Independent baseline</h3><p>Local creators, accessible admission and original rights-cleared content. The online adventure remains free. Validate venue, compensation, insurance and budget before launch.</p></article>
+        <article className="route-card"><h3>Licensed screening only</h3><p>Obtain public exhibition, US territorial, audiovisual, music and promotional permissions in writing. A household stream or ordinary venue music license is not sufficient. Honor blackout and exclusivity conditions; negotiate an authorized exception or delayed screening.</p></article>
+        <article className="route-card"><h3>Admission and failure recovery</h3><p>Confirm venue ticketing terms, accessibility, capacity, all-in pricing, refunds, feed redundancy and consent. Atmosphere Tickets is a proposed candidate subject to readiness and contractual approval. No screening admission sales before clearance.</p></article>
+        <article className="route-card"><h3>Keep the exit free</h3><p>If permission is denied or the screening is unavailable, the separately viable local program and free story remain. For a paid screening disruption, honor the disclosed refund or authorized replay terms; no forced substitution.</p></article>
+      </div>
+      <div className="hero-actions"><Link className="button primary" href="/field-notes/when-the-audience-becomes-the-infrastructure/">READ FIELD NOTES 022 ↗</Link><Link className="button secondary" href="/adventure/the-exit-is-still-free/">PLAY THE FREE ADVENTURE ↗</Link></div>
+    </section>
+
     <section className="route-stops">
       <p className="eyebrow">ROUTING REVIEW · ADVISORY FLAGS</p><h2>WHERE THE SCHEDULE<br/>NEEDS A HUMAN CHECK.</h2>
       <p className="route-note">Calendar spacing alone cannot establish feasibility. These flags identify transitions that deserve a routing review—not a prediction of missed flights or a claim that the tour is overbooked.</p>
