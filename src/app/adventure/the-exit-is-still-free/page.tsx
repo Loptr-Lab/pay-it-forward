@@ -66,6 +66,10 @@ export default function PilotPage() {
           <li><a href="https://www.ovoarena.co.uk/events/detail/ren">Official arena event</a> · <a href="https://www.facebook.com/share/1A5PEJQj44/">Our Facebook announcement</a></li>
         </ul>
       </details>
+      <details><summary>Minneapolis real-world scenario (optional)</summary>
+        <p>Explore the proposed independent local experience and the conditions for a licensed concert screening. This is a planning reference, not a playable story branch, confirmed event or requirement for finishing the adventure.</p>
+        <p><Link className="text-link" href="/tour-resilience/#minneapolis-pilot">Explore Plan B: Minneapolis ↗</Link></p>
+      </details>
       <details><summary>Music and design references (optional)</summary>
         <p>Independent fan concept, not an official ARG or a claim of affiliation. The 2023 Money Game ARG informs the original puzzle structure. Slaughterhouse, Dead Wax and Secret Garden Party are listening or research leads, not official instructions. No lyrics or film footage are reproduced.</p>
         <ul><li><a href="https://www.youtube.com/@RenMakesMusic">Ren’s official channel</a></li><li><a href="https://www.atlasobscura.com/articles/cyoa-choose-your-own-adventure-maps">Atlas Obscura — branching story maps</a></li></ul>
