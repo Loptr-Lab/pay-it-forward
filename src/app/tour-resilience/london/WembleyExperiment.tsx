@@ -16,6 +16,8 @@ export default function WembleyExperiment() {
           <p>Start in London, from another city or at home. Room #5 and the private garden belong to the original travel account, not a booking requirement. PIXIE’s illustrated clue carries the same fictional mark to any location. No physical sigil has been planted at the tavern.</p>
           <p>Choose the free branching story, or try the separate playable interoperability demo.</p>
           <p><Link className="button primary" href="/adventure/the-exit-is-still-free/">Begin The Exit Is Still Free ↗</Link></p>
+          <p>Not travelling to London? Explore the proposed Minneapolis local experience, with an optional concert screening only if licensed. No event or broadcast is confirmed.</p>
+          <p><Link className="text-link" href="/tour-resilience/#minneapolis-pilot">Explore Plan B: Minneapolis ↗</Link></p>
           <p><a className="text-link" href="https://violet.daddyslittlemortis.com/review/wolfs-gambit/">Play the interoperability demo ↗</a></p>
           <p><a className="text-link" href="https://github.com/ibloud/violets-revenge/tree/main/review/wolfs-gambit">View the demo source on GitHub ↗</a></p>
         </article>
