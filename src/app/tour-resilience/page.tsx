@@ -72,9 +72,23 @@ export default function TourResiliencePage() {
       <p className="route-note">Build in public: invite local producers, maritime event operators, recording engineers, accessibility reviewers and rights-cleared distribution partners to review the scoped proposal through <a href="https://github.com/Loptr-Lab/pay-it-forward/issues">the existing project issue tracker</a>. Public feedback is not a booking or a commitment to unpaid production work. Publish decisions and aggregate test results, never sensitive artist information.</p>
     </section>
 
+    <section className="route-stops" id="audience-voice" aria-labelledby="audience-voice-title">
+      <p className="eyebrow">CURRENT ADVISORY · TICKETING + ACCESSIBILITY · DECEMBER 11, 2026</p>
+      <h2 id="audience-voice-title">WHERE AUDIENCE ACCESS<br/>NEEDS A HUMAN CHECK.</h2>
+      <p className="route-note">Ren · OVO Arena Wembley · March 27, 2027. General-sale tickets are reported sold out in the artist&apos;s December 11 public update, as relayed to Play It Forward. Fans have reported waiting-room and purchase failures across AXS and Ticketmaster, alongside concerns about resale listings. The cause, scale and inventory allocation have not been independently established. A sellout alone does not establish a fair or unfair purchasing process.</p>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card"><h3>Ticketing · reported sold out</h3><p>Check the <a href="https://www.ovoarena.co.uk/events/detail/ren">official Wembley listing</a> for current availability and authorized resale. Do not treat a third-party listing as confirmed inventory or buy from an unverified seller.</p></article>
+        <article className="route-card"><h3>Accessibility · proposal only</h3><p>The artist has reportedly discussed exploring a dedicated performance for disabled audiences. Date, capacity, eligibility, access arrangements and tickets remain unconfirmed. Do not make travel or purchase commitments on that basis.</p></article>
+        <article className="route-card"><h3>Audience voice · evidence and escalation</h3><p>Save dated error messages and queue details privately. Contact the relevant provider through <a href="https://axssupportuk.axs.com/hc/en-gb/requests/new">AXS support</a> or <a href="https://help.ticketmaster.co.uk/">Ticketmaster support</a>; share accessibility barriers with <a href="https://attitudeiseverything.org.uk/audiences/share-your-feedback-with-us/">Attitude is Everything</a> and systemic market concerns with the <a href="https://www.gov.uk/guidance/tell-the-cma-about-a-competition-or-market-problem">CMA</a>. No personal case records in public issues.</p></article>
+        <article className="route-card"><h3>Artist welfare · protect creative time</h3><p>Direct service complaints to providers, not the performer. Leave any further show planning to authorized teams. Independent participation and the free adventure remain available without an artist commitment or a concert ticket.</p></article>
+      </div>
+      <div className="hero-actions"><Link className="button primary" href="/field-notes/who-speaks-for-the-audience/">READ FIELD NOTES 023 ↗</Link><Link className="button secondary" href="/field-notes/who-pays-when-the-software-fails/">TICKETING ACCOUNTABILITY ↗</Link><Link className="button secondary" href="/adventure/the-exit-is-still-free/">PLAY THE FREE ADVENTURE ↗</Link></div>
+      <p className="route-note">Independent advisory, not an official ticket announcement or live inventory feed. Check official channels for changes. No further artist involvement is assumed.</p>
+    </section>
+
     <section className="route-stops">
       <p className="eyebrow">ROUTING REVIEW · ADVISORY FLAGS</p><h2>WHERE THE SCHEDULE<br/>NEEDS A HUMAN CHECK.</h2>
-      <p className="route-note">Calendar spacing alone cannot establish feasibility. These flags identify transitions that deserve a routing review—not a prediction of missed flights or a claim that the tour is overbooked.</p>
+      <p className="route-note">Calendar spacing alone cannot establish feasibility. These flags cover scheduled travel transitions only—not a prediction of missed flights or a claim that the tour is overbooked. If no remaining routing flags appear, the current ticketing and accessibility advisory above still applies.</p>
       <RoutingReview items={routePressure} />
     </section>
 
