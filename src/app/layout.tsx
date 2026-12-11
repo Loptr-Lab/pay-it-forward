@@ -6,7 +6,7 @@ import PixieHelper from "./components/PixieHelper";
 export const metadata: Metadata = {
   metadataBase: new URL("https://loptr-lab.github.io/pay-it-forward/"),
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/" },
-  title: { default: "PLAY IT FORWARD — Music-Led Fan Adventure", template: "%s | PLAY IT FORWARD" },
+  title: { default: "PLAY IT FORWARD — Music-Led Fan Adventure", template: "%s" },
   description: "Explore music, cities, independent artists, and live shows through an accessible, self-paced fan adventure.",
   applicationName: "PLAY IT FORWARD",
   openGraph: {
