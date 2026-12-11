@@ -1,6 +1,7 @@
 export const dynamic = "force-static";
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"Plan B: Who Speaks for the Audience?","path":"/field-notes/who-speaks-for-the-audience/","description":"Turning ticketing frustration into collective audience representation, accessible participation and independent accountability.","pubDate":"Fri, 11 Dec 2026 14:00:00 GMT"},
 {"title":"Plan B: When the Audience Becomes the Infrastructure","path":"/field-notes/when-the-audience-becomes-the-infrastructure/","description":"A Minneapolis pilot for independent local entertainment and optional licensed concert exhibition, with artist control, territorial rights and resilient ticketing.","pubDate":"Wed, 09 Dec 2026 13:00:00 GMT"},
 {"title":"Who Pays When the Software Fails?","path":"/field-notes/who-pays-when-the-software-fails/","description":"After the first Wembley pre-sale: ticketing reliability, artist leverage, accessibility, compliance remedies and the wider economic cost of digital exclusion.","pubDate":"Tue, 08 Dec 2026 21:00:00 GMT"},
 {"title":"Build the Experience Before You Market the Product","path":"/field-notes/build-the-experience-before-you-market/","description":"The Road to Wembley as a working case study in event-led, playable pre-alpha development: turn a cultural moment into reusable creative work, accessible participation and evidence before scaling a campaign.","pubDate":"Sun, 06 Dec 2026 17:19:00 GMT"},
