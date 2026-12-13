@@ -15,6 +15,7 @@ export default function Home() {
           <Link href="/every-day/#makers">Production</Link>
           <Link href="/radio/">Your Week on Air</Link>
           <Link href="/field-notes/">Field Notes</Link>
+          <Link href="#event">2027 outlook</Link>
         </nav>
       </header>
 
@@ -45,6 +46,8 @@ export default function Home() {
       </section>
 
 
+      <BandcampFridayEvent />
+
       <section className="pilot-feature" id="pilot" aria-labelledby="pilot-title">
         <div className="pilot-visual">
           <img className="pilot-band" src="https://i.scdn.co/image/ab6761610000e5eb357c40c391323d2f7b2c9cf2" alt="NOT A TOY band portrait" />
@@ -54,9 +57,9 @@ export default function Home() {
           <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ADVENTURE</p>
           <h2 id="pilot-title">NOT A TOY<br /><em>ON TOUR.</em></h2>
           <p className="pilot-lede">The music is the starting point. The city becomes part of the experience.</p>
-          <p>PLAY IT FORWARD is exploring a fan-led companion to NOT A TOY’s current tour: a self-paced adventure built around the band&apos;s world, new music, local discovery, and accessible prompts—without requiring a ticket, account, purchase, or official venue participation.</p>
+          <p>PLAY IT FORWARD is exploring a fan-led companion to NOT A TOY’s 2026–27 tour story: a self-paced adventure built around the band&apos;s world, music, local discovery, and accessible prompts—without requiring a ticket, account, purchase, or official venue participation.</p>
           <div className="pilot-album-detail">
-            <strong>NEW ALBUM</strong>
+            <strong>2026 ALBUM</strong>
             <span>FILTHY YUCK! · 17 tracks · October 16, 2026</span>
             <a className="text-link" href="https://music.apple.com/us/album/filthy-yuck/6803206084" target="_blank" rel="noreferrer">Listen / explore the album ↗</a>
           </div>
@@ -119,8 +122,6 @@ export default function Home() {
           </a>
         </div>
       </section>
-
-      <BandcampFridayEvent />
 
       <SiteDirectoryFooter tagline="ACCESSIBLE · SELF-PACED · FAN-LED" />
     </main>
