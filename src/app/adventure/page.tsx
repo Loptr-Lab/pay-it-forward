@@ -24,7 +24,28 @@ export default function AdventurePage() {
 
     <section className="quest-intro compact-section" id="existing-adventures"><h2>Choose an existing adventure</h2><div className="hero-actions"><Link className="button secondary" href="/adventure/atlas/">ADVENTURE ATLAS · CREATOR &amp; INVESTOR OVERVIEW ↗</Link><Link className="button secondary" href="/every-day/#fans">PLAY AN INK ADVENTURE ↗</Link><Link className="button secondary" href="/route/">NOT A TOY TOUR MAP ↗</Link><Link className="button secondary" href="/tour-resilience/london/">THE WOLF’S GAMBIT · ROAD TO WEMBLEY ↗</Link></div></section>
 
-    <section className="quest-intro compact-section" id="find-leah"><p className="eyebrow">NATURE · ALTERNATIVE LIVING</p><h2>Find Leah — The Wild Web</h2><p>Discover Gilly’s Wild Web, herbal traditions, bushcraft, community gardens, reuse and independent local food around Wembley or in your own neighbourhood.</p><Link className="button secondary" href="/adventure/find-leah/">EXPLORE THE WILD WEB ↗</Link></section>
+    <div className="adventure-info-row" id="find-leah">
+      <section className="quest-intro" aria-labelledby="wild-web-title">
+        <p className="eyebrow">CREATOR SPOTLIGHT · NATURE &amp; ALTERNATIVE LIVING</p>
+        <h2 id="wild-web-title">Find Leah —<br/>The Wild Web</h2>
+        <p>Meet Leah Gilly, the independent creator behind Gilly’s Wild Web. Her work explores the relationship between people and the land through ethnobotany, foraging, plant folklore, traditional herbal preparations, bushcraft and permaculture.</p>
+        <p>From herbal teas, mead and handmade botanical crafts to seasonal observation and journaling, her creative practice invites us to pay attention to the natural world and reconsider how we live, learn and share resources.</p>
+        <p>Take those ideas into your own adventure: discover community gardens, nature reserves, charity shops, cooperative food projects and independent makers around Wembley or close to home. No concert ticket or purchase required.</p>
+        <Link className="button primary" href="/adventure/find-leah/">EXPLORE THE WILD WEB ↗</Link>
+        <p>Independent creator spotlight, not a confirmed collaboration or personal meetup. Herbal traditions are educational, not medical advice.</p>
+      </section>
+      <section className="quest-intro" aria-labelledby="wild-web-support">
+        <p className="eyebrow">PLAY IT FORWARD · SUPPORT THE CREATOR</p>
+        <h2 id="wild-web-support">Learn.<br/>Make. Grow.</h2>
+        <h3>An Active Journal For Land &amp; Body</h3>
+        <p>Leah’s original printable journal offers prompts for nature observation, movement, seasonal reflection and outdoor education. Share your observations with someone who cannot travel outdoors, or take a personal mission at your own pace.</p>
+        <div className="hero-actions"><a className="button primary" href="https://ko-fi.com/s/9d5d7ff1bb">LEAH’S JOURNAL · KO-FI ↗</a></div>
+        <h3>Herbal Tea Foraging Guide &amp; Lunar Calendar</h3>
+        <p>Explore her seasonal guide and plant lore. Check her public profile for the current eBay listing; the direct listing has not yet been verified.</p>
+        <div className="hero-actions"><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">INSTAGRAM · CURRENT SHOP LINKS ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">FOLLOW ON THREADS ↗</a></div>
+        <p>Purchase only through the creator’s official checkout. Guided walks and workshops have not been confirmed.</p>
+      </section>
+    </div>
     <AdventureBuilder />
 
 
