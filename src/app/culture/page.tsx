@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import renspaceArtwork from "../../../public/images/renspace-birthday.jpeg";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
@@ -33,11 +35,22 @@ export default function CulturePage() {
   return <main className="experience-page">
     <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/every-day/#fans">Ink adventures</Link><a href="#artist-inspiration">Artist inspiration</a><a href="#city-discovery">City discovery</a><a href="#communication-access">Communication access</a><Link href="/adventure/#make-an-adventure">Build an adventure</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Cultural Rabbit Hole", href: "/culture/" }]} />
-    <section className="experience-hero">
+    <section className="experience-hero culture-spotlight-hero">
+      <div className="culture-spotlight-copy">
       <p className="eyebrow">PLAY IT FORWARD · ARE YOU READY FOR 2027?</p>
       <h1>THE CULTURAL<br/><em>RABBIT HOLE.</em></h1>
       <p className="experience-lede">Games, science fiction, music, satire, journalism, and the strange real world that connects them. Follow a story because it interests you—not because it is an ad. Explore all six artist pathways, or discover your own city without needing a concert ticket, a spoken conversation or a purchase.</p><div className="hero-actions"><a className="button primary" href="#city-discovery">FIND YOUR KIND OF ADVENTURE ↓</a><Link className="button secondary" href="/adventure/#make-an-adventure">BUILD YOUR OWN ADVENTURE ↗</Link><Link className="button secondary" href="/#artist-outlook-2027">2027 ARTIST OUTLOOK ↗</Link></div>
       <p className="disclaimer">Independent editorial discovery by PLAY IT FORWARD. No affiliation or endorsement by the referenced properties or publications is implied.</p>
+      </div>
+      <aside className="renspace-spotlight" id="renspace-birthday" aria-labelledby="renspace-title">
+        <p className="eyebrow">COMMUNITY SPOTLIGHT · RENSPACE</p>
+        <Image src={renspaceArtwork} alt="RENspace Special Birthday Edition example showing two personalized Pop-style characters in a festival-themed display box." sizes="(max-width: 760px) 85vw, 300px" />
+        <h2 id="renspace-title">Make your birthday your own.</h2>
+        <p>RENspace invites fans to request a personalized birthday design featuring their favorite musicians, music and details.</p>
+        <a className="button secondary" href="mailto:Renspace2184@gmail.com?subject=RENspace%20Birthday%20Edition%20Inquiry">ASK RENSPACE ↗</a>
+        <details><summary>Customization &amp; request details</summary><p>The community announcement asks for your name, birth month and day, preferred musicians, reference photos, a song for your post, and box or background preferences such as colors, numbers, logos or symbols. Proofs may be sent for edits before your birthday.</p><p>Contact Lynz Mcclane at <a href="mailto:Renspace2184@gmail.com">Renspace2184@gmail.com</a> to confirm availability, format, price, privacy and posting permissions before sharing personal information. Do not send family or children’s photos without appropriate consent.</p></details>
+        <p className="renspace-note">Independent fan-community feature. Physical product availability, pricing and licensing are not verified. No purchase required to explore this site.</p>
+      </aside>
     </section>
     <section className="route-stops" id="artist-inspiration"><p className="eyebrow">ARTIST INSPIRATION · 2026 → 2027</p><h2>FOLLOW A<br/><em>DIFFERENT THREAD.</em></h2><div className="route-cards campaign-artist-grid">
       <article className="route-card"><h3>Ren · Music in the streets</h3><p>The Big Push grew from Brighton street performances; Ren&apos;s December Wembley announcement also reflects his return to live performance after a period of uncertainty. Discover local buskers, a record-shop listening stop or a film-inspired walking route, on your own terms.</p><p><a href="https://thebigpushband.bandcamp.com/album/busking-sessions">The Big Push: Busking Sessions ↗</a> · <a href="https://www.patreon.com/renmakesmusic/posts/huge-live-177257353">Ren&apos;s announcement ↗</a></p><Link className="text-link" href="/tour-resilience/london/#accessible-show">Separate accessible-show outlook ↗</Link></article>
