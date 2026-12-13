@@ -3,12 +3,12 @@ import { useState } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-sdk/react/select";
 
 const activities = [
-  ["nature, bushcraft, reuse and community gardens", "Nature, bushcraft & alternative living"],
   ["local music and record shops", "Local music & record shops"],
   ["street art, galleries, and murals", "Art, galleries & murals"],
   ["food and neighborhood cafes", "Food & neighborhood cafes"],
   ["comic shops, toys, and collectibles", "Comics, toys & collectibles"],
   ["parks and photography", "Parks & photography"],
+  ["nature, bushcraft, reuse and community gardens", "Nature, bushcraft & alternative living"],
   ["a show or live music", "Live music"],
   ["a low-sensory or quiet experience", "Quiet / low-sensory experience"],
 ];
