@@ -22,8 +22,10 @@ export default function AdventurePage() {
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Build Your Adventure", href: "/adventure/" }]} />
     <section className="experience-hero adventure-hero"><p className="eyebrow">PLAY IT FORWARD · 2027 ADVENTURES</p><h1>BUILD YOUR<br/><em>ADVENTURE.</em></h1><p className="experience-lede">The concert starts before the doors. Build a soundtrack, find a clue in the city, discover something new and make the night yours.</p><div className="hero-actions"><a className="button primary" href="#make-an-adventure">BUILD AN ADVENTURE ↓</a><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">ROAD TO WEMBLEY ↗</Link><Link className="button secondary" href="/artists/not-a-toy/">NOT A TOY ADVENTURE ↗</Link></div><p className="disclaimer">An independent fan concept. Not an official artist activity. No ticket, purchase, account, posting or participation required.</p></section>
 
+    <section className="quest-intro compact-section" id="existing-adventures"><h2>Choose an existing adventure</h2><div className="hero-actions"><Link className="button secondary" href="/adventure/atlas/">ADVENTURE ATLAS · CREATOR &amp; INVESTOR OVERVIEW ↗</Link><Link className="button secondary" href="/every-day/#fans">PLAY AN INK ADVENTURE ↗</Link><Link className="button secondary" href="/route/">NOT A TOY TOUR MAP ↗</Link><Link className="button secondary" href="/tour-resilience/london/">THE WOLF’S GAMBIT · ROAD TO WEMBLEY ↗</Link></div></section>
+
     <AdventureBuilder />
-    <section className="quest-intro compact-section"><h2>Choose an existing adventure</h2><div className="hero-actions"><Link className="button secondary" href="/adventure/atlas/">ADVENTURE ATLAS · CREATOR &amp; INVESTOR OVERVIEW ↗</Link><Link className="button secondary" href="/every-day/#fans">PLAY AN INK ADVENTURE ↗</Link><Link className="button secondary" href="/route/">NOT A TOY TOUR MAP ↗</Link><Link className="button secondary" href="/tour-resilience/london/">THE WOLF’S GAMBIT · ROAD TO WEMBLEY ↗</Link></div></section>
+
 
 
 

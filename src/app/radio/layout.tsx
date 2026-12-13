@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title: "Your Week on Air",
-  description: "Find your concert, revisit the music and take the playlist to your favorite listening service.",
+  description: "Discover music across the six artist pathways and build your own listening journey.",
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/radio/" },
 };
 
