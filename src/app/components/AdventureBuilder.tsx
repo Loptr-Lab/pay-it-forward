@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-sdk/react/select";
 
 const activities = [
+  ["a flexible discovery based on my interests", "Choose my own starting point"],
   ["local music and record shops", "Local music & record shops"],
   ["street art, galleries, and murals", "Art, galleries & murals"],
   ["food and neighborhood cafes", "Food & neighborhood cafes"],
@@ -15,11 +16,11 @@ const activities = [
 
 const questTemplates = [
   ["none", "No template — start from scratch", "Build an original adventure based on the visitor's interests."],
-  ["follow-the-noise", "Follow the Noise", "Discover independent musicians, record shops, local venues, radio, and sounds connected to the selected artist."],
+  ["follow-the-noise", "Follow the Noise", "Discover independent musicians, record shops, local venues, radio, and sounds connected to an artist or a feeling."],
   ["art-after-hours", "Art & After Hours", "Explore murals, galleries, tattoo art, creative neighborhoods, and visual inspiration connected to the artist's mood or themes. No purchase or tattoo required."],
-  ["local-flavor", "Local Flavor", "Create a food and neighborhood adventure near the route or venue, with options for different budgets and dietary needs; verify menus and hours."],
+  ["local-flavor", "Local Flavor", "Create a food and neighborhood adventure near home, a destination or an optional venue, with options for different budgets and dietary needs; verify menus and hours."],
   ["analog-discovery", "Analog Discovery", "Explore comic shops, zines, vintage stores, toys, collectibles, bookstores, and independent culture."],
-  ["pass-it-forward", "Pass It Forward", "Make a discovery loop that supports independent artists and local businesses, and offers an optional low-pressure way to share a discovery."],
+  ["pass-it-forward", "Pass It Forward", "Make a discovery loop that supports independent artists, makers and local businesses, and offers an optional low-pressure way to share a discovery."],
   ["one-way-to-leave", "50 Ways to Leave Another", "Write a branching adventure about one distinct choice to leave. Begin with a verified real-world breadcrumb and provide an equivalent virtual route. Use a deliberate clue to cross into fiction. Give any unfinished detour a clear way back. Let the player leave freely and choose what comes next. Link shops and music as optional discoveries. If Story Finder supplied a source, record its link and distinguish verified material, intentional clues, and reader interpretation. Keep the archive count open until sources are reviewed."],
   ["ovo-wembley", "(OVO) Wembley", "The garden has a second inscription. Follow the optional Wembley branch in The Exit Is Still Free: historical riddles, reconnecting branches, a fair false lead, an optional Yellow Door and an unrestricted exit. Use public sources; no physical scavenger hunt or unofficial artist claims."],
   ["communication-first", "Communication-first city adventure", "Create an optional city or at-home route that works without spoken communication. Offer typed or AAC-friendly interactions, written booking and instructions, self-guided or relaxed activities, quiet breaks if requested, accessible transit and a free exit. Do not assume sensory preferences, diagnosis, capacity or accompaniment. Verify venue-specific access and use only necessary practical preferences."],
@@ -40,12 +41,12 @@ export default function AdventureBuilder() {
   const sidekickMessage = copied ? "QUEST DATA STOLEN. GO MAKE TROUBLE." : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED. LET’S FIND SOMETHING WEIRD." : "WHAT’S THE PLAN, HUMAN? GIVE ME A PLACE OR A FEELING.";
   const selectedTemplate = questTemplates.find(([value]) => value === template) ?? questTemplates[0];
   const prompt = [
-    "Build a PLAY IT FORWARD adventure around independent music and discovery.",
+    "Build an accessible, self-paced PLAY IT FORWARD adventure around curiosity, independent music, art, nature, local culture, creative skills or community. Music and events are optional.",
     "Side Quest template: " + selectedTemplate[1],
     "Template direction: " + selectedTemplate[2],
-    "Artist: " + (artist || "Choose an independent artist"),
+    "Artist, creator or inspiration: " + (artist || "None selected; follow my interests"),
     "Location: " + (location || "Online or location-flexible"),
-    "Interests: " + (interests || "Music and creative exploration"),
+    "Interests: " + (interests || "Open-ended creative and local discovery"),
     "Starting point: " + activity,
     "Budget: " + budget,
     "Who might join: " + company,
@@ -54,7 +55,7 @@ export default function AdventureBuilder() {
     ...(template === "one-way-to-leave" ? [
       "Provide an Ink outline with named knots for the real starting place, clue, threshold, junction, optional detour and exit. Give each choice a destination. Describe the exit in one sentence and sketch a transit-style map legend for the real route, fictional transfer and optional branch.",
     ] : []),
-    "Create a welcoming, achievable plan with optional steps. Suggest relevant local experiences, such as music, record shops, art, food, comics, parks, transit, or a show, when they fit. Provide direct artist-support links and practical transport/access information. Check whether written booking, AAC use, self-guided participation and exit/re-entry are supported when relevant; never assume a diagnosis or require spoken interaction. Do not invent venues, events, affiliations, hours, prices, or facts; flag details that need verification. No ticket, purchase, account, posting, or existing friend group should be required. Include a title, step-by-step adventure, optional invitation, reflection prompt, and one idea to pass it forward."
+    "Create a welcoming, achievable plan with optional steps. Suggest relevant local experiences, such as music, record shops, art, food, comics, nature, gardens, reuse shops, independent makers, transit, or a show, when they fit. Provide verified direct artist or creator-support links and practical transport/access information. Check whether written booking, AAC use, self-guided participation and exit/re-entry are supported when relevant; never assume a diagnosis or require spoken interaction. Do not invent venues, events, affiliations, hours, prices, or facts; flag details that need verification. No ticket, purchase, account, posting, or existing friend group should be required. Include a title, step-by-step adventure, optional invitation, reflection prompt, and one idea to pass it forward."
   ].join("\n");
   async function copyPrompt() {
     try { await navigator.clipboard.writeText(prompt); setCopied(true); window.setTimeout(() => setCopied(false), 1800); }
@@ -70,7 +71,7 @@ export default function AdventureBuilder() {
       <div className="builder-intro">
         <p className="eyebrow">PLAY IT FORWARD · MAKE IT YOURS</p>
         <h2 id="builder-title">BUILD AN<br/><em>ADVENTURE.</em></h2>
-        <p>Start with an artist, a place, or a feeling. Make a plan for exploring at your own pace. Nothing is sent or posted.</p>
+        <p>Start with a place, a feeling, an artist, a creator or a skill. Create a plan for exploring at your own pace, in person or at home. Nothing is sent or posted.</p>
       </div>
       <div className="builder-panel">
         <div className="builder-fields">
@@ -80,7 +81,7 @@ export default function AdventureBuilder() {
             {template === "wild-web" && <a className="text-link" href="./find-leah/">Explore the Wild Web ↗</a>}
             {template === "ovo-wembley" && <a className="text-link" href="./the-exit-is-still-free/">Follow the inscription ↗</a>}
           </div>
-          <label className="builder-field">Artist or band<input value={artist} onChange={(e) => setArtist(e.target.value)} placeholder="Artist name (optional)" /></label>
+          <label className="builder-field">Artist, creator or inspiration<input value={artist} onChange={(e) => setArtist(e.target.value)} placeholder="Artist, creator, theme (optional)" /></label>
           <label className="builder-field">City or region<input value={location} onChange={(e) => setLocation(e.target.value)} placeholder="City, neighborhood, or leave blank" /></label>
           <label className="builder-field">Interests<textarea value={interests} onChange={(e) => setInterests(e.target.value)} rows={2} placeholder="Anything you want to explore…" /></label>
           <div className="builder-field sdk-field"><span className="builder-field-label">Start with</span>
