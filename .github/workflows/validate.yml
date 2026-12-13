@@ -58,4 +58,5 @@ jobs:
           assert '/press/' in Path('out/sitemap.xml').read_text()
           assert 'id="token-outlook"' in page and 'Aari Aari' in page
           assert 'PRESS · MEDIA · INTERVIEW INQUIRIES' not in Path('out/adventure/index.html').read_text()
+          assert 'MAKE THE CITY PART OF IT' not in Path('out/adventure/index.html').read_text()
           PY
