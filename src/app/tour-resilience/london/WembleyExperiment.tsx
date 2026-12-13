@@ -32,7 +32,7 @@ export default function WembleyExperiment() {
         </figure>
         <article className="route-card" id="wembley-ticket-access">
           <p className="eyebrow">REN DOES OVO WEMBLEY · TICKET ACCESS</p>
-          <h3>Two confirmed dates. A third is an audience request.</h3>
+          <h3>Two confirmed dates. Ren has challenged fans to make a third happen.</h3>
           <p>Checked 13 December 2026 against Ren and the venue. Ticket status and sale details can change.</p>
           <ul>
             <li><strong><time dateTime="2027-03-27">27 March 2027</time> · sold out.</strong> <a href="https://www.ovoarena.co.uk/events/detail/ren">Venue listing</a> · <a href="https://www.aegpresents.co.uk/ren-waiting-list/">Official AEG waiting list</a>.</li>
@@ -40,16 +40,23 @@ export default function WembleyExperiment() {
             <li><strong>Accessible tickets:</strong> the official artist page directs accessible purchases to AXS and describes Nimbus Access Card / free Digital Access Pass registration. <a href="https://www.ovoarena.co.uk/your-visit/accessibility/nimbus-access-card">Access pass information</a> · venue accessibility advice: 020 8782 5629.</li>
           </ul>
           <details><summary>Ren&apos;s original Wembley announcement</summary><p><a href={announcement}>Watch on YouTube ↗</a></p></details>
-          <h4>Make the third-date request count</h4>
+          <h4>Accept Ren&apos;s challenge constructively</h4><p>In his December 11 statement announcing the second performance, Ren challenged fans: <q>Dare you guys to make us book a third.</q> <a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">Read the reported statement ↗</a>. The challenge is real; a third date is not confirmed.</p>
           <ol>
             <li>If you missed tickets, use the official promoter waiting list and follow official artist updates. This indicates interest, not a reservation or a third-date petition.</li>
             <li>If a queue, checkout or access process failed, record the date, provider, error and impact privately. Submit a single factual complaint through <a href="https://axssupportuk.axs.com/hc/en-gb/requests/new?ticket_form_id=584168">AXS support</a> or <a href="https://help.ticketmaster.co.uk/">Ticketmaster support</a>. Do not publish order numbers or disability documents.</li>
             <li>Respectfully ask the promoter and venue to assess unmet demand, accessible allocations and a possible third date, only if the artist and team consider it feasible. No repeated tagging, harassment or pressure on Ren to perform.</li>
             <li>Keep a no-ticket alternative: the independent free story and Minneapolis Plan B remain available; no concert stream or live booking is promised.</li>
           </ol>
-          <p><strong>Suggested public comment:</strong> Thank you for adding April 24. Many fans have described difficulties during the first sale. Could the promoter review the queue and accessible ticket process, and assess whether a third show is viable with the artist and crew?</p>
+          <p><strong>Suggested public comment:</strong> Challenge accepted. Thank you for adding April 24. Please review the queue and accessible ticket process, and assess unmet demand for a third show with Ren and the crew. Please also keep fans informed about the separate disability-access-only show.</p>
           <p>Fan reports are self-reported, not an audited failure rate or evidence of wrongdoing. <a href="https://www.reddit.com/r/ren/comments/1yi9whq/absolutely_devastated/">December 11 fan account</a>. <a href="https://renmakesmerch.com/en-us/pages/live-shows">Ren&apos;s official page</a> confirms the artist team does not directly handle ticket sales.</p>
           <p><Link className="text-link" href="/field-notes/who-speaks-for-the-audience/">Audience representation ↗</Link> · <Link className="text-link" href="/field-notes/when-the-audience-becomes-the-infrastructure/">Audience infrastructure ↗</Link> · <a href="https://made-sick.org/directory.html#resource-fanfair-alliance">Independent ticketing resources ↗</a></p>
+        </article>
+        <article className="route-card" id="accessible-show">
+          <p className="eyebrow">ACCESS FOR FANS WHO CANNOT ATTEND LARGE CROWDS</p>
+          <h3>Ren&apos;s proposed disability-access-only show</h3>
+          <p>In a December 11 transcript supplied to Play It Forward, Ren described finding a venue for a disability-access-only show and trying to make it free or charge enough to cover the venue. A contemporaneous fan discussion also reports the plan. <a href="https://www.reddit.com/r/ren/comments/1yi9dju/a_plea_an_update_from_connor_on_soldout_wembley/">Community discussion ↗</a>.</p>
+          <p>This is a separate proposed performance, not the same as accessible seating at Wembley. No venue, date, eligibility rules, ticket process or price have been confirmed. Follow Ren&apos;s official updates rather than registering with unofficial sellers or disclosing medical information publicly.</p>
+          <p>Fans can share general access needs and feedback privately through official channels, without pressure to disclose diagnoses or to attend. <a href="https://renmakesmerch.com/pages/live-shows">Official live updates ↗</a> · <a href="https://www.ovoarena.co.uk/visit-us/accessibility">Wembley accessibility ↗</a> · <a href="https://made-sick.org/directory.html#resource-attitude-is-everything">Independent accessibility feedback ↗</a>.</p>
         </article>
         <article className="route-card" id="ren-updates">
           <h3>From 2026 into 2027</h3><p>Ren entered 2026 with the Sick Sick Soul collaboration and released <a href="https://renmakesmusic.bandcamp.com/album/asylum">Asylum</a> with Chris Webby / Inpatient in 2026. <a href="https://rocksound.tv/news/ren-wins-the-visionary-artist-award-rock-sound-awards-2026">Rock Sound named him Visionary Artist of 2026</a>. Wembley&apos;s two announced shows are the next public milestone.</p><h4>Earlier fan recap · unconfirmed plans</h4>

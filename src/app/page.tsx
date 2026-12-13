@@ -55,11 +55,25 @@ export default function Home() {
         <div className="pilot-copy">
           <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ACCESS</p>
           <h2 id="pilot-title">REN DOES<br/><em>OVO WEMBLEY.</em></h2>
-          <p className="pilot-lede">The first date sold out. A second has been added. Can the audience help make room for a third?</p>
-          <p>After reports of queue and checkout problems, our independent pilot advocates fair, accessible ticketing and constructive evidence-led feedback. A third performance is an audience request, not an announcement or obligation.</p>
+          <p className="pilot-lede">The first date sold out. A second has been added. Ren has dared his audience to make them book a third.</p>
+          <p><a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">“Dare you guys to make us book a third.”</a> Ren has also described a planned disability-access-only show, ideally free or at venue cost. Neither additional performance has a confirmed date. Our response: help show unmet demand and improve ticket access without putting pressure on the artist.</p>
           <div className="pilot-album-detail"><strong>27 MARCH 2027 · SOLD OUT</strong><span>24 April 2027 · additional date · general sale 15 December 2026, 10 am GMT</span><a className="text-link" href="https://renmakesmerch.com/pages/live-shows">Official show updates ↗</a></div>
-          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; THIRD DATE ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link></div>
-          <p className="disclaimer">Independent audience initiative. No ticket availability or third date promised. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
+          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link></div>
+          <p className="disclaimer">Independent audience initiative. No ticket availability, third date or disability-access-only show booking confirmed. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
+        </div>
+      </section>
+
+      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
+        <div className="music-feature-copy">
+          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
+          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
+          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then explore both artists&apos; catalogs and the shared 2026 tour.</p>
+          <div className="hero-actions"><Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link></div>
+        </div>
+        <div className="music-feature-art">
+          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
+            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
+          </a>
         </div>
       </section>
 
@@ -82,20 +96,6 @@ export default function Home() {
           <strong>Find a song from an artist you have never heard before.</strong>
           <p>What surprised you? What will you remember?</p>
           <a href="https://bandcamp.com/" target="_blank" rel="noreferrer" className="bandcamp-brand-link"><span className="bandcamp-mark" aria-hidden="true">bc</span><span className="bandcamp-wordmark">Bandcamp</span><span className="bandcamp-link-label">EXPLORE MUSIC ↗</span></a>
-        </div>
-      </section>
-
-      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
-        <div className="music-feature-copy">
-          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
-          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
-          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then follow a focused path into NOT A TOY&apos;s discography.</p>
-          <Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link>
-        </div>
-        <div className="music-feature-art">
-          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
-            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
-          </a>
         </div>
       </section>
 
