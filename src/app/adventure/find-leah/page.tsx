@@ -1,6 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
-import wildWebArtwork from "../../../../public/images/IMG_3585.png";
+import WildWebReel from "../../components/WildWebReel";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
@@ -48,10 +47,7 @@ export default function FindLeahPage() {
         <div className="hero-actions"><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">INSTAGRAM · SHOP UPDATES ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">FOLLOW ON THREADS ↗</a></div>
         <p>Check availability and terms with the creator. Purchases are optional, guided walks and workshops have not been confirmed, and herbal traditions are not medical advice. We do not reproduce or distribute her journal or artwork.</p>
       </section>
-      <figure className="wild-web-artwork">
-        <Image src={wildWebArtwork} alt="Gilly’s Wild Web editorial illustration: botanical plants, moon phases, a journal and an imagined woman in a woodland landscape." sizes="(max-width: 600px) 88vw, 40vw" />
-        <figcaption>AI-generated editorial illustration inspired by Gilly’s Wild Web; not a photograph or verified likeness of Leah.</figcaption>
-      </figure>
+      <WildWebReel />
     </div>
     <section className="route-stops" aria-labelledby="mission-title"><h2 id="mission-title">02 · Your personal mission</h2>
       <div className="route-cards route-cards-balanced">
