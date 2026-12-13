@@ -11,7 +11,7 @@ export default function Home() {
         <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
         <nav className="campaign-main-nav" aria-label="Main navigation">
           <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
-          <details><summary>Music</summary><div><Link href="/artists/not-a-toy/">Artist adventures</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
+          <details><summary>Music</summary><div><a href="#tour">All six artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
           <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
           <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
         </nav>
@@ -76,11 +76,17 @@ export default function Home() {
 
       <BandcampFridayEvent />
 
-      <section className="split-section" id="tour">
-        <div><p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p><h2>FOLLOW THE<br/><em>ARTISTS.</em></h2><p>The NOT A TOY and VOILÀ journeys continue: releases, shared tour history, upcoming dates and self-paced experiences.</p></div>
-        <div className="route-cards route-cards-balanced">
-          <article className="route-card"><h3>NOT A TOY</h3><p>FILTHY YUCK!, the Moonbloom tour archive and the announced Los Angeles and Denver dates.</p><Link className="button primary" href="/artists/not-a-toy/">EXPLORE THE ARTIST ADVENTURE ↗</Link></article>
-          <article className="route-card"><h3>VOILÀ</h3><p>Music meets magic. Revisit Moonbloom and follow the duo into their next chapter.</p><Link className="button secondary" href="/artists/not-a-toy/#voila">EXPLORE VOILÀ ↗</Link></article>
+      <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
+        <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
+        <h2 id="artist-pathways-title">FOLLOW THE<br/><em>ARTISTS.</em></h2>
+        <p className="artist-pathways-intro">Six artist journeys, one independent discovery experience. Follow the music, revisit the milestones and choose a story, listening route or existing fan adventure. Not every artist has a standalone game or confirmed tour date.</p>
+        <div className="route-cards campaign-artist-grid" id="artist-adventure-grid">
+          <article className="route-card artist-pathway-card" id="artist-path-ren"><h3>Ren</h3><p>Road to Wembley, the third-show challenge, accessibility and the free Wolf’s Gambit adventure.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/tour-resilience/london/">ROAD TO WEMBLEY ↗</Link><Link className="text-link" href="/press/#ren">Press &amp; media ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-skinner-brothers"><h3>The Skinner Brothers</h3><p>Follow Sick Sick Soul, the grassroots catalog and the original music-led discovery pilot.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/every-day/#pilots">SICK SICK SOUL PILOT ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Independent artist research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-not-a-toy"><h3>NOT A TOY</h3><p>FILTHY YUCK!, interactive adventures, remaining US dates and the Moonbloom archive.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/artists/not-a-toy/#press">Interviews &amp; reviews ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-voila"><h3>VOILÀ</h3><p>Music meets magic: DEVOUR, the shared tour history and the duo’s next chapter.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/#voila">VOILÀ OUTLOOK ↗</Link><Link className="text-link" href="/music/devour/">DEVOUR collaboration ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-chris-webby"><h3>Chris Webby / Inpatient</h3><p>Explore Asylum, the independent listening routes and the distinction between the music and our original game.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/adventure/atlas/#ren-path">MUSIC &amp; STORY NETWORK ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Webby’s World &amp; artist research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-token"><h3>Token</h3><p>From the Ren collaboration through Aari Aari and the Marvel India campaign; explore the recorded milestones and production context.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/#token-outlook">TOKEN 2027 OUTLOOK ↗</Link><Link className="text-link" href="/press/#token">Soundtrack &amp; media research ↗</Link></div></article>
         </div>
       </section>
 

@@ -59,4 +59,6 @@ jobs:
           assert 'id="token-outlook"' in page and 'Aari Aari' in page
           assert 'PRESS · MEDIA · INTERVIEW INQUIRIES' not in Path('out/adventure/index.html').read_text()
           assert 'MAKE THE CITY PART OF IT' not in Path('out/adventure/index.html').read_text()
+          for artist in ('ren','skinner-brothers','not-a-toy','voila','chris-webby','token'):
+              assert page.count(f'id="artist-path-{artist}"') == 1, artist
           PY
