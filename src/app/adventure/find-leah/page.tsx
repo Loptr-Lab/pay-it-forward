@@ -43,7 +43,7 @@ export default function FindLeahPage() {
     </section>
     <section className="route-stops" aria-labelledby="mission-title"><h2 id="mission-title">02 · Your personal mission</h2>
       <div className="route-cards route-cards-balanced">
-        <article className="route-card"><h3>Observe, don't collect</h3><p>Photograph or sketch a plant, tree or seasonal change. Record what you notice, not what you presume. A window view, audio description or a trusted nature resource works from home.</p></article>
+        <article className="route-card"><h3>Observe, don’t collect</h3><p>Photograph or sketch a plant, tree or seasonal change. Record what you notice, not what you presume. A window view, audio description or a trusted nature resource works from home.</p></article>
         <article className="route-card"><h3>Learn a traditional skill</h3><p>Explore folklore, herbal traditions or bushcraft with a qualified educator. <a href="https://www.londonbushcraft.com/adultbushcraftcourses">London Bushcraft adult courses</a> are an optional resource; verify dates and costs independently.</p></article>
         <article className="route-card"><h3>Reuse and share</h3><p>Find a second-hand book, mend something you own, learn about a community garden or support an independent maker through their public links.</p></article>
         <article className="route-card"><h3>Pass it forward</h3><p>Share an observation with someone who cannot travel, make a nature-inspired playlist, or ask a local community group what help they actually need. No posting, spending or meeting strangers required.</p></article>
