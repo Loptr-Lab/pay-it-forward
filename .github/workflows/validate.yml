@@ -37,3 +37,36 @@ jobs:
           grep -q '<rss version="2.0"' out/field-notes/feed.xml
           grep -q 'field-notes/media-resources' out/sitemap.xml
           grep -q 'field-notes/atproto-music-discovery' out/sitemap.xml
+      - name: Verify homepage feature order and shared stylesheet
+        run: |
+          test "$(find src/app -type f -name '*.css' | sort)" = "src/app/globals.css"
+          python3 - <<'PY'
+          from pathlib import Path
+          page = Path('out/index.html').read_text()
+          assert page.index('id="pilot"') < page.index('id="next-track"') < page.index('id="event"')
+          assert 'ARCHIVED · DECEMBER 4, 2026' not in page
+          assert 'id="accessible-show"' in Path('out/tour-resilience/london/index.html').read_text()
+          for route, anchors in {
+              'press': ['ren','bands','token','access','primary-sources'],
+              'culture': ['artist-inspiration','communication-access','city-discovery','find-accessible-events'],
+              'tour-resilience/london': ['wembley-ticket-access','accessible-show','wembley-side-quest','find-your-party','november-archive','wolfs-tavern'],
+              'artists/not-a-toy': ['remaining-dates','archive','adventures','voila','press','press-contact','radio-builder-title','transfer'],
+              'field-notes/reaction-economy': ['from-reaction-to-reflection','community-action'],
+          }.items():
+              html = Path('out',route,'index.html').read_text()
+              for anchor in anchors:
+                  assert f'id="{anchor}"' in html, (route, anchor)
+          assert '/press/' in Path('out/sitemap.xml').read_text()
+          assert 'id="token-outlook"' in page and 'Aari Aari' in page
+          assert 'PRESS · MEDIA · INTERVIEW INQUIRIES' not in Path('out/adventure/index.html').read_text()
+          assert 'MAKE THE CITY PART OF IT' not in Path('out/adventure/index.html').read_text()
+          adventure = Path('out/adventure/index.html').read_text()
+          assert adventure.index('id="existing-adventures"') < adventure.index('id="make-an-adventure"')
+          radio = Path('out/radio/index.html').read_text()
+          assert 'PLAY IT FORWARD · CONCERT DISCOVERY' not in radio
+          assert 'id="radio-builder-title"' not in radio
+          assert 'Communication-first city adventure' in Path('src/app/components/AdventureBuilder.tsx').read_text()
+          assert 'NOT A TOY · FILTHY YUCK! · PLAY IT FORWARD' not in Path('out/culture/index.html').read_text()
+          for artist in ('ren','skinner-brothers','not-a-toy','voila','chris-webby','token'):
+              assert page.count(f'id="artist-path-{artist}"') == 1, artist
+          PY

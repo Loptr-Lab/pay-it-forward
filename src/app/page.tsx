@@ -7,14 +7,13 @@ const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-i
 export default function Home() {
   return (
     <main>
-      <header className="topbar">
-        <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span>✳</span></Link>
-        <nav aria-label="Main navigation">
-          <Link href="/adventure/">Build an Adventure</Link>
-          <Link href="/route/">Tour map</Link>
-          <Link href="/every-day/#makers">Production</Link>
-          <Link href="/radio/">Your Week on Air</Link>
-          <Link href="/field-notes/">Field Notes</Link>
+      <header className="topbar campaign-topbar">
+        <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
+        <nav className="campaign-main-nav" aria-label="Main navigation">
+          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
+          <details><summary>Music</summary><div><a href="#tour">All six artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
+          <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
+          <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
         </nav>
       </header>
 
@@ -26,7 +25,7 @@ export default function Home() {
           <p className="hero-copy">Music is a map. The city is a playground. Help independent artists make a living doing what they love without sacrificing their creative freedom.</p>
           <div className="hero-actions">
             <Link className="button primary" href="/every-day/#fans">PLAY A STORY <span aria-hidden="true">↗</span></Link>
-            <Link className="button secondary" href="/route/">EXPLORE THE TOUR <span aria-hidden="true">↗</span></Link>
+            <Link className="button secondary" href="/tour-resilience/london/#wembley-ticket-access">EXPLORE WEMBLEY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/music/devour/">LISTEN &amp; DISCOVER</Link>
             <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link>
           </div>
@@ -45,52 +44,49 @@ export default function Home() {
       </section>
 
 
-      <section className="pilot-feature" id="pilot" aria-labelledby="pilot-title">
-        <div className="pilot-visual">
-          <img className="pilot-band" src="https://i.scdn.co/image/ab6761610000e5eb357c40c391323d2f7b2c9cf2" alt="NOT A TOY band portrait" />
-          <img className="pilot-album" src="https://api.arktide.com/api/v1/public/credits/art/AcWs0NtS5WAce5fezvcfqGbI89H7sxcprqYHidDH-iLYohSSR4GPitcpHEf9rEfGX-5jvV4p3zF_Fovtk2jO-oMo6m-N3SCTgs5birR6JlpT" alt="FILTHY YUCK! album cover" />
-        </div>
+      <section className="pilot-feature wembley-feature" id="pilot" aria-labelledby="pilot-title">
+        <figure className="wembley-feature-art">
+          <img src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} alt="Original illustrated Road to Wembley fan adventure storyboard" loading="lazy" />
+          <figcaption>Play It Forward · Original fan-adventure concept artwork</figcaption>
+        </figure>
         <div className="pilot-copy">
-          <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ADVENTURE</p>
-          <h2 id="pilot-title">NOT A TOY<br /><em>ON TOUR.</em></h2>
-          <p className="pilot-lede">The music is the starting point. The city becomes part of the experience.</p>
-          <p>PLAY IT FORWARD is exploring a fan-led companion to NOT A TOY’s current tour: a self-paced adventure built around the band&apos;s world, new music, local discovery, and accessible prompts—without requiring a ticket, account, purchase, or official venue participation.</p>
-          <div className="pilot-album-detail">
-            <strong>NEW ALBUM</strong>
-            <span>FILTHY YUCK! · 17 tracks · October 16, 2026</span>
-            <a className="text-link" href="https://music.apple.com/us/album/filthy-yuck/6803206084" target="_blank" rel="noreferrer">Listen / explore the album ↗</a>
-          </div>
-          <div className="pilot-actions">
-            <a className="button primary" href="https://www.songkick.com/artists/10220776-not-a-toy/calendar" target="_blank" rel="noreferrer">FOLLOW THE TOUR ↗</a>
-            <a className="button secondary" href="https://music.apple.com/us/album/filthy-yuck/6803206084" target="_blank" rel="noreferrer">LATEST ALBUM ↗</a>
-          </div>
-          <p className="disclaimer">Independent pilot proposal—not an official NOT A TOY activation. Artist, management, venue, and tour permissions or participation have not been confirmed.</p>
+          <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ACCESS</p>
+          <h2 id="pilot-title">REN DOES<br/><em>OVO WEMBLEY.</em></h2>
+          <p className="pilot-lede">The first date sold out. A second has been added. Ren has dared his audience to make them book a third.</p>
+          <p><a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">“Dare you guys to make us book a third.”</a> Ren has also described a planned disability-access-only show, ideally free or at venue cost. Neither additional performance has a confirmed date. Our response: help show unmet demand and improve ticket access without putting pressure on the artist.</p>
+          <div className="pilot-album-detail"><strong>27 MARCH 2027 · SOLD OUT</strong><span>24 April 2027 · additional date · general sale 15 December 2026, 10 am GMT</span><a className="text-link" href="https://renmakesmerch.com/pages/live-shows">Official show updates ↗</a></div>
+          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link><Link className="button secondary" href="/press/#ren">PRESS &amp; MEDIA ↗</Link></div>
+          <p className="disclaimer">Independent audience initiative. No ticket availability, third date or disability-access-only show booking confirmed. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
         </div>
       </section>
 
-
-
-      <section className="split-section" id="tour">
-        <div>
-          <p className="eyebrow">FOLLOW THE SOUND</p>
-          <h2>THE TOUR<br />IS THE MAP.</h2>
-          <p>Every city holds a story. Build your own tour-day adventure with optional discoveries, creative prompts, and places to explore.</p>
-          <Link className="text-link" href="/route/">Explore the tour map ↗</Link>
+      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
+        <div className="music-feature-copy">
+          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
+          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
+          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then explore both artists&apos; catalogs and the shared 2026 tour.</p>
+          <div className="hero-actions"><Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link></div>
         </div>
-        <div className="tour-map-overview">
-          <p className="eyebrow">NOT A TOY · TOUR PILOT</p>
-          <div className="tour-map-regions">
-            <div className="tour-map-region">
-              <strong>EUROPE</strong>
-              <span>Explore current dates and the past-show archive</span>
-              <Link href="/route/#europe">EXPLORE EUROPE STOPS ↗</Link>
-            </div>
-            <div className="tour-map-region">
-              <strong>NORTH AMERICA</strong>
-              <span>Los Angeles · Denver</span>
-              <Link href="/route/#north-america">EXPLORE US STOPS ↗</Link>
-            </div>
-          </div>
+        <div className="music-feature-art">
+          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
+            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
+          </a>
+        </div>
+      </section>
+
+      <BandcampFridayEvent />
+
+      <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
+        <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
+        <h2 id="artist-pathways-title">FOLLOW THE<br/><em>ARTISTS.</em></h2>
+        <p className="artist-pathways-intro">Six artist journeys, one independent discovery experience. Follow the music, revisit the milestones and choose a story, listening route or existing fan adventure. Not every artist has a standalone game or confirmed tour date.</p>
+        <div className="route-cards campaign-artist-grid" id="artist-adventure-grid">
+          <article className="route-card artist-pathway-card" id="artist-path-ren"><h3>Ren</h3><p>Road to Wembley, the third-show challenge, accessibility and the free Wolf’s Gambit adventure.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/tour-resilience/london/">ROAD TO WEMBLEY ↗</Link><Link className="text-link" href="/press/#ren">Press &amp; media ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-skinner-brothers"><h3>The Skinner Brothers</h3><p>Follow Sick Sick Soul, the grassroots catalog and the original music-led discovery pilot.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/every-day/#pilots">SICK SICK SOUL PILOT ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Independent artist research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-not-a-toy"><h3>NOT A TOY</h3><p>FILTHY YUCK!, interactive adventures, remaining US dates and the Moonbloom archive.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/artists/not-a-toy/#press">Interviews &amp; reviews ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-voila"><h3>VOILÀ</h3><p>Music meets magic: DEVOUR, the shared tour history and the duo’s next chapter.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/#voila">VOILÀ OUTLOOK ↗</Link><Link className="text-link" href="/music/devour/">DEVOUR collaboration ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-chris-webby"><h3>Chris Webby / Inpatient</h3><p>Explore Asylum, the independent listening routes and the distinction between the music and our original game.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/adventure/atlas/#ren-path">MUSIC &amp; STORY NETWORK ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Webby’s World &amp; artist research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-token"><h3>Token</h3><p>From the Ren collaboration through Aari Aari and the Marvel India campaign; explore the recorded milestones and production context.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/#token-outlook">TOKEN 2027 OUTLOOK ↗</Link><Link className="text-link" href="/press/#token">Soundtrack &amp; media research ↗</Link></div></article>
         </div>
       </section>
 
@@ -105,22 +101,6 @@ export default function Home() {
           <a href="https://bandcamp.com/" target="_blank" rel="noreferrer" className="bandcamp-brand-link"><span className="bandcamp-mark" aria-hidden="true">bc</span><span className="bandcamp-wordmark">Bandcamp</span><span className="bandcamp-link-label">EXPLORE MUSIC ↗</span></a>
         </div>
       </section>
-
-      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
-        <div className="music-feature-copy">
-          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
-          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
-          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then follow a focused path into NOT A TOY&apos;s discography.</p>
-          <Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link>
-        </div>
-        <div className="music-feature-art">
-          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
-            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
-          </a>
-        </div>
-      </section>
-
-      <BandcampFridayEvent />
 
       <SiteDirectoryFooter tagline="ACCESSIBLE · SELF-PACED · FAN-LED" />
     </main>

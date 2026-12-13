@@ -30,32 +30,36 @@ export default function WembleyExperiment() {
           />
           <figcaption>Original storyboard for one possible route. The illustrated garden map is part of the story.</figcaption>
         </figure>
-        <article className="route-card">
-          <h3>Ren at OVO Arena Wembley</h3>
-          <p><time dateTime="2027-03-27">Saturday, 27 March 2027</time>. The venue lists doors at <time dateTime="18:30">18:30</time> local time. This is an independent fan companion.</p>
-          <details>
-            <summary>Play Ren&apos;s Wembley announcement</summary>
-            <div className="music-video-frame">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/nzUqnJb5Xaw"
-                title="Ren’s official Wembley announcement"
-                loading="lazy"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-            </div>
-          </details>
+        <article className="route-card" id="wembley-ticket-access">
+          <p className="eyebrow">REN DOES OVO WEMBLEY · TICKET ACCESS</p>
+          <h3>Two confirmed dates. Ren has challenged fans to make a third happen.</h3>
+          <p>Checked 13 December 2026 against Ren and the venue. Ticket status and sale details can change.</p>
           <ul>
-            <li><a href={announcement}>Open the official announcement on YouTube</a></li>
-            <li><a href="https://www.facebook.com/share/1A5PEJQj44/">Play It Forward — Facebook concert announcement</a></li>
-            <li><a href="https://www.ovoarena.co.uk/events/detail/ren">Venue listing and tickets</a></li>
-            <li><a href="https://renmakesmerch.com/pages/live-shows">Ren&apos;s official show and ticket updates</a></li>
-            <li><a href="https://www.ovoarena.co.uk/visit-us/accessibility">OVO Arena Wembley accessibility information</a></li>
-            <li><a href="https://tfl.gov.uk/plan-a-journey/">Plan your journey with TfL</a></li>
+            <li><strong><time dateTime="2027-03-27">27 March 2027</time> · sold out.</strong> <a href="https://www.ovoarena.co.uk/events/detail/ren">Venue listing</a> · <a href="https://www.aegpresents.co.uk/ren-waiting-list/">Official AEG waiting list</a>.</li>
+            <li><strong><time dateTime="2027-04-24">24 April 2027</time> · extra date.</strong> General sale <time dateTime="2026-12-15T10:00:00Z">15 December 2026 at 10 am GMT</time>. <a href="https://www.ovoarena.co.uk/events/detail/ren-1">Venue listing</a> · <a href="https://www.axs.com/uk/events/1737415/ren-extra-date-added-tickets">AXS</a> · <a href="https://www.ticketmaster.co.uk/event/3700658AB2CA4F4E">Ticketmaster</a>.</li>
+            <li><strong>Accessible tickets:</strong> the official artist page directs accessible purchases to AXS and describes Nimbus Access Card / free Digital Access Pass registration. <a href="https://www.ovoarena.co.uk/your-visit/accessibility/nimbus-access-card">Access pass information</a> · venue accessibility advice: 020 8782 5629.</li>
           </ul>
+          <details><summary>Ren&apos;s original Wembley announcement</summary><p><a href={announcement}>Watch on YouTube ↗</a></p></details>
+          <h4>Accept Ren&apos;s challenge constructively</h4><p>In his December 11 statement announcing the second performance, Ren challenged fans: <q>Dare you guys to make us book a third.</q> <a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">Read the reported statement ↗</a>. The challenge is real; a third date is not confirmed.</p>
+          <ol>
+            <li>If you missed tickets, use the official promoter waiting list and follow official artist updates. This indicates interest, not a reservation or a third-date petition.</li>
+            <li>If a queue, checkout or access process failed, record the date, provider, error and impact privately. Submit a single factual complaint through <a href="https://axssupportuk.axs.com/hc/en-gb/requests/new?ticket_form_id=584168">AXS support</a> or <a href="https://help.ticketmaster.co.uk/">Ticketmaster support</a>. Do not publish order numbers or disability documents.</li>
+            <li>Respectfully ask the promoter and venue to assess unmet demand, accessible allocations and a possible third date, only if the artist and team consider it feasible. No repeated tagging, harassment or pressure on Ren to perform.</li>
+            <li>Keep a no-ticket alternative: the independent free story and Minneapolis Plan B remain available; no concert stream or live booking is promised.</li>
+          </ol>
+          <p><strong>Suggested public comment:</strong> Challenge accepted. Thank you for adding April 24. Please review the queue and accessible ticket process, and assess unmet demand for a third show with Ren and the crew. Please also keep fans informed about the separate disability-access-only show.</p>
+          <p>Fan reports are self-reported, not an audited failure rate or evidence of wrongdoing. <a href="https://www.reddit.com/r/ren/comments/1yi9whq/absolutely_devastated/">December 11 fan account</a>. <a href="https://renmakesmerch.com/en-us/pages/live-shows">Ren&apos;s official page</a> confirms the artist team does not directly handle ticket sales.</p>
+          <p><Link className="text-link" href="/field-notes/who-speaks-for-the-audience/">Audience representation ↗</Link> · <Link className="text-link" href="/field-notes/when-the-audience-becomes-the-infrastructure/">Audience infrastructure ↗</Link> · <a href="https://made-sick.org/directory.html#resource-fanfair-alliance">Independent ticketing resources ↗</a></p>
+        </article>
+        <article className="route-card" id="accessible-show">
+          <p className="eyebrow">ACCESS FOR FANS WHO CANNOT ATTEND LARGE CROWDS</p>
+          <h3>Ren&apos;s proposed disability-access-only show</h3>
+          <p>In a December 11 transcript supplied to Play It Forward, Ren described finding a venue for a disability-access-only show and trying to make it free or charge enough to cover the venue. A contemporaneous fan discussion also reports the plan. <a href="https://www.reddit.com/r/ren/comments/1yi9dju/a_plea_an_update_from_connor_on_soldout_wembley/">Community discussion ↗</a>.</p>
+          <p>This is a separate proposed performance, not the same as accessible seating at Wembley. No venue, date, eligibility rules, ticket process or price have been confirmed. Follow Ren&apos;s official updates rather than registering with unofficial sellers or disclosing medical information publicly.</p>
+          <p>Fans can share general access needs and feedback privately through official channels, without pressure to disclose diagnoses or to attend. <a href="https://renmakesmerch.com/pages/live-shows">Official live updates ↗</a> · <a href="https://www.ovoarena.co.uk/visit-us/accessibility">Wembley accessibility ↗</a> · <a href="https://made-sick.org/directory.html#resource-attitude-is-everything">Independent accessibility feedback ↗</a>.</p>
         </article>
         <article className="route-card" id="ren-updates">
-          <h3>What to watch for from Ren</h3>
+          <h3>From 2026 into 2027</h3><p>Ren entered 2026 with the Sick Sick Soul collaboration and released <a href="https://renmakesmusic.bandcamp.com/album/asylum">Asylum</a> with Chris Webby / Inpatient in 2026. <a href="https://rocksound.tv/news/ren-wins-the-visionary-artist-award-rock-sound-awards-2026">Rock Sound named him Visionary Artist of 2026</a>. Wembley&apos;s two announced shows are the next public milestone.</p><h4>Earlier fan recap · unconfirmed plans</h4>
           <p>These leads come from a reader-supplied recap of the <a href="https://www.youtube.com/watch?v=ehmpKCnX10w"><cite>State of the Arts</cite> YouTube premiere</a> live chat dated <time dateTime="2026-12-03">3 December 2026</time>, shared with Play It Forward on 4 December. Check Ren&apos;s channels for confirmed dates or changes.</p>
           <ul>
             <li><strong>Week of 7 December.</strong> The recap mentions drops on Monday 7, Wednesday 9 and Friday 11 December, and a planned Twitch appearance that week. No stream time was listed in the recap.</li>

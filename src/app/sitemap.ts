@@ -4,13 +4,15 @@ const base = "https://loptr-lab.github.io/pay-it-forward";
 // /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
- {url:base+"/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:1},
+ {url:base+"/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:1},
  {url:base+"/adventure/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
  ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
- {url:base+"/route/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
+ {url:base+"/press/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
+ {url:base+"/artists/not-a-toy/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
+ {url:base+"/route/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.9},
  {url:base+"/tour-resilience/",lastModified:new Date("2026-12-11"),changeFrequency:"weekly",priority:.7},
  {url:base+"/culture/unwritten-sister/",lastModified:new Date("2026-11-25"),changeFrequency:"monthly",priority:.8},
- {url:base+"/culture/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/culture/",lastModified:new Date("2026-12-13"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/devour/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/learn-a-cover/",lastModified:new Date("2026-11-28"),changeFrequency:"monthly",priority:.8},
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},

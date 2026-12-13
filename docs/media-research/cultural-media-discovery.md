@@ -34,7 +34,7 @@ Gaming and culture; entertainment and sci-fi; technology and AI; underground mus
 ## Initial cultural references
 - GameSpot Universe, “Altered Carbon - The Best & Most Brutal Moments Of Season 1!” (user-supplied): https://www.youtube.com/watch?v=-DbH9aMJ954
 - GTA VI official site: verify link before campaign use.
-- Existing NOT A TOY press library: https://loptr-lab.github.io/pay-it-forward/adventure/#press
+- Existing NOT A TOY press library: https://loptr-lab.github.io/pay-it-forward/artists/not-a-toy/#press
 
 ## Review gate
 No outreach or claims of current coverage until individual targets, recent work, and contact routes are verified. Story Finder results should be brought back for editorial review and next-step decisions.

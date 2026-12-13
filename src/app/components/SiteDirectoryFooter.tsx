@@ -3,8 +3,13 @@ import Link from "next/link";
 const groups = [
   { title: "EXPLORE", links: [
     { label: "Home", href: "/" },
+    { label: "Are You Ready for 2027?", href: "/#event" },
     { label: "Build an Adventure", href: "/adventure/" },
     { label: "Radio · Your Week on Air", href: "/radio/" },
+    { label: "Ren · Road to Wembley", href: "/tour-resilience/london/#wembley-ticket-access" },
+    { label: "NOT A TOY · Artist adventure", href: "/artists/not-a-toy/" },
+    { label: "VOILÀ · Moonbloom", href: "/artists/not-a-toy/#voila" },
+    { label: "Token · 2027 outlook", href: "/#token-outlook" },
     { label: "Tour Map", href: "/route/" },
     { label: "Cultural Rabbit Hole", href: "/culture/" },
     { label: "Creative Routes · The Unwritten Sister", href: "/culture/unwritten-sister/#creative-routes" },
@@ -14,11 +19,14 @@ const groups = [
     { label: "FILTHY YUCK! Interactive Story", href: "/filthy-yuck/" },
     { label: "Every Day · Ink Adventures", href: "/every-day/" },
     { label: "Field Notes · Independent Music", href: "/field-notes/" },
+    { label: "Press & Media", href: "/press/" },
+    { label: "From Reaction to Reflection", href: "/field-notes/reaction-economy/#from-reaction-to-reflection" },
   ]},
   { title: "PILOT & PROCESS", links: [
     { label: "Production / Maker Path", href: "/every-day/#makers" },
     { label: "Music Pilots", href: "/every-day/#pilots" },
     { label: "Tour Resilience · Plan B", href: "/tour-resilience/" },
+    { label: "Editorial contacts", href: "/field-notes/media-resources/" },
   ]},
 ];
 
