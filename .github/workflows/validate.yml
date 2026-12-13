@@ -46,4 +46,14 @@ jobs:
           assert page.index('id="pilot"') < page.index('id="next-track"') < page.index('id="event"')
           assert 'ARCHIVED · DECEMBER 4, 2026' not in page
           assert 'id="accessible-show"' in Path('out/tour-resilience/london/index.html').read_text()
+          for route, anchors in {
+              'press': ['ren','bands','access','primary-sources'],
+              'tour-resilience/london': ['wembley-ticket-access','accessible-show','wembley-side-quest','find-your-party','november-archive','wolfs-tavern'],
+              'artists/not-a-toy': ['remaining-dates','archive','adventures','voila'],
+              'field-notes/reaction-economy': ['from-reaction-to-reflection','community-action'],
+          }.items():
+              html = Path('out',route,'index.html').read_text()
+              for anchor in anchors:
+                  assert f'id="{anchor}"' in html, (route, anchor)
+          assert '/press/' in Path('out/sitemap.xml').read_text()
           PY

@@ -3,6 +3,7 @@ import Link from "next/link";
 const groups = [
   { title: "EXPLORE", links: [
     { label: "Home", href: "/" },
+    { label: "Are You Ready for 2027?", href: "/#event" },
     { label: "Build an Adventure", href: "/adventure/" },
     { label: "Radio · Your Week on Air", href: "/radio/" },
     { label: "Ren · Road to Wembley", href: "/tour-resilience/london/#wembley-ticket-access" },
@@ -17,11 +18,14 @@ const groups = [
     { label: "FILTHY YUCK! Interactive Story", href: "/filthy-yuck/" },
     { label: "Every Day · Ink Adventures", href: "/every-day/" },
     { label: "Field Notes · Independent Music", href: "/field-notes/" },
+    { label: "Press & Media", href: "/press/" },
+    { label: "From Reaction to Reflection", href: "/field-notes/reaction-economy/#from-reaction-to-reflection" },
   ]},
   { title: "PILOT & PROCESS", links: [
     { label: "Production / Maker Path", href: "/every-day/#makers" },
     { label: "Music Pilots", href: "/every-day/#pilots" },
     { label: "Tour Resilience · Plan B", href: "/tour-resilience/" },
+    { label: "Editorial contacts", href: "/field-notes/media-resources/" },
   ]},
 ];
 

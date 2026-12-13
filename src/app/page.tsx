@@ -15,6 +15,7 @@ export default function Home() {
           <Link href="/every-day/#makers">Production</Link>
           <Link href="/radio/">Your Week on Air</Link>
           <Link href="/field-notes/">Field Notes</Link>
+          <Link href="/press/">Press &amp; Media</Link>
           <Link href="#pilot">Wembley</Link>
           <Link href="#event">2027 outlook</Link>
         </nav>
@@ -58,7 +59,7 @@ export default function Home() {
           <p className="pilot-lede">The first date sold out. A second has been added. Ren has dared his audience to make them book a third.</p>
           <p><a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">“Dare you guys to make us book a third.”</a> Ren has also described a planned disability-access-only show, ideally free or at venue cost. Neither additional performance has a confirmed date. Our response: help show unmet demand and improve ticket access without putting pressure on the artist.</p>
           <div className="pilot-album-detail"><strong>27 MARCH 2027 · SOLD OUT</strong><span>24 April 2027 · additional date · general sale 15 December 2026, 10 am GMT</span><a className="text-link" href="https://renmakesmerch.com/pages/live-shows">Official show updates ↗</a></div>
-          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link></div>
+          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link><Link className="button secondary" href="/press/#ren">PRESS &amp; MEDIA ↗</Link></div>
           <p className="disclaimer">Independent audience initiative. No ticket availability, third date or disability-access-only show booking confirmed. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
         </div>
       </section>
