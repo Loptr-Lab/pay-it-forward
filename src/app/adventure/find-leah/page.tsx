@@ -39,6 +39,8 @@ export default function FindLeahPage() {
       <p>Follow public creative channels for seasonal foraging, plant lore, traditional natural remedies, herbal teas, fermentation, bushcraft and low-impact living. These are discovery links, not a medical recommendation or a promise of particular posts.</p>
       <p>Leah’s <em>An Active Journal For Land &amp; Body</em> is a printable A4 journal designed for reflection, movement, nature learning and seasonal observation, with original artwork and prompts. Its listing also suggests sharing observations with someone unable to go outdoors.</p>
       <div className="hero-actions"><a className="button primary" href="https://ko-fi.com/s/9d5d7ff1bb">VIEW LEAH’S JOURNAL ON KO-FI ↗</a><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">GILLY’S WILD WEB · INSTAGRAM ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">THREADS ↗</a></div>
+      <h3>Herbal Tea Foraging Guide &amp; Moon Phase / Lunar Calendar</h3>
+      <p>Leah’s seasonal guide connects plant lore and the lunar calendar. Look for her current eBay listing through <a href="https://www.instagram.com/gillys_wild_web/">Gilly’s Wild Web on Instagram</a>; the exact item URL has not been verified. Guided walks and workshops have not been confirmed.</p>
       <p>Check availability and terms on the creator’s own listing; the journal is not required. Use any paper or notes app instead. Pay only through her official checkout. We do not reproduce or distribute her journal or artwork.</p>
     </section>
     <section className="route-stops" aria-labelledby="mission-title"><h2 id="mission-title">02 · Your personal mission</h2>
