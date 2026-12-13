@@ -507,3 +507,6 @@
 .campaign-schedule li{margin:.45rem 0;line-height:1.5}
 @media(max-width:950px){.campaign-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.campaign-artist-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Featured Wembley pilot and artist hub: preserve existing shared visual system. */
+.wembley-feature-art{margin:0;min-width:0;align-self:start}.wembley-feature-art img{display:block;width:100%;height:auto;max-width:36rem;margin:auto}.wembley-feature-art figcaption{font-size:.9rem;color:var(--muted);line-height:1.5;margin:.7rem 0}.artist-adventure .pilot-copy h1{font-size:clamp(3rem,8vw,6rem);line-height:.95;overflow-wrap:break-word}.artist-adventure .route-card{overflow-wrap:anywhere}.artist-adventure .route-card a:not(.button),#wembley-ticket-access a:not(.button){text-decoration:underline;text-underline-offset:.2em}.artist-adventure [id],#wembley-ticket-access{scroll-margin-top:1rem}.artist-adventure a:focus-visible,#wembley-ticket-access a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}#wembley-ticket-access li{margin:.65rem 0;line-height:1.6}#wembley-ticket-access ol,#wembley-ticket-access ul{padding-inline-start:1.25rem}
