@@ -5,8 +5,8 @@ const base = "https://loptr-lab.github.io/pay-it-forward";
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
  {url:base+"/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:1},
- {url:base+"/adventure/",lastModified:new Date("2026-11-23"),changeFrequency:"weekly",priority:.9},
- ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
+ {url:base+"/adventure/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.9},
+ ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/adventure/find-leah/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
  {url:base+"/press/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
  {url:base+"/artists/not-a-toy/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
  {url:base+"/route/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.9},

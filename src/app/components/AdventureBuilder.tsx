@@ -8,6 +8,7 @@ const activities = [
   ["food and neighborhood cafes", "Food & neighborhood cafes"],
   ["comic shops, toys, and collectibles", "Comics, toys & collectibles"],
   ["parks and photography", "Parks & photography"],
+  ["nature, bushcraft, reuse and community gardens", "Nature, bushcraft & alternative living"],
   ["a show or live music", "Live music"],
   ["a low-sensory or quiet experience", "Quiet / low-sensory experience"],
 ];
@@ -22,6 +23,7 @@ const questTemplates = [
   ["one-way-to-leave", "50 Ways to Leave Another", "Write a branching adventure about one distinct choice to leave. Begin with a verified real-world breadcrumb and provide an equivalent virtual route. Use a deliberate clue to cross into fiction. Give any unfinished detour a clear way back. Let the player leave freely and choose what comes next. Link shops and music as optional discoveries. If Story Finder supplied a source, record its link and distinguish verified material, intentional clues, and reader interpretation. Keep the archive count open until sources are reviewed."],
   ["ovo-wembley", "(OVO) Wembley", "The garden has a second inscription. Follow the optional Wembley branch in The Exit Is Still Free: historical riddles, reconnecting branches, a fair false lead, an optional Yellow Door and an unrestricted exit. Use public sources; no physical scavenger hunt or unofficial artist claims."],
   ["communication-first", "Communication-first city adventure", "Create an optional city or at-home route that works without spoken communication. Offer typed or AAC-friendly interactions, written booking and instructions, self-guided or relaxed activities, quiet breaks if requested, accessible transit and a free exit. Do not assume sensory preferences, diagnosis, capacity or accompaniment. Verify venue-specific access and use only necessary practical preferences."],
+  ["wild-web", "Find Leah — The Wild Web", "Explore public creator resources, seasonal observation, herbal folklore, bushcraft, permaculture, reuse, community food and independent enterprises. Include a free at-home equivalent, no collecting or consuming unidentified plants, and no private whereabouts or implied collaboration. Creator discovery: https://ko-fi.com/s/9d5d7ff1bb. Wembley guide: https://loptr-lab.github.io/pay-it-forward/adventure/find-leah/."],
   ["show-day", "Show Day, Your Pace", "Plan a flexible show-day route with transit, access information, rest breaks, nearby food, and optional activities. No ticket or attendance required."],
 ];
 
@@ -75,6 +77,7 @@ export default function AdventureBuilder() {
           <div className="builder-field sdk-field builder-template-field"><span className="builder-field-label">Choose a Side Quest template</span>
             <Select value={template} onValueChange={(value) => setTemplate(Array.isArray(value) ? value[0] ?? "none" : value ?? "none")}><SelectTrigger className="builder-select-trigger" aria-label="Choose a Side Quest template"><SelectValue /></SelectTrigger><SelectContent>{questTemplates.map(([value,label]) => <SelectItem key={value} value={value}>{label}</SelectItem>)}</SelectContent></Select>
             <span className="builder-template-description">{selectedTemplate[2]}</span>
+            {template === "wild-web" && <a className="text-link" href="./find-leah/">Explore the Wild Web ↗</a>}
             {template === "ovo-wembley" && <a className="text-link" href="./the-exit-is-still-free/">Follow the inscription ↗</a>}
           </div>
           <label className="builder-field">Artist or band<input value={artist} onChange={(e) => setArtist(e.target.value)} placeholder="Artist name (optional)" /></label>

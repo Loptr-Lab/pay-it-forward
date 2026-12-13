@@ -24,6 +24,7 @@ export default function AdventurePage() {
 
     <section className="quest-intro compact-section" id="existing-adventures"><h2>Choose an existing adventure</h2><div className="hero-actions"><Link className="button secondary" href="/adventure/atlas/">ADVENTURE ATLAS · CREATOR &amp; INVESTOR OVERVIEW ↗</Link><Link className="button secondary" href="/every-day/#fans">PLAY AN INK ADVENTURE ↗</Link><Link className="button secondary" href="/route/">NOT A TOY TOUR MAP ↗</Link><Link className="button secondary" href="/tour-resilience/london/">THE WOLF’S GAMBIT · ROAD TO WEMBLEY ↗</Link></div></section>
 
+    <section className="quest-intro compact-section" id="find-leah"><p className="eyebrow">NATURE · ALTERNATIVE LIVING</p><h2>Find Leah — The Wild Web</h2><p>Discover Gilly’s Wild Web, herbal traditions, bushcraft, community gardens, reuse and independent local food around Wembley or in your own neighbourhood.</p><Link className="button secondary" href="/adventure/find-leah/">EXPLORE THE WILD WEB ↗</Link></section>
     <AdventureBuilder />
 
 
