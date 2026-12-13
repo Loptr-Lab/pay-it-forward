@@ -13,7 +13,7 @@ export default function Home() {
           <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
           <details><summary>Music</summary><div><a href="#tour">All six artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
           <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
-          <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
+          <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
         </nav>
       </header>
 
