@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import wildWebArtwork from "../../../public/images/IMG_3585.png";
 import AdventureBuilder from "../components/AdventureBuilder";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
@@ -46,21 +48,19 @@ export default function AdventurePage() {
         <h2 id="wild-web-title">Find Leah —<br/>The Wild Web</h2>
         <p>Meet Leah Gilly, the independent creator behind Gilly’s Wild Web. Her work explores the relationship between people and the land through ethnobotany, foraging, plant folklore, traditional herbal preparations, bushcraft and permaculture.</p>
         <p>From herbal teas, mead and handmade botanical crafts to seasonal observation and journaling, her creative practice invites us to pay attention to the natural world and reconsider how we live, learn and share resources.</p>
-        <p>Take those ideas into your own adventure: discover community gardens, nature reserves, charity shops, cooperative food projects and independent makers around Wembley or close to home. No concert ticket or purchase required.</p>
-        <Link className="button primary" href="/adventure/find-leah/">EXPLORE THE WILD WEB ↗</Link>
-        <p>Independent creator spotlight, not a confirmed collaboration or personal meetup. Herbal traditions are educational, not medical advice.</p>
-      </section>
-      <section className="quest-intro" aria-labelledby="wild-web-support">
-        <p className="eyebrow">PLAY IT FORWARD · SUPPORT THE CREATOR</p>
-        <h2 id="wild-web-support">Learn.<br/>Make. Grow.</h2>
+        <p>Discover community gardens, nature reserves, charity shops, cooperative food projects and independent makers around Wembley or close to home.</p>
         <h3>An Active Journal For Land &amp; Body</h3>
-        <p>Leah’s original printable journal offers prompts for nature observation, movement, seasonal reflection and outdoor education. Share your observations with someone who cannot travel outdoors, or take a personal mission at your own pace.</p>
-        <div className="hero-actions"><a className="button primary" href="https://ko-fi.com/s/9d5d7ff1bb">LEAH’S JOURNAL · KO-FI ↗</a></div>
+        <p>Leah’s original printable journal offers prompts for nature observation, movement, seasonal reflection and outdoor education. Share observations with someone who cannot travel outdoors, or take a personal mission at your own pace.</p>
+        <div className="hero-actions"><a className="button primary" href="https://ko-fi.com/s/9d5d7ff1bb">BUY LEAH’S JOURNAL — KO-FI ↗</a><Link className="button secondary" href="/adventure/find-leah/">EXPLORE THE WILD WEB ↗</Link></div>
         <h3>Herbal Tea Foraging Guide &amp; Lunar Calendar</h3>
         <p>Explore her seasonal guide and plant lore. Check her public profile for the current eBay listing; the direct listing has not yet been verified.</p>
-        <div className="hero-actions"><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">INSTAGRAM · CURRENT SHOP LINKS ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">FOLLOW ON THREADS ↗</a></div>
-        <p>Purchase only through the creator’s official checkout. Guided walks and workshops have not been confirmed.</p>
+        <div className="hero-actions"><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">INSTAGRAM · SHOP UPDATES ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">FOLLOW ON THREADS ↗</a></div>
+        <p>Independent creator spotlight, not a confirmed collaboration or personal meetup. Herbal traditions are educational, not medical advice. All purchases are optional; guided walks and workshops have not been confirmed.</p>
       </section>
+      <figure className="wild-web-artwork">
+        <Image src={wildWebArtwork} alt="Gilly’s Wild Web editorial illustration: botanical plants, moon phases, a journal and an imagined woman in a woodland landscape." sizes="(max-width: 600px) 88vw, 40vw" />
+        <figcaption>AI-generated editorial illustration inspired by Gilly’s Wild Web; not a photograph or verified likeness of Leah.</figcaption>
+      </figure>
     </div>
 
     <section className="route-stops" id="discover"><p className="eyebrow">SIX ARTIST JOURNEYS · ONE DISCOVERY EXPERIENCE</p><h2>Follow the artists</h2><p>Every artist offers a different starting point. Explore music, credits, ideas and stories without assuming an artist is part of our project or has announced another show.</p><div className="route-cards campaign-artist-grid">{artistPaths.map(artist=><article className="route-card" key={artist.title}><h3>{artist.title}</h3><p>{artist.body}</p><Link className="button secondary" href={artist.href}>{artist.label}</Link></article>)}</div><p><Link href="/#artist-outlook-2027">Explore the full 2027 artist outlook ↗</Link> · <Link href="/route/">Tour map &amp; city archive ↗</Link></p></section>
