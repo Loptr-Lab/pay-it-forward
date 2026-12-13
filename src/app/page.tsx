@@ -7,17 +7,13 @@ const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-i
 export default function Home() {
   return (
     <main>
-      <header className="topbar">
-        <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span>✳</span></Link>
-        <nav aria-label="Main navigation">
-          <Link href="/adventure/">Build an Adventure</Link>
-          <Link href="/artists/not-a-toy/">Artist adventures</Link>
-          <Link href="/every-day/#makers">Production</Link>
-          <Link href="/radio/">Your Week on Air</Link>
-          <Link href="/field-notes/">Field Notes</Link>
-          <Link href="/press/">Press &amp; Media</Link>
-          <Link href="#pilot">Wembley</Link>
-          <Link href="#event">2027 outlook</Link>
+      <header className="topbar campaign-topbar">
+        <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
+        <nav className="campaign-main-nav" aria-label="Main navigation">
+          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
+          <details><summary>Music</summary><div><Link href="/artists/not-a-toy/">Artist adventures</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
+          <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
+          <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
         </nav>
       </header>
 

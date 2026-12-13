@@ -9,6 +9,7 @@ const groups = [
     { label: "Ren · Road to Wembley", href: "/tour-resilience/london/#wembley-ticket-access" },
     { label: "NOT A TOY · Artist adventure", href: "/artists/not-a-toy/" },
     { label: "VOILÀ · Moonbloom", href: "/artists/not-a-toy/#voila" },
+    { label: "Token · 2027 outlook", href: "/#token-outlook" },
     { label: "Tour Map", href: "/route/" },
     { label: "Cultural Rabbit Hole", href: "/culture/" },
     { label: "Creative Routes · The Unwritten Sister", href: "/culture/unwritten-sister/#creative-routes" },
