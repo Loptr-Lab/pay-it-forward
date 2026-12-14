@@ -86,6 +86,19 @@ export default function TourResiliencePage() {
       <p className="route-note">Independent advisory, not an official ticket announcement or live inventory feed. Check official channels for changes. No further artist involvement is assumed.</p>
     </section>
 
+    <section className="route-stops" id="device-participation" aria-labelledby="device-participation-title">
+      <p className="eyebrow">DEVICE STEWARDSHIP · DEMAND-LED VENUES · PROPOSED FOR REVIEW</p>
+      <h2 id="device-participation-title">RIGHT TO REPAIR. RIGHT TO PARTICIPATE.</h2>
+      <p>Safe reuse and maintained browsers could reduce barriers for fans. <a href="https://axssupportuk.axs.com/hc/en-gb/articles/14183854434460-The-website-has-identified-me-as-a-bot">AXS UK documents browser, device and network troubleshooting</a>; that is not proof of the cause of a particular sale failure. Keep the authorized provider responsible for queues, inventory, payment and admission.</p>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card"><h3>Discovery without a new device</h3><p>Use the existing accessible adventure and supported browser first. <a href="https://holdings.loptrlab.com/hardware-research.html#device-participation">Holdings hardware research</a> owns compatibility and reuse evidence. No custom OS or hardware purchase is required for the proposed discovery test.</p></article>
+        <article className="route-card"><h3>Demand before production costs</h3><p><a href="https://help.artists.bandsintown.com/en/articles/7048839-how-request-a-show-works">Bandsintown Request A Show</a> already captures city interest; a proposed conditional reservation layer could measure price-qualified demand and compare venue size, accessibility and break-even costs before commitment. NOT A TOY remains an illustrative proposed pilot, with no artist participation or sales confirmed.</p></article>
+        <article className="route-card"><h3>Group reservations and flexible seating</h3><p>With provider approval, allocate limited artist-approved community codes, protect general sale and accessible inventory, and let customers opt into flexible seating. Essential accommodations are confirmed at purchase. Optimize eligible seats one month before the event; protect fixed bookings and offer human corrections.</p></article>
+        <article className="route-card"><h3>Measure outcomes, not promises</h3><p>Compare completion, queue and support errors, accessible seating fulfillment, venue utilization, refunds, attendance and net revenue using synthetic inventory first. Keep personal preferences and credentials private; do not stress-test a live sale. No measured savings or provider integration is claimed.</p></article>
+      </div>
+      <div className="hero-actions"><a className="button primary" href="https://atmosphere.loptrlab.com/field-notes/from-right-to-repair-to-right-to-participate/">READ THE FIELD NOTE ↗</a><Link className="button secondary" href="/adventure/">EXPLORE THE ADVENTURE ↗</Link></div>
+    </section>
+
     <section className="route-stops" id="artist-health-access" aria-labelledby="artist-health-access-title">
       <p className="eyebrow">PATIENT ADVOCACY · ACCESSIBLE LIVE MUSIC · PROPOSAL</p>
       <h2 id="artist-health-access-title">ACCESS FOR THE AUDIENCE. RECOVERY TIME FOR THE ARTIST.</h2>
