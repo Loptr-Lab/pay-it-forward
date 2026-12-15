@@ -73,6 +73,7 @@ export default function TourResiliencePage() {
     </section>
 
     <section className="route-stops" id="audience-voice" aria-labelledby="audience-voice-title">
+      <p><Link href="/field-notes/a-break-not-an-exit/">A Break, Not an Exit: quieter spaces, venue partnerships and a practical cost model ↗</Link></p>
       <p className="eyebrow">CURRENT ADVISORY · TICKETING + ACCESSIBILITY · DECEMBER 15, 2026</p>
       <h2 id="audience-voice-title">WHERE AUDIENCE ACCESS<br/>NEEDS A HUMAN CHECK.</h2>
       <p className="route-note">Ren · OVO Arena Wembley · March 27 and April 24, 2027. March 27 is sold out; the April 24 second show is now reported sold out by Dominique on December 15. A third date and a separate disability-access-only show remain unconfirmed here. <Link href="/tour-resilience/london/#wembley-ticket-access">Current ticketing and accessibility guide, status attribution and official links.</Link> Fans have reported waiting-room and purchase failures across AXS and Ticketmaster, alongside concerns about resale listings. The cause, scale and inventory allocation have not been independently established. A sellout alone does not establish a fair or unfair purchasing process.</p>
