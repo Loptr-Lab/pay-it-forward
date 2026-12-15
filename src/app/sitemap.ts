@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/culture/unwritten-sister/",lastModified:new Date("2026-11-25"),changeFrequency:"monthly",priority:.8},
  {url:base+"/culture/",lastModified:new Date("2026-12-13"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/devour/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
- {url:base+"/music/learn-a-cover/",lastModified:new Date("2026-11-28"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/music/learn-a-cover/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.8},
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/every-day/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/field-notes/when-the-audience-becomes-the-infrastructure/",lastModified:new Date("2026-12-09"),changeFrequency:"monthly",priority:.7},
