@@ -105,7 +105,7 @@ export default function LearnACoverPage() {
       <section className="music-story-collab" aria-labelledby="pathways-title">
         <p className="eyebrow">A DIFFERENT LEARNING PATH</p>
         <h2 id="pathways-title">FROM FAN<br/><em>TO COVER.</em></h2>
-        <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. This PLAY IT FORWARD page serves a different starting point: a fan chooses a meaningful song, uses a practice tool or karaoke guide, and develops a personal cover. It does not claim to teach Ren’s method or reproduce a Tarantula lesson.</p>
+        <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. Start with Johnson to explore rhythm, vocal contrast or arrangement, then try the original music-and-code exercise. For keyboard practice, keep using the Synthesia route above with an authorized MIDI or MusicXML file. Each route is optional; no artist endorsement or automatic transfer between tools is implied.</p>
         <div className="music-story-themes">
           <section><h3>LEARN</h3><p>Break a song into parts you can practice at your own pace.</p></section>
           <section><h3>MAKE</h3><p>Try a voice, instrument, or interpretation that feels like yours.</p></section>
@@ -114,6 +114,9 @@ export default function LearnACoverPage() {
         </div>
         <p className="music-story-visual-note">Cover education can help fans gather around a song and can create discovery for artists and arrangers. This is a community-building idea, not a promise of audience growth or income.</p>
         <div className="music-story-links">
+          <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
+          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
+          <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
           <Link href="/music/devour/">EXPLORE MORE MUSIC STORIES ↗</Link>
           <Link href="/adventure/">BUILD A FAN ADVENTURE ↗</Link>
           <a href="https://youtube.com/@notatoyofficial" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
