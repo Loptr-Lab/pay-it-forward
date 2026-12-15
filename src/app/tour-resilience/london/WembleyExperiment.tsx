@@ -33,10 +33,10 @@ export default function WembleyExperiment() {
         <article className="route-card" id="wembley-ticket-access">
           <p className="eyebrow">REN DOES OVO WEMBLEY · TICKET ACCESS</p>
           <h3>Two confirmed dates. Ren has challenged fans to make a third happen.</h3>
-          <p>Checked 13 December 2026 against Ren and the venue. Ticket status and sale details can change.</p>
+          <p>Second-show sellout reported to Play It Forward by Dominique on 15 December 2026; not independently reverified here. Follow official artist and venue announcements for show and accessibility updates. We do not recommend resellers. No third date or separate disability-access-only show booking is confirmed here.</p>
           <ul>
             <li><strong><time dateTime="2027-03-27">27 March 2027</time> · sold out.</strong> <a href="https://www.ovoarena.co.uk/events/detail/ren">Venue listing</a> · <a href="https://www.aegpresents.co.uk/ren-waiting-list/">Official AEG waiting list</a>.</li>
-            <li><strong><time dateTime="2027-04-24">24 April 2027</time> · extra date.</strong> General sale <time dateTime="2026-12-15T10:00:00Z">15 December 2026 at 10 am GMT</time>. <a href="https://www.ovoarena.co.uk/events/detail/ren-1">Venue listing</a> · <a href="https://www.axs.com/uk/events/1737415/ren-extra-date-added-tickets">AXS</a> · <a href="https://www.ticketmaster.co.uk/event/3700658AB2CA4F4E">Ticketmaster</a>.</li>
+            <li><strong><time dateTime="2027-04-24">24 April 2027</time> · second show · reported sold out.</strong> Official show information: <a href="https://www.ovoarena.co.uk/events/detail/ren-1">Venue listing</a>. This is not a purchase or resale recommendation.</li>
             <li><strong>Accessible tickets:</strong> the official artist page directs accessible purchases to AXS and describes Nimbus Access Card / free Digital Access Pass registration. <a href="https://www.ovoarena.co.uk/your-visit/accessibility/nimbus-access-card">Access pass information</a> · venue accessibility advice: 020 8782 5629.</li>
           </ul>
           <details><summary>Ren&apos;s original Wembley announcement</summary><p><a href={announcement}>Watch on YouTube ↗</a></p></details>
