@@ -56,8 +56,9 @@ export function BandcampFridayEvent() {
       <p className="eyebrow">VIOLET’S DANCE LAB · NEW ADVENTURE</p>
       <h3 id="campaign-dance-title">The Clock Can&apos;t Dance</h3>
       <p>Every generation can. Explore the sound, discover Lindy Hop and make the rhythm yours.</p>
+      <iframe className="campaign-suno-player" title="The Clock Can’t Dance — Suno player" src="https://suno.com/embed/db551feb-a67e-44a0-acf4-a9fc92aafde4" width="760" height="240" allow="autoplay; encrypted-media; fullscreen" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
       <div className="hero-actions">
-        <a className="button secondary" href="https://suno.com/s/gsZ9v4g2QzvtFw6f">LISTEN ON SUNO ↗</a>
+        <a className="button secondary" href="https://suno.com/song/db551feb-a67e-44a0-acf4-a9fc92aafde4">LISTEN ON SUNO ↗</a>
         <Link className="button primary" href="/adventure/the-clock-cant-dance/">TRY THE DANCE CHALLENGE ↗</Link>
       </div>
     </aside>
