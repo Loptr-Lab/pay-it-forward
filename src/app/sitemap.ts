@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/adventure/the-clock-cant-dance/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
  ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/adventure/find-leah/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
  {url:base+"/press/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
+ {url:base+"/artists/santa-salut/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/artists/sofia-isella/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
  {url:base+"/artists/lily-fangz/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
  {url:base+"/artists/not-a-toy/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.8},
  {url:base+"/route/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.9},
