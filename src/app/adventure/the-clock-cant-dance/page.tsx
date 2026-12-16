@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import LindyArchiveVideo from "../../components/LindyArchiveVideo";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
@@ -34,9 +35,10 @@ export default function DanceChallengePage() {
     </section>
     <section className="quest-intro compact-section" id="history" aria-labelledby="history-title">
       <p className="eyebrow">01 · KNOW THE ROOTS</p><h2 id="history-title">Harlem made the rhythm move</h2>
-      <p>Lindy Hop grew from Black American social dance in Harlem in the late 1920s. At the Savoy Ballroom, opened in 1926, dancers improvised with jazz bands and developed a shared vocabulary. Frankie Manning, Norma Miller, Al Minns, Leon James, Ann Johnson and other dancers helped shape and spread the form.</p>
+      <div className="lindy-history-grid"><div className="lindy-history-copy"><p>Lindy Hop grew from Black American social dance in Harlem in the late 1920s. At the Savoy Ballroom, opened in 1926, dancers improvised with jazz bands and developed a shared vocabulary. Frankie Manning, Norma Miller, Al Minns, Leon James, Ann Johnson and other dancers helped shape and spread the form.</p>
       <p>Whitey’s Lindy Hoppers brought it to the screen, including in <em>Hellzapoppin’</em> (1941). Although mainstream fashions shifted after the swing era, Black dancers and teachers including Mama Lu Parks sustained the tradition. Later generations learned from archival footage and living teachers; the dance is still practiced today.</p>
       <p>Revival means supporting the people who have kept the culture alive, not treating it as a rediscovered novelty. Learn the history, credit the dancers and pay educators when commissioning their work.</p>
+      </div><LindyArchiveVideo /></div>
       <div className="hero-actions"><a className="button secondary" href="https://www.frankiemanningfoundation.org/archival-resources">HISTORY &amp; ARCHIVAL FILMS ↗</a><a className="button secondary" href="https://www.frankiemanningfoundation.org/archives-of-early-lindy-hop">ORIGINAL DANCERS &amp; FILM CLIPS ↗</a><a className="button secondary" href="https://blacklindyhoppersfund.org/our-mission">BLACK LINDY HOPPERS FUND ↗</a></div>
       <p><a href="https://swingdancehome.com/en/mama-lu-parks-history/">Read about Mama Lu Parks and preservation</a>.</p>
     </section>
