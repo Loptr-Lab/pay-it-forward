@@ -51,6 +51,14 @@ export default function TourResiliencePage() {
       <div className="hero-actions"><Link className="button primary" href="/field-notes/when-the-audience-becomes-the-infrastructure/">READ FIELD NOTES 022 ↗</Link><Link className="button secondary" href="/adventure/the-exit-is-still-free/">PLAY THE FREE ADVENTURE ↗</Link></div>
     </section>
 
+    <section className="route-stops" id="optional-spatial-experience" aria-labelledby="optional-spatial-title">
+      <p className="eyebrow">REMOTE PARTICIPATION · COMPARATIVE RESEARCH · NOT AN EVENT ANNOUNCEMENT</p>
+      <h2 id="optional-spatial-title">A WORLD WITH MORE THAN ONE ENTRANCE.</h2>
+      <p>MSquared describes a BBC classical concert with simultaneous physical and virtual participation in its <a href="https://msquared.io/blog/msquared-is-ready-for-business-heres-what-we-re-building-in-2025">platform retrospective</a>. This is a precedent to study, not proof of provider fit, accessibility, cost or a confirmed integration. An optional browser-based spatial experience could complement the existing independent Minneapolis program and free adventure without making a 3D environment, VR headset, wallet or account compulsory.</p>
+      <p>Preserve an equivalent accessible, low-bandwidth route; captions, keyboard and screen-reader access, optional motion and audio, private participation, moderation, clear exit and failure recovery. AT Protocol may support independent discovery and optional portable identity, not live simulation or ticket authority. Retain the existing rights, artist approval, funding and venue gates; use original or cleared placeholders only. No artist participation or new broadcast license is implied.</p>
+      <p>Technical research: <a href="https://github.com/ibloud/pixie-device-stewardship/pull/90">Atmosphere infrastructure and spatial-world review</a>. Continue with the existing local-first proof and free adventure; no purchase or platform dependency is approved.</p>
+    </section>
+
     <section className="route-stops" id="virginia-residency" aria-labelledby="virginia-residency-title">
       <p className="eyebrow">REAL-WORLD SCENARIO · PRODUCER PITCH · PROPOSED FOR REVIEW</p>
       <h2 id="virginia-residency-title">THE BARD&apos;S VOYAGE: VIRGINIA BEACH + NORFOLK.</h2>
