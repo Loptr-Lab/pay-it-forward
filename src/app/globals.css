@@ -554,3 +554,27 @@
 .culture-spotlight-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(240px,24vw,320px));gap:clamp(24px,4vw,60px);align-items:start}.culture-spotlight-copy{min-width:0}.culture-spotlight-hero h1{font-size:clamp(3.25rem,7.4vw,8rem);line-height:.85;overflow-wrap:normal}.culture-spotlight-copy .hero-actions{display:flex;flex-wrap:wrap}.renspace-spotlight{min-width:0;width:100%;max-width:320px;justify-self:end;align-self:start;padding:16px;border:1px solid var(--line);background:var(--surface);box-sizing:border-box}.renspace-spotlight>.eyebrow{font-size:.75rem;line-height:1.5;margin:0 0 12px}.renspace-spotlight img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;background:#0b0b10}.renspace-spotlight h2{font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.2;margin:16px 0 8px;letter-spacing:-.02em}.renspace-spotlight p,.renspace-spotlight summary{font-size:.95rem;line-height:1.55;overflow-wrap:anywhere}.renspace-spotlight .button{margin:4px 0 12px;min-height:44px;white-space:normal}.renspace-spotlight details{border-top:1px solid var(--line);padding-top:12px}.renspace-spotlight summary{cursor:pointer;min-height:44px;color:var(--text);font-weight:700}.renspace-spotlight a:focus-visible,.renspace-spotlight summary:focus-visible{outline:3px solid var(--lime);outline-offset:4px}.renspace-spotlight .renspace-note{color:var(--muted);font-size:.85rem;margin-bottom:0}.renspace-spotlight details a{text-decoration:underline;color:var(--text)}
 @media(min-width:761px) and (max-width:1050px){.culture-spotlight-hero{grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:24px}.culture-spotlight-hero h1{font-size:clamp(2.7rem,6.1vw,5rem)}}
 @media(max-width:760px){.culture-spotlight-hero{grid-template-columns:minmax(0,1fr);gap:28px}.culture-spotlight-hero h1{font-size:clamp(2.5rem,10.3vw,5.5rem)}.renspace-spotlight{justify-self:start;max-width:360px}.renspace-spotlight img{max-height:none}}
+
+
+/* 2027 outlook: music-led adventure sidecar, no third-party player required. */
+.campaign-intro-grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,3rem);align-items:start}
+.campaign-intro-copy,.campaign-dance-card{min-width:0}
+.campaign-intro-copy>p:not(.eyebrow):not(.event-date){max-width:600px;line-height:1.7;color:var(--muted)}
+.campaign-dance-card{border:1px solid var(--line);background:var(--surface);padding:clamp(1.1rem,2.3vw,2rem);align-self:start}
+.campaign-dance-card h3{margin:.8rem 0;font-size:clamp(1.5rem,3vw,2.25rem)}
+.campaign-dance-card>p:not(.eyebrow){line-height:1.6;color:var(--muted)}
+.campaign-dance-card .hero-actions{display:flex;flex-direction:column;align-items:stretch;gap:.75rem;margin-top:1.25rem}
+.campaign-dance-card .button{white-space:normal;text-align:center;justify-content:center}
+@media(max-width:900px){.campaign-intro-grid{grid-template-columns:minmax(0,1fr)}}
+
+.campaign-suno-player { display: block; width: 100%; max-width: 100%; min-width: 0; height: 240px; border: 0; }
+
+.lindy-history-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 3rem); align-items: start; }
+.lindy-history-copy { min-width: 0; }
+.lindy-archive-video { margin: 0; min-width: 0; }
+.lindy-archive-screen { aspect-ratio: 4 / 3; background: #111; overflow: hidden; }
+.lindy-archive-screen iframe { display: block; width: 100%; height: 100%; border: 0; }
+.lindy-archive-placeholder { height: 100%; display: grid; align-content: center; justify-items: center; gap: .5rem; padding: 1rem; text-align: center; color: #eee; }
+.lindy-archive-video button { margin-block: .75rem; }
+.lindy-archive-video figcaption { font-size: .95rem; line-height: 1.5; }
+@media (max-width: 760px) { .lindy-history-grid { grid-template-columns: minmax(0, 1fr); } }
