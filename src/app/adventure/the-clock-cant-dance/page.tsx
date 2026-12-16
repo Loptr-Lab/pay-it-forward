@@ -29,7 +29,7 @@ export default function DanceChallengePage() {
       <p className="experience-lede">The clock can’t dance. Every generation can.</p>
       <p>Imagine a young Violet making music just for the fun of it. Her playful song brings Harlem swing, loose hip-hop drum timing and neo-soul phrasing together. Now it is your turn to play with the rhythm.</p>
       <div className="hero-actions"><a className="button primary" href="https://suno.com/s/yg7MoOpjicLWIeix">LISTEN ON SUNO ↗</a><a className="button secondary" href="#learn">LEARN THE DANCE ↓</a><a className="button secondary" href="#challenge">TRY THE CHALLENGE ↓</a></div>
-      <p>Track: <strong>The Clock Can't Dance</strong> · IBLoud_IVXX · AI-assisted music created with Suno. The published style specifies 132 BPM with half-time vocal phrasing. Playback is on Suno; no audio download or autoplay required.</p>
+      <p>Track: <strong>The Clock Can&apos;t Dance</strong> · IBLoud_IVXX · AI-assisted music created with Suno. The published style specifies 132 BPM with half-time vocal phrasing. Playback is on Suno; no audio download or autoplay required.</p>
       <p className="disclaimer">An independent creative invitation from Play It Forward, connected to <a href="https://violet.daddyslittlemortis.com/">Violet’s Revenge</a>. No dance school, artist or foundation partnership is confirmed. No competition, entry fee or deadline.</p>
     </section>
     <section className="quest-intro compact-section" id="history" aria-labelledby="history-title">
@@ -54,7 +54,7 @@ export default function DanceChallengePage() {
         <article className="route-card"><h3>Seated rhythm or listening</h3><p>Tap a finger, clap, move your shoulders, or mark the pulse in whatever way works for you. Listening and describing the groove count as participation, too. This is an invitation, not a certified adapted-dance lesson.</p></article>
         <article className="route-card"><h3>Producer’s corner</h3><p>Try contrasting a steady walking bass or swing ride with offset hip-hop percussion and relaxed vocals. Keep a clear beat so dancers can follow. Share your own notes or an original rhythmic interpretation.</p></article>
       </div>
-      <p>Choose a safe space, stop when you wish, and respect other people's consent. If you choose to share a recording, credit the dance tradition and educators, obtain permission from everyone depicted, and confirm music and platform permissions first. No public location, diagnosis, contact information or account required here.</p>
+      <p>Choose a safe space, stop when you wish, and respect other people&apos;s consent. If you choose to share a recording, credit the dance tradition and educators, obtain permission from everyone depicted, and confirm music and platform permissions first. No public location, diagnosis, contact information or account required here.</p>
       <p>Optional discovery tag: <strong>#TheClockCantDance</strong>. Sharing is not a submission or a requirement; no prize or repost is promised.</p>
     </section>
     <section className="quest-intro compact-section" id="community">
