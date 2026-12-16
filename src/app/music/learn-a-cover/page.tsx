@@ -120,7 +120,24 @@ export default function LearnACoverPage() {
       <section className="music-story-collab" aria-labelledby="pathways-title">
         <p className="eyebrow">A DIFFERENT LEARNING PATH</p>
         <h2 id="pathways-title">FROM FAN<br/><em>TO COVER.</em></h2>
-        <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. Start with Johnson to explore rhythm, vocal contrast or arrangement, then try the original music-and-code exercise. For keyboard practice, keep using the Synthesia route above with an authorized MIDI or MusicXML file. Each route is optional; no artist endorsement or automatic transfer between tools is implied.</p>
+        <div className="music-cover-pathway">
+          <div className="music-cover-pathway-copy">
+            <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. Start with Johnson to explore rhythm, vocal contrast or arrangement, then try the original music-and-code exercise. For keyboard practice, keep using the Synthesia route above with an authorized MIDI or MusicXML file. Each route is optional; no artist endorsement or automatic transfer between tools is implied.</p>
+            <p><strong>Learn from the artist, too.</strong> Ren’s <a href="https://www.patreon.com/cw/renmakesmusic/membership" target="_blank" rel="noreferrer">SUPER DOOPER VIP PREMIUM TIER on Patreon</a> includes occasional music tutorials, Q&amp;As and archival demos. Membership is optional and supports his independent work. Johnson provides separate original practice exercises; it does not reproduce or provide access to paid Patreon material. Check Patreon for current prices and benefits.</p>
+          </div>
+          <figure className="music-cover-synthesia">
+            <svg viewBox="0 0 280 150" role="img" aria-labelledby="synthesia-graphic-title" focusable="false">
+              <title id="synthesia-graphic-title">Illustration of falling note bars approaching piano keys</title>
+              <rect width="280" height="150" fill="#09090d"/>
+              {Array.from({length: 9}, (_, i) => <path key={i} d={`M${i*35} 0V112`} stroke="#35323e" strokeWidth="1"/>)}
+              <g fill="var(--lime)"><rect x="38" y="55" width="29" height="57" rx="3"/><rect x="143" y="18" width="29" height="46" rx="3"/><rect x="213" y="67" width="29" height="45" rx="3"/></g>
+              <g fill="var(--accent)"><rect x="73" y="11" width="29" height="37" rx="3"/><rect x="178" y="44" width="29" height="58" rx="3"/></g>
+              {Array.from({length:8},(_,i)=><rect key={i} x={i*35+.5} y="112" width="34" height="37" rx="1" fill="#f5f2ee" stroke="#35323e"/>)}
+              {[0,1,3,4,5,7].map(i=><rect key={i} x={i*35+25} y="112" width="20" height="23" rx="1" fill="#15151d"/>)}
+            </svg>
+            <figcaption className="music-story-caption"><a href={synthesiaUrl} target="_blank" rel="noreferrer"><strong>Synthesia · keyboard practice ↗</strong></a><br/>Falling-note practice illustration, not an app screenshot. Use an authorized arrangement and practice at your own pace.</figcaption>
+          </figure>
+        </div>
         <div className="music-story-themes">
           <section><h3>LEARN</h3><p>Break a song into parts you can practice at your own pace.</p></section>
           <section><h3>MAKE</h3><p>Try a voice, instrument, or interpretation that feels like yours.</p></section>
