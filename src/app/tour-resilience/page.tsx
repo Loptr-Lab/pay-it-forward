@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Tour Resilience & Local Creators | PLAY IT FORWARD",
-  description: "A practical tour contingency, fan travel, and local creator framework for PLAY IT FORWARD: verified updates, alternatives, creator sustainability, and rights-cleared storytelling.",
+  description: "A framework for tour contingencies, fan travel and local creators: verified updates, alternatives, creator sustainability and rights-cleared stories.",
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/tour-resilience/" },
 };
 

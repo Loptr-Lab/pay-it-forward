@@ -8,7 +8,7 @@ const canonical = "https://loptr-lab.github.io/pay-it-forward/field-notes/your-p
 
 export const metadata: Metadata = {
   title: "Your PDS, Your Terms: Owning an AT Protocol Identity | Play It Forward",
-  description: "A practical, people-first look at hosting your own AT Protocol Personal Data Server, creating a portable identity, and moving an existing account—with risks, costs, and no sponsored recommendations.",
+  description: "A people-first guide to AT Protocol PDS self-hosting, portable identity and account migration, including risks and costs, without sponsorship.",
   alternates: { canonical },
   openGraph: {
     title: "Your PDS, Your Terms",

@@ -5,7 +5,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "Plan B: When the Audience Becomes the Infrastructure";
 const path = "/field-notes/when-the-audience-becomes-the-infrastructure/";
 const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
-const description = "A Minneapolis pilot for independent local entertainment and optional licensed concert exhibition, with artist control, territorial rights and resilient ticketing.";
+const description = "A Minneapolis pilot for local entertainment and optional licensed concert exhibition, with artist control, territorial rights and resilient ticketing.";
 const published = "2026-12-09";
 const image = "https://loptr-lab.github.io/pay-it-forward/wolfs-gambit/road-to-wembley.webp";
 export const metadata: Metadata = { title, description, alternates: {canonical}, openGraph: {title, description, url:canonical, type:"article", publishedTime:published, images:[{url:image,alt:"Original illustrated Road to Wembley journey"}]}, twitter:{card:"summary_large_image",title,description,images:[image]} };

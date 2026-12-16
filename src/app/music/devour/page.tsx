@@ -8,7 +8,7 @@ const pageUrl = `${site}/music/devour/`;
 
 export const metadata: Metadata = {
   title: "Devour — VOILÀ × NOT A TOY | PLAY IT FORWARD",
-  description: "DEVOUR by VOILÀ and NOT A TOY illustrates how shared releases, touring and small digital touchpoints can help independent artists introduce audiences to one another.",
+  description: "DEVOUR by VOILÀ and NOT A TOY shows how shared releases, touring and digital touchpoints can connect independent artists and their audiences.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Devour — VOILÀ × NOT A TOY",

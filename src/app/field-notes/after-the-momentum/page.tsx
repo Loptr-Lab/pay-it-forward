@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "After the Momentum: What an Independent Tour Can Build | PLAY IT FORWARD",
-  description: "Field notes on artist momentum, touring, direct audience relationships, and the next tier of independent infrastructure—using Token and Never Too Different as a discussion case, not a pitch.",
+  description: "Field notes on independent touring, direct audience relationships and infrastructure, using Token and Never Too Different as a discussion case.",
   openGraph: { title: "After the Momentum", description: "What an independent touring artist can build beyond the next release.", url: "https://loptr-lab.github.io/pay-it-forward/field-notes/after-the-momentum/", type: "article" },
   twitter: { card: "summary", title: "After the Momentum", description: "Independent artist touring and audience infrastructure." },
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/field-notes/after-the-momentum/" },
