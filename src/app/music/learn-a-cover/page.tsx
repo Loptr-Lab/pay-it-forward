@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
@@ -65,23 +66,37 @@ export default function LearnACoverPage() {
         </figure>
       </header>
 
-      <section className="music-story-editorial" aria-labelledby="community-title">
+      <section className="music-story-editorial music-cover-community" aria-labelledby="community-title">
         <p className="eyebrow">A COMMUNITY QUESTION · A PRACTICAL RESPONSE</p>
         <h2 id="community-title">START WITH<br/><em>WHAT MOVES YOU.</em></h2>
-        <p>A recent discussion in <a href="https://www.reddit.com/r/ren/" target="_blank" rel="noreferrer">r/ren</a> asked how to approach vocal covers as a way to appreciate Ren’s music. One community reply suggested choosing a song with personal meaning and making it your own. That conversation is a qualitative sign of interest in cover guidance, not a measure of audience size or buying demand.</p>
+        <div className="music-cover-community-copy">
+          <p>A recent discussion in <a href="https://www.reddit.com/r/ren/" target="_blank" rel="noreferrer">r/ren</a> asked how to approach vocal covers as a way to appreciate Ren’s music. One community reply suggested choosing a song with personal meaning and making it your own. That conversation is a qualitative sign of interest in cover guidance, not a measure of audience size or buying demand.</p>
         <p>So this page keeps the first step open: sing, play, follow a visualizer, or simply learn how the parts fit together. You can keep practicing privately; sharing is optional.</p>
         <blockquote>“Had to sit down and figure this one out.”</blockquote>
         <p className="music-story-caption">A brief line from the clip shared for this page. The encouragement here is our interpretation of that moment.</p>
+        </div>
+        <aside className="music-cover-johnson" aria-label="Johnson music learning">
+          <Image src="https://ibloud.github.io/tarantula-clone-hero/assets/johnson.jpeg" alt="Johnson’s red rabbit emblem" width={180} height={180} unoptimized />
+          <div className="music-story-links">
+          <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
+          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
+          <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
+          </div>
+        </aside>
       </section>
 
-      <section className="music-story-video" aria-labelledby="tutorial-title">
+      <section className="music-story-video music-cover-tutorial" aria-labelledby="tutorial-title">
+        <div className="music-cover-tutorial-copy">
         <p className="eyebrow">A WORKING EXAMPLE · NOT A SPOKEN APP TUTORIAL</p>
         <h2 id="tutorial-title">DOOMSDAY HOLIDAY<br/><em>IN THE FALLING NOTES.</em></h2>
         <p>The Don Midi video turns “DOOMSDAY HOLIDAY” by NOT A TOY into a piano cover and karaoke-style visualizer. The falling bars show note timing and duration; the keyboard labels make the notes easier to follow. A C♯ minor loop anchors much of the arrangement while the melody and energy change between sections.</p>
-        <div className="music-video-frame">
+        </div>
+        <div className="music-cover-tutorial-media">
+          <div className="music-video-frame">
           <iframe src="https://www.youtube-nocookie.com/embed/pZRI3tRsNOk" title="DOOMSDAY HOLIDAY by NOT A TOY — Don Midi piano cover, karaoke and visualizer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
         </div>
         <p className="music-story-caption">Watch the original on YouTube: <a href={tutorialUrl} target="_blank" rel="noreferrer">DOOMSDAY HOLIDAY — NOT A TOY piano cover and visualizer ↗</a></p>
+        </div>
       </section>
 
       <section className="music-story-editorial" aria-labelledby="practice-title">
@@ -105,7 +120,24 @@ export default function LearnACoverPage() {
       <section className="music-story-collab" aria-labelledby="pathways-title">
         <p className="eyebrow">A DIFFERENT LEARNING PATH</p>
         <h2 id="pathways-title">FROM FAN<br/><em>TO COVER.</em></h2>
-        <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. Start with Johnson to explore rhythm, vocal contrast or arrangement, then try the original music-and-code exercise. For keyboard practice, keep using the Synthesia route above with an authorized MIDI or MusicXML file. Each route is optional; no artist endorsement or automatic transfer between tools is implied.</p>
+        <div className="music-cover-pathway">
+          <div className="music-cover-pathway-copy">
+            <p>Tarantula is a separate, song-focused learning project built around artist process and interactive practice. Start with Johnson to explore rhythm, vocal contrast or arrangement, then try the original music-and-code exercise. For keyboard practice, keep using the Synthesia route above with an authorized MIDI or MusicXML file. Each route is optional; no artist endorsement or automatic transfer between tools is implied.</p>
+            <p><strong>Learn from the artist, too.</strong> Ren’s <a href="https://www.patreon.com/cw/renmakesmusic/membership" target="_blank" rel="noreferrer">SUPER DOOPER VIP PREMIUM TIER on Patreon</a> includes occasional music tutorials, Q&amp;As and archival demos. Membership is optional and supports his independent work. Johnson provides separate original practice exercises; it does not reproduce or provide access to paid Patreon material. Check Patreon for current prices and benefits.</p>
+          </div>
+          <figure className="music-cover-synthesia">
+            <svg viewBox="0 0 280 150" role="img" aria-labelledby="synthesia-graphic-title" focusable="false">
+              <title id="synthesia-graphic-title">Illustration of falling note bars approaching piano keys</title>
+              <rect width="280" height="150" fill="#09090d"/>
+              {Array.from({length: 9}, (_, i) => <path key={i} d={`M${i*35} 0V112`} stroke="#35323e" strokeWidth="1"/>)}
+              <g fill="var(--lime)"><rect x="38" y="55" width="29" height="57" rx="3"/><rect x="143" y="18" width="29" height="46" rx="3"/><rect x="213" y="67" width="29" height="45" rx="3"/></g>
+              <g fill="var(--accent)"><rect x="73" y="11" width="29" height="37" rx="3"/><rect x="178" y="44" width="29" height="58" rx="3"/></g>
+              {Array.from({length:8},(_,i)=><rect key={i} x={i*35+.5} y="112" width="34" height="37" rx="1" fill="#f5f2ee" stroke="#35323e"/>)}
+              {[0,1,3,4,5].map(i=><rect key={i} x={i*35+25} y="112" width="20" height="23" rx="1" fill="#15151d"/>)}
+            </svg>
+            <figcaption className="music-story-caption"><a href={synthesiaUrl} target="_blank" rel="noreferrer"><strong>Synthesia · keyboard practice ↗</strong></a><br/>Falling-note practice illustration, not an app screenshot. Use an authorized arrangement and practice at your own pace.</figcaption>
+          </figure>
+        </div>
         <div className="music-story-themes">
           <section><h3>LEARN</h3><p>Break a song into parts you can practice at your own pace.</p></section>
           <section><h3>MAKE</h3><p>Try a voice, instrument, or interpretation that feels like yours.</p></section>
@@ -114,9 +146,6 @@ export default function LearnACoverPage() {
         </div>
         <p className="music-story-visual-note">Cover education can help fans gather around a song and can create discovery for artists and arrangers. This is a community-building idea, not a promise of audience growth or income.</p>
         <div className="music-story-links">
-          <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
-          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
-          <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
           <Link href="/music/devour/">EXPLORE MORE MUSIC STORIES ↗</Link>
           <Link href="/adventure/">BUILD A FAN ADVENTURE ↗</Link>
           <a href="https://youtube.com/@notatoyofficial" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
