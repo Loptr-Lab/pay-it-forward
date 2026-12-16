@@ -43,12 +43,25 @@ export default function BandcampFridayHero() {
 export function BandcampFridayEvent() {
   const { next, active, loaded } = useBandcampDate();
   return <section className="event-section campaign-2027" id="event" aria-labelledby="campaign-2027-title">
+    <div className="campaign-intro-grid">
+    <div className="campaign-intro-copy">
     <p className="eyebrow">PLAY IT FORWARD · 2026 IN REVIEW / 2027 OUTLOOK</p>
     <h2 id="campaign-2027-title">ARE YOU READY<br/><em>FOR 2027?</em></h2>
     <p className="event-date">{next ? (active ? "BANDCAMP FRIDAY TODAY · " : "NEXT BANDCAMP FRIDAY · ") + formatDate(next) : loaded ? "2027 SCHEDULE COMPLETE" : "BANDCAMP FRIDAY · 2027 SCHEDULE"}</p>
     <p>Discover what independent artists built in 2026, follow their next chapter, and choose how to support them. Bandcamp waives its revenue share on announced Bandcamp Fridays; processing fees may still apply. Listening, sharing and buying remain separate choices.</p>
     <details className="campaign-schedule"><summary>View all eight 2027 Bandcamp Friday dates</summary><ul>{DATES.map(date => <li key={date}><time dateTime={date}>{formatDate(date)}</time></li>)}</ul><p>Dates follow Pacific time. <a href={SOURCE}>Official Bandcamp announcement ↗</a></p></details>
     <div className="hero-actions"><a className="button primary" href="#artist-outlook-2027">EXPLORE THE ARTISTS ↓</a><Link className="button secondary" href="/every-day/">HELLO, EVERY DAY ↗</Link></div>
+    </div>
+    <aside className="campaign-dance-card" aria-labelledby="campaign-dance-title">
+      <p className="eyebrow">VIOLET’S DANCE LAB · NEW ADVENTURE</p>
+      <h3 id="campaign-dance-title">The Clock Can&apos;t Dance</h3>
+      <p>Every generation can. Explore the sound, discover Lindy Hop and make the rhythm yours.</p>
+      <div className="hero-actions">
+        <a className="button secondary" href="https://suno.com/s/gsZ9v4g2QzvtFw6f">LISTEN ON SUNO ↗</a>
+        <Link className="button primary" href="/adventure/the-clock-cant-dance/">TRY THE DANCE CHALLENGE ↗</Link>
+      </div>
+    </aside>
+    </div>
     <h3 id="artist-outlook-2027">Where they started, and where they are going</h3>
     <p>December 13, 2026 editorial snapshot: compare public creative milestones rather than guessing at finances, audience growth or unannounced plans.</p>
     <div className="route-cards campaign-artist-grid">
