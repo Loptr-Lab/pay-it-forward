@@ -133,7 +133,7 @@ export default function LearnACoverPage() {
               <g fill="var(--lime)"><rect x="38" y="55" width="29" height="57" rx="3"/><rect x="143" y="18" width="29" height="46" rx="3"/><rect x="213" y="67" width="29" height="45" rx="3"/></g>
               <g fill="var(--accent)"><rect x="73" y="11" width="29" height="37" rx="3"/><rect x="178" y="44" width="29" height="58" rx="3"/></g>
               {Array.from({length:8},(_,i)=><rect key={i} x={i*35+.5} y="112" width="34" height="37" rx="1" fill="#f5f2ee" stroke="#35323e"/>)}
-              {[0,1,3,4,5,7].map(i=><rect key={i} x={i*35+25} y="112" width="20" height="23" rx="1" fill="#15151d"/>)}
+              {[0,1,3,4,5].map(i=><rect key={i} x={i*35+25} y="112" width="20" height="23" rx="1" fill="#15151d"/>)}
             </svg>
             <figcaption className="music-story-caption"><a href={synthesiaUrl} target="_blank" rel="noreferrer"><strong>Synthesia · keyboard practice ↗</strong></a><br/>Falling-note practice illustration, not an app screenshot. Use an authorized arrangement and practice at your own pace.</figcaption>
           </figure>
