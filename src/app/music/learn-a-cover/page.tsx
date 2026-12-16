@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
@@ -65,13 +66,23 @@ export default function LearnACoverPage() {
         </figure>
       </header>
 
-      <section className="music-story-editorial" aria-labelledby="community-title">
+      <section className="music-story-editorial music-cover-community" aria-labelledby="community-title">
         <p className="eyebrow">A COMMUNITY QUESTION · A PRACTICAL RESPONSE</p>
         <h2 id="community-title">START WITH<br/><em>WHAT MOVES YOU.</em></h2>
-        <p>A recent discussion in <a href="https://www.reddit.com/r/ren/" target="_blank" rel="noreferrer">r/ren</a> asked how to approach vocal covers as a way to appreciate Ren’s music. One community reply suggested choosing a song with personal meaning and making it your own. That conversation is a qualitative sign of interest in cover guidance, not a measure of audience size or buying demand.</p>
+        <div className="music-cover-community-copy">
+          <p>A recent discussion in <a href="https://www.reddit.com/r/ren/" target="_blank" rel="noreferrer">r/ren</a> asked how to approach vocal covers as a way to appreciate Ren’s music. One community reply suggested choosing a song with personal meaning and making it your own. That conversation is a qualitative sign of interest in cover guidance, not a measure of audience size or buying demand.</p>
         <p>So this page keeps the first step open: sing, play, follow a visualizer, or simply learn how the parts fit together. You can keep practicing privately; sharing is optional.</p>
         <blockquote>“Had to sit down and figure this one out.”</blockquote>
         <p className="music-story-caption">A brief line from the clip shared for this page. The encouragement here is our interpretation of that moment.</p>
+        </div>
+        <aside className="music-cover-johnson" aria-label="Johnson music learning">
+          <Image src="https://ibloud.github.io/tarantula-clone-hero/assets/johnson.jpeg" alt="Johnson’s red rabbit emblem" width={180} height={180} unoptimized />
+          <div className="music-story-links">
+          <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
+          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
+          <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
+          </div>
+        </aside>
       </section>
 
       <section className="music-story-video" aria-labelledby="tutorial-title">
@@ -114,9 +125,6 @@ export default function LearnACoverPage() {
         </div>
         <p className="music-story-visual-note">Cover education can help fans gather around a song and can create discovery for artists and arrangers. This is a community-building idea, not a promise of audience growth or income.</p>
         <div className="music-story-links">
-          <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
-          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
-          <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
           <Link href="/music/devour/">EXPLORE MORE MUSIC STORIES ↗</Link>
           <Link href="/adventure/">BUILD A FAN ADVENTURE ↗</Link>
           <a href="https://youtube.com/@notatoyofficial" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
