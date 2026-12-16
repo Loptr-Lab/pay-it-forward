@@ -400,6 +400,13 @@
 .music-cover-tutorial-media .music-video-frame{width:100%;max-width:100%}
 .music-cover-tutorial-media .music-story-caption{line-height:1.5}
 @media(max-width:800px){.music-cover-tutorial{grid-template-columns:minmax(0,1fr)}.music-cover-tutorial-media{justify-self:start}}
+.music-cover-pathway{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,340px);gap:clamp(24px,4vw,56px);align-items:start}
+.music-cover-pathway-copy>p{max-width:72ch;line-height:1.7;color:var(--muted)}
+.music-cover-synthesia{min-width:0;margin:0;padding:clamp(16px,2vw,24px);background:var(--surface);border:1px solid var(--line)}
+.music-cover-synthesia svg{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.music-cover-synthesia figcaption{margin-top:12px;line-height:1.6}
+@media(max-width:800px){.music-cover-pathway{grid-template-columns:minmax(0,1fr)}.music-cover-synthesia{width:100%;max-width:340px}}
+
 
 
 
