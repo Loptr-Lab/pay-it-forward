@@ -6,7 +6,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "Build the Experience Before You Market the Product";
 const path = "/field-notes/build-the-experience-before-you-market/";
 const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
-const description = "The Road to Wembley as a working case study in event-led, playable pre-alpha development: turn a cultural moment into reusable creative work, accessible participation and evidence before scaling a campaign.";
+const description = "The Road to Wembley: an event-led pre-alpha case study in reusable creative work, accessible fan participation and evidence before scaling.";
 
 export const metadata: Metadata = {
   title: title + " | PLAY IT FORWARD",

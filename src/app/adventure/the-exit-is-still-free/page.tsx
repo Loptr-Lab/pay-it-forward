@@ -7,7 +7,7 @@ import Pilot from "./pilot";
 export const metadata = {
   alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/adventure/the-exit-is-still-free/" },
   title: "The Exit Is Still Free",
-  description: "Room #5, a secret garden, and one playable way to leave another.",
+  description: "Explore Room #5, a secret garden and a playable way to leave another in a free interactive story that requires no booking or purchase.",
 };
 
 export default function PilotPage() {

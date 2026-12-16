@@ -8,7 +8,7 @@ const articleUrl = "https://loptr-lab.github.io/pay-it-forward/field-notes/from-
 
 export const metadata: Metadata = {
   title: "From Plan B to Plan A: Letting Fans Help Build the Tour | PLAY IT FORWARD",
-  description: "How Plan B Tour, Build Your Adventure, venue voting, and Bandsintown fan opt-ins could help independent artists measure local demand and plan more resilient tours.",
+  description: "How Plan B Tour, Build Your Adventure, venue voting and Bandsintown opt-ins could help artists measure demand and plan resilient tours.",
   alternates: { canonical: articleUrl },
   openGraph: { title: "From Plan B to Plan A", description: "Letting fans help build the tour—with transparent demand signals and consent-based opt-ins.", url: articleUrl, type: "article" },
   twitter: { card: "summary", title: "From Plan B to Plan A", description: "Fan-powered tour discovery and resilient planning." },
