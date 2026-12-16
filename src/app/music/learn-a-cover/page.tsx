@@ -85,14 +85,18 @@ export default function LearnACoverPage() {
         </aside>
       </section>
 
-      <section className="music-story-video" aria-labelledby="tutorial-title">
+      <section className="music-story-video music-cover-tutorial" aria-labelledby="tutorial-title">
+        <div className="music-cover-tutorial-copy">
         <p className="eyebrow">A WORKING EXAMPLE · NOT A SPOKEN APP TUTORIAL</p>
         <h2 id="tutorial-title">DOOMSDAY HOLIDAY<br/><em>IN THE FALLING NOTES.</em></h2>
         <p>The Don Midi video turns “DOOMSDAY HOLIDAY” by NOT A TOY into a piano cover and karaoke-style visualizer. The falling bars show note timing and duration; the keyboard labels make the notes easier to follow. A C♯ minor loop anchors much of the arrangement while the melody and energy change between sections.</p>
-        <div className="music-video-frame">
+        </div>
+        <div className="music-cover-tutorial-media">
+          <div className="music-video-frame">
           <iframe src="https://www.youtube-nocookie.com/embed/pZRI3tRsNOk" title="DOOMSDAY HOLIDAY by NOT A TOY — Don Midi piano cover, karaoke and visualizer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
         </div>
         <p className="music-story-caption">Watch the original on YouTube: <a href={tutorialUrl} target="_blank" rel="noreferrer">DOOMSDAY HOLIDAY — NOT A TOY piano cover and visualizer ↗</a></p>
+        </div>
       </section>
 
       <section className="music-story-editorial" aria-labelledby="practice-title">
