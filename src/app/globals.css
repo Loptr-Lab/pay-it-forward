@@ -385,6 +385,16 @@
 .music-cover-hero-video video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#000;border:1px solid var(--line)}
 .music-cover-hero-video figcaption{margin-top:10px;color:var(--muted);font-size:.8rem;line-height:1.5}
 @media(max-width:720px){.music-cover-hero{grid-template-columns:minmax(0,1fr)}.music-cover-hero-video{grid-row:1;max-width:220px;justify-self:end}.music-cover-hero-copy{grid-row:2}}
+.music-cover-community{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,340px);column-gap:clamp(24px,4vw,56px);align-items:start}
+.music-cover-community>.eyebrow,.music-cover-community>h2{grid-column:1/-1}
+.music-cover-community-copy>p{max-width:72ch;line-height:1.7;color:var(--muted)}
+.music-cover-johnson{min-width:0;border:1px solid var(--line);padding:clamp(16px,2vw,24px);background:var(--surface)}
+.music-cover-johnson img{display:block;width:min(100%,160px);height:auto;aspect-ratio:1;object-fit:contain;margin:0 auto 18px}
+.music-cover-johnson .music-story-links{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0}
+.music-cover-johnson .music-story-links a{display:flex;align-items:center;min-height:44px;line-height:1.4;overflow-wrap:anywhere}
+.music-cover-johnson .music-story-links a:hover{border-color:var(--lime);color:var(--lime)}
+@media(max-width:800px){.music-cover-community{grid-template-columns:minmax(0,1fr);row-gap:12px}.music-cover-johnson{max-width:100%;width:100%}}
+
 
 .wolfs-gambit-wembley .route-card li + li {
   margin-block-start: 0.65rem;
