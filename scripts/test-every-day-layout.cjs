@@ -1,8 +1,10 @@
-const assert = require("node:assert/strict");
-const { chromium } = require("playwright");
-const { mkdirSync } = require("node:fs");
-
 (async () => {
+  const { default: assert } = await import("node:assert/strict");
+  // The CI workflow installs Playwright outside the repository and sets NODE_PATH.
+  const { createRequire } = await import("node:module");
+  const loadDependency = createRequire(__filename);
+  const { chromium } = loadDependency("playwright");
+  const { mkdirSync } = await import("node:fs");
   const browser = await chromium.launch({headless:true});
   try {
     const page = await browser.newPage();
