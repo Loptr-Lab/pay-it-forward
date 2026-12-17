@@ -70,3 +70,20 @@ jobs:
           for artist in ('ren','skinner-brothers','not-a-toy','voila','chris-webby','token'):
               assert page.count(f'id="artist-path-{artist}"') == 1, artist
           PY
+
+      - name: Render and verify Every Day visitor flow
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pif-browser" playwright@1.65.0
+          "$RUNNER_TEMP/pif-browser/node_modules/.bin/playwright" install --with-deps chromium
+          mkdir -p "$RUNNER_TEMP/pif-preview"
+          ln -s "$GITHUB_WORKSPACE/out" "$RUNNER_TEMP/pif-preview/pay-it-forward"
+          python3 -m http.server 4173 --directory "$RUNNER_TEMP/pif-preview" --bind 127.0.0.1 > "$RUNNER_TEMP/pif-preview.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/pay-it-forward/every-day/ >/dev/null && break; sleep 1; done
+          NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-every-day-layout.cjs
+      - name: Preserve responsive layout evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: every-day-layout-evidence
+          path: layout-evidence/
+          if-no-files-found: ignore
