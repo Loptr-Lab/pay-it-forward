@@ -26,13 +26,19 @@ const { mkdirSync } = require("node:fs");
           available:s.clientWidth-parseFloat(st.paddingLeft)-parseFloat(st.paddingRight),
           prose:p.getBoundingClientRect().width,
           cardCount:cards.length,
+          musicGap:document.querySelector(".every-day-music-pilots").getBoundingClientRect().top-document.querySelector("#pilots > p:not(.eyebrow)").getBoundingClientRect().bottom,
+          musicPadding:parseFloat(getComputedStyle(document.querySelector(".every-day-music-pilots")).paddingTop),
+          intro:main.querySelector("h1").textContent,
           cardsFit:cards.every(el=>el.scrollWidth<=el.clientWidth+1),
           pageFits:document.documentElement.scrollWidth<=innerWidth+1,
           pilotFits:document.querySelector("#gamexcel-pilot").scrollWidth<=document.querySelector("#gamexcel-pilot").clientWidth+1
         };
       });
-      assert.deepEqual(data.order,["fan-opportunities","gamexcel-pilot","fans","pilots","challenge","makers"]);
+      assert.deepEqual(data.order,["pilots","fan-opportunities","gamexcel-pilot","fans","challenge","makers"]);
       assert.equal(data.cardCount,3);
+      assert.match(data.intro,/Are You Ready for 2027/);
+      assert.equal(data.musicPadding,0,"no redundant music row padding");
+      assert.ok(data.musicGap>=0&&data.musicGap<=48,"music cards follow their introduction without a blank section "+width);
       assert.ok(Math.abs(data.prose-data.available)<2,"prose uses its full section width "+width);
       assert.ok(data.cardsFit&&data.pageFits&&data.pilotFits,"no horizontal overflow "+width);
       const link=page.getByRole("link",{name:"START FREE TRAINING",exact:true});
@@ -43,6 +49,7 @@ const { mkdirSync } = require("node:fs");
       await link.focus();
       assert.equal(await link.evaluate(el=>document.activeElement===el),true);
       await page.locator("#fan-opportunities").screenshot({path:"layout-evidence/opportunities-"+width+".png"});
+      await page.locator("#pilots").screenshot({path:"layout-evidence/music-"+width+".png"});
       console.log("PASS Every Day order, full-width prose, reflow and playtesting action at "+width+"px");
     }
     await page.goto(root);
