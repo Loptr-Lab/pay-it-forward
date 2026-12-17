@@ -582,7 +582,8 @@
 
 /* Hello, Every Day: visitor-first flow; existing tokens and shared components. */
 .every-day-page .experience-hero{padding-block:clamp(2.5rem,6vw,5rem)}
-.every-day-page .experience-hero h1{font-size:clamp(2.75rem,8vw,6.5rem);line-height:1;letter-spacing:-.055em;overflow-wrap:anywhere}
+.every-day-page .experience-hero h1{font-size:clamp(2.5rem,6.4vw,5.5rem);line-height:1.06;letter-spacing:-.045em;overflow-wrap:anywhere}
+.every-day-intro{color:var(--muted);line-height:1.7;margin-block:1rem}
 .every-day-page .experience-lede,.every-day-page .experience-hero .disclaimer{max-width:none}
 .every-day-page .experience-nav{flex-wrap:wrap;gap:1rem}
 .every-day-page .experience-nav nav{min-width:0}
@@ -591,6 +592,11 @@
 .every-day-jump a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:underline;text-underline-offset:.25em;line-height:1.4}
 .every-day-page :is(#fan-opportunities,#gamexcel-pilot,#fans,#pilots,#makers,#challenge){scroll-margin-top:1.5rem}
 .every-day-page .quest-intro,.every-day-page .adventure-map-cta{padding-block:clamp(2rem,4vw,3.5rem)}
+.every-day-page .every-day-music-pilots{padding:0;gap:clamp(1rem,2vw,1.5rem);margin-block:1.25rem;align-items:start}
+.every-day-music-card{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);background:var(--surface);padding:clamp(1rem,2.5vw,1.5rem)}
+.every-day-music-card h3{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.2;margin:0 0 1rem}
+.every-day-music-card p{max-width:none;color:var(--muted);line-height:1.65}
+.every-day-music-card .hero-actions{margin-block:1rem}
 .every-day-page .route-card,.every-day-feature{min-width:0;overflow-wrap:anywhere}
 .every-day-page .route-card{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
 .every-day-page .route-card h3{margin:0;line-height:1.2}
