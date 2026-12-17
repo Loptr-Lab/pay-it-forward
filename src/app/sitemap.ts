@@ -4,6 +4,7 @@ const base = "https://loptr-lab.github.io/pay-it-forward";
 // /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
+ {url:base+"/field-notes/the-audience-makes-the-difference/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/when-the-artist-opens-the-door/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
  {url:base+"/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:1},
  {url:base+"/adventure/",lastModified:new Date("2026-12-16"),changeFrequency:"weekly",priority:.9},
@@ -21,11 +22,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/music/devour/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/learn-a-cover/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.8},
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
- {url:base+"/every-day/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/every-day/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.8},
  {url:base+"/field-notes/when-the-audience-becomes-the-infrastructure/",lastModified:new Date("2026-12-09"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/who-speaks-for-the-audience/",lastModified:new Date("2026-12-11"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/a-break-not-an-exit/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
- {url:base+"/field-notes/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
+ {url:base+"/field-notes/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/from-ghostwriter-to-shared-stage/",lastModified:new Date("2026-12-14"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/who-pays-when-the-software-fails/",lastModified:new Date("2026-12-08"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/build-the-experience-before-you-market/",lastModified:new Date("2026-12-06"),changeFrequency:"monthly",priority:.7},
