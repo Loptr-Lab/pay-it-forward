@@ -53,12 +53,17 @@ const { mkdirSync } = require("node:fs");
       console.log("PASS Every Day order, full-width prose, reflow and playtesting action at "+width+"px");
     }
     await page.goto(root);
-    const archive=page.locator(".every-day-archive");
-    assert.equal(await archive.getAttribute("open"),null);
-    await archive.locator("summary").focus();
-    await page.keyboard.press("Enter");
-    assert.notEqual(await archive.getAttribute("open"),null);
-    console.log("PASS keyboard disclosure");
+    const archives=page.locator(".every-day-archive");
+    assert.equal(await archives.count(),2);
+    for(const archive of await archives.all()){
+      assert.equal(await archive.getAttribute("open"),null);
+      await archive.locator("summary").focus();
+      await page.keyboard.press("Enter");
+      assert.notEqual(await archive.getAttribute("open"),null);
+      await page.keyboard.press("Enter");
+      assert.equal(await archive.getAttribute("open"),null);
+    }
+    console.log("PASS both keyboard disclosures");
   } finally {
     await browser.close();
   }
