@@ -1,6 +1,9 @@
+// This standalone CommonJS CI script resolves Playwright from the isolated NODE_PATH.
+/* eslint-disable @typescript-eslint/no-require-imports -- CommonJS resolution for CI-only dependencies */
 const assert = require("node:assert/strict");
 const { chromium } = require("playwright");
 const { mkdirSync } = require("node:fs");
+/* eslint-enable @typescript-eslint/no-require-imports */
 
 (async () => {
   const browser = await chromium.launch({headless:true});
