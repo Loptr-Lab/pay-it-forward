@@ -1,8 +1,7 @@
-const assert = require("node:assert/strict");
-const { chromium } = require("playwright");
-const { mkdirSync } = require("node:fs");
-
 (async () => {
+  const { default: assert } = await import("node:assert/strict");
+  const { chromium } = await import("playwright");
+  const { mkdirSync } = await import("node:fs");
   const browser = await chromium.launch({headless:true});
   try {
     const page = await browser.newPage();
