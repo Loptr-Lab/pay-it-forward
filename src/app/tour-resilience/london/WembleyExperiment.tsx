@@ -61,6 +61,21 @@ export default function WembleyExperiment() {
           <p>This is a separate proposed performance, not the same as accessible seating at Wembley. No venue, date, eligibility rules, ticket process or price have been confirmed. Follow Ren&apos;s official updates rather than registering with unofficial sellers or disclosing medical information publicly.</p>
           <p>Ren&apos;s reported account of chronic illness at the <a href="https://youtu.be/ja5ogUGVuV4">PolyBio Convergence Summit</a> provides context for why invisible disabilities and artist wellbeing belong in the access conversation. Our proposal is to involve disability-led accessibility reviewers and the venue team, without conditioning participation on a public diagnosis or pressuring Ren to add another performance. <Link href="/tour-resilience/#artist-health-access">Read the health-first access proposal ↗</Link>. The three confirmed Wembley dates and this separate proposed performance must not be conflated.</p>
           <p>Fans can share general access needs and feedback privately through official channels, without pressure to disclose diagnoses or to attend. <a href="https://renmakesmerch.com/pages/live-shows">Official live updates ↗</a> · <a href="https://www.ovoarena.co.uk/accessibility">Wembley accessibility ↗</a> · <a href="https://made-sick.org/directory.html#resource-attitude-is-everything">Independent accessibility feedback ↗</a>.</p>
+          <h4>Keep the music going</h4>
+          <p>Whether or not you can attend Wembley, you can follow Ren&apos;s music and support his independent releases directly.</p>
+          <div className="music-video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/SCiMWaFtmmo"
+              title="Ren — featured video on YouTube"
+              loading="lazy"
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
+          </div>
+          <p><a href="https://youtu.be/SCiMWaFtmmo?si=cm3X2s_AqF1EzSnt">Watch directly on YouTube ↗</a></p>
+          <p>Follow the latest New York EP singles on Ren&apos;s Bandcamp and support the music between shows.</p>
+          <p><a className="button primary" href="https://renmakesmusic.bandcamp.com/music">LISTEN &amp; SUPPORT ON BANDCAMP ↗</a></p>
         </article>
         <article className="route-card" id="ren-updates">
           <h3>From 2026 into 2027</h3><p>Ren entered 2026 with the Sick Sick Soul collaboration and released <a href="https://renmakesmusic.bandcamp.com/album/asylum">Asylum</a> with Chris Webby / Inpatient in 2026. <a href="https://rocksound.tv/news/ren-wins-the-visionary-artist-award-rock-sound-awards-2026">Rock Sound named him Visionary Artist of 2026</a>. Wembley&apos;s three sold-out performances are the next public milestone.</p><h4>Earlier fan recap · unconfirmed plans</h4>
