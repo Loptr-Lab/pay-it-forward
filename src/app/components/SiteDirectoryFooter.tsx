@@ -25,6 +25,7 @@ const groups = [
   { title: "PILOT & PROCESS", links: [
     { label: "Production / Maker Path", href: "/every-day/#makers" },
     { label: "Music Pilots", href: "/every-day/#pilots" },
+    { label: "Fan Opportunities · Connect, Learn, Earn", href: "/every-day/#fan-opportunities" },
     { label: "Tour Resilience · Plan B", href: "/tour-resilience/" },
     { label: "Editorial contacts", href: "/field-notes/media-resources/" },
   ]},
