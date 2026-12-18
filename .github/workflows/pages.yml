@@ -17,7 +17,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  validate:
+    uses: ./.github/workflows/validate.yml
   build:
+    needs: validate
     runs-on: ubuntu-latest
 
     steps:
@@ -34,8 +37,6 @@ jobs:
 
       - name: Build website
         run: npm run build
-        env:
-          GITHUB_PAGES: "true"
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -64,14 +65,14 @@ jobs:
         run: |
           curl --fail-with-body --silent --show-error -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" --data-binary @- <<EOF
           {
-            "host": "loptr-lab.github.io",
+            "host": "playitforward.loptrlab.com",
             "key": "${INDEXNOW_KEY}",
-            "keyLocation": "https://loptr-lab.github.io/pay-it-forward/${INDEXNOW_KEY}.txt",
+            "keyLocation": "https://playitforward.loptrlab.com/${INDEXNOW_KEY}.txt",
             "urlList": [
-              "https://loptr-lab.github.io/pay-it-forward/",
-              "https://loptr-lab.github.io/pay-it-forward/adventure/",
-              "https://loptr-lab.github.io/pay-it-forward/route/",
-              "https://loptr-lab.github.io/pay-it-forward/radio/"
+              "https://playitforward.loptrlab.com/",
+              "https://playitforward.loptrlab.com/adventure/",
+              "https://playitforward.loptrlab.com/route/",
+              "https://playitforward.loptrlab.com/radio/"
             ]
           }
           EOF

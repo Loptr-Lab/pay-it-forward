@@ -12,8 +12,19 @@
       const url = new URL(route.request().url());
       return url.hostname === "127.0.0.1" ? route.continue() : route.abort();
     });
-    const root = "http://127.0.0.1:4173/pay-it-forward/every-day/";
+    const root = "http://127.0.0.1:4173/every-day/";
     mkdirSync("layout-evidence", {recursive:true});
+    for (const path of ["/", "/playtest/", "/artists/token/", "/adventure/", "/every-day/"]) {
+      const responses = [];
+      const onResponse = response => { if (response.request().resourceType() === "stylesheet") responses.push(response); };
+      page.on("response", onResponse);
+      await page.goto(new URL(path, root).href, {waitUntil:"load"});
+      const styles = await page.evaluate(() => [...document.querySelectorAll('link[rel="stylesheet"]')].map(link => ({href:link.getAttribute("href"),loaded:!!link.sheet})));
+      assert.ok(styles.length > 0 && styles.every(style => style.loaded && style.href.startsWith("/_next/")), "Root stylesheet not loaded: " + path);
+      assert.ok(responses.length > 0 && responses.every(response => response.ok() || response.status() === 304), "Stylesheet HTTP error: " + path);
+      page.off("response", onResponse);
+      console.log("PASS root-domain stylesheets loaded: " + path);
+    }
     for (const width of [320,390,768,1024,1440]) {
       await page.setViewportSize({width,height:900});
       await page.goto(root+"#fan-opportunities");
