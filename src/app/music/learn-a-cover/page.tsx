@@ -105,7 +105,13 @@ export default function LearnACoverPage() {
               <li>Model four light beats: left, right, left, right. On a handpan, touch and lift lightly so each note can ring. Let the child echo, tap their own pattern, or listen.</li>
               <li>Pause after one round. Ask whether to repeat, change the sound, or stop. You can do the entire round away from the screen.</li>
             </ol>
-            <p>For a listening example, <a href="https://www.youtube.com/shorts/opKfyTG54U0">watch Ren try his handpan</a>. Ren publicly thanked <a href="https://www.meridianhandpans.co.uk/">Meridian Handpans</a>, the Bristol maker. Explore the <a href="https://www.meridianhandpans.co.uk/handpan-videos">Meridian performance videos</a> or the maker’s <a href="https://www.meridianhandpans.co.uk/handpan-academy-bristol">Handpan Academy</a> for further learning.</p>
+            <h4>Watch or play along</h4>
+            <p><a href="https://www.youtube.com/shorts/opKfyTG54U0">Watch Ren try his handpan</a>. He publicly thanked <a href="https://www.meridianhandpans.co.uk/">Meridian Handpans</a>, the Bristol workshop founded by tuner Duncan Arnot.</p>
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=pimKOhFTRWA">Amy Naylor’s Beginner Groove</a>: our pick for a four-beat play-along. Watch just the first pattern, pause, and try it at your own pace.</li>
+              <li><a href="https://www.youtube.com/watch?v=76B4ogWH77w">Making Meridian Handpans</a>: a two-minute look at how the workshop makes the instruments.</li>
+            </ul>
+            <p>For more, see <a href="https://www.meridianhandpans.co.uk/handpan-videos">Meridian’s performance videos</a> and its <a href="https://www.meridianhandpans.co.uk/handpan-academy-bristol">Handpan Academy</a>.</p>
             <p>Short instructions, a choice of how to participate, and breaks draw on <a href="https://www.cdc.gov/adhd/treatment/classroom.html">CDC classroom guidance for ADHD</a>. This is an optional music activity, not ADHD treatment. No affiliation or endorsement is implied.</p>
           </section>
         </div>
