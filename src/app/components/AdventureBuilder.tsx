@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-sdk/react/select";
 
 const activities = [
@@ -15,6 +15,9 @@ const activities = [
 ];
 
 const questTemplates = [
+  ["community-playtest", "Host a DUET playtest", "Create an independent tabletop or digital playtest gathering: a welcoming venue, beginner teaching, accessible alternatives, opt-in feedback, and a free exit. Use https://duet.loptrlab.com/break/community-host-kit.html and distinguish community events from GameXcel recruitment."],
+  ["romanstacy-illustrated", "Romanstacy Illustrated · art & book club", "Design a book-club-style art gathering around NOT A TOY, illustrated storytelling, original zines, optional sketching, and discussion. Include a DUET playtest or creative activity, a concert meetup if desired, and an at-home alternative. No artist attendance or endorsement implied."],
+  ["concert-meetup", "Let’s go to the concert", "Plan an opt-in public meetup before or after a verified concert. Include official ticket and access links, a public meeting place, transit, a budget, independent travel options and a no-ticket alternative. Never imply group tickets or artist access."],
   ["none", "No template — start from scratch", "Build an original adventure based on the visitor's interests."],
   ["follow-the-noise", "Follow the Noise", "Discover independent musicians, record shops, local venues, radio, and sounds connected to an artist or a feeling."],
   ["art-after-hours", "Art & After Hours", "Explore murals, galleries, tattoo art, creative neighborhoods, and visual inspiration connected to the artist's mood or themes. No purchase or tattoo required."],
@@ -38,8 +41,14 @@ export default function AdventureBuilder() {
   const [company, setCompany] = useState("solo or open invitation");
   const [accessNeeds, setAccessNeeds] = useState("");
   const [copied, setCopied] = useState(false);
+  useEffect(() => { const query = new URLSearchParams(window.location.search); const chosen = query.get("template"); if (questTemplates.some(([value]) => value === chosen) && chosen) setTemplate(chosen); const inspiration = query.get("artist"); if (inspiration) setArtist(inspiration); }, []);
   const sidekickMessage = copied ? "QUEST DATA STOLEN. GO MAKE TROUBLE." : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED. LET’S FIND SOMETHING WEIRD." : "WHAT’S THE PLAN, HUMAN? GIVE ME A PLACE OR A FEELING.";
   const selectedTemplate = questTemplates.find(([value]) => value === template) ?? questTemplates[0];
+  const [eventName, setEventName] = useState("");
+  const [eventTime, setEventTime] = useState("");
+  const [eventPlace, setEventPlace] = useState("");
+  const hosting = ["community-playtest","romanstacy-illustrated","concert-meetup"].includes(template);
+  const invitation = [eventName || selectedTemplate[1], "When: " + (eventTime || "To be agreed"), "Where: " + (eventPlace || "Public accessible venue or online — to be agreed"), "Join us for a welcoming, optional gathering. Beginners welcome. No purchase required; concert admission, if chosen, is separate. Contact the organizer privately to discuss access or RSVP.", "Plan and resources: https://loptr-lab.github.io/pay-it-forward/playtest/#host", "Independent community event; not official artist or GameXcel registration."].join("\n");
   const prompt = [
     "Build an accessible, self-paced PLAY IT FORWARD adventure around curiosity, independent music, art, nature, local culture, creative skills or community. Music and events are optional.",
     "Side Quest template: " + selectedTemplate[1],
@@ -50,6 +59,7 @@ export default function AdventureBuilder() {
     "Starting point: " + activity,
     "Budget: " + budget,
     "Who might join: " + company,
+    ...(hosting ? ["Event title: " + (eventName || selectedTemplate[1]), "Event date and time: " + (eventTime || "To be agreed"), "Public venue or online: " + (eventPlace || "To be agreed")] : []),
     "Accessibility and practical needs: " + (accessNeeds || "Offer accessible alternatives and note details that need verification"),
     "",
     ...(template === "one-way-to-leave" ? [
@@ -95,6 +105,7 @@ export default function AdventureBuilder() {
           </div>
           <label className="builder-field">Accessibility or practical needs<textarea value={accessNeeds} onChange={(e) => setAccessNeeds(e.target.value)} rows={2} placeholder="Communication or AAC, mobility, sensory, timing, transit (optional)" /></label>
         </div>
+        {hosting && <section className="builder-fields" aria-label="Optional gathering details"><label className="builder-field">Event name<input value={eventName} onChange={e=>setEventName(e.target.value)} /></label><label className="builder-field">Date and time (include time zone)<input value={eventTime} onChange={e=>setEventTime(e.target.value)} /></label><label className="builder-field">Public venue or online meeting<input value={eventPlace} onChange={e=>setEventPlace(e.target.value)} /></label><label className="builder-field">Copy or edit your invitation elsewhere<textarea readOnly rows={7} value={invitation}/></label></section>}
         <div className="builder-output">
           <div className="builder-output-head"><h3>Your adventure prompt</h3><button className="button primary" type="button" onClick={copyPrompt}>{copied ? "COPIED ✓" : "COPY PROMPT"}</button></div>
           <textarea aria-label="Generated adventure prompt" className="builder-prompt" value={prompt} readOnly rows={15}/>
