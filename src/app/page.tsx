@@ -1,5 +1,5 @@
 import Link from "next/link";
-import BandcampFridayHero, { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
+import { BandcampFridayEvent, ArtistOutlook, DanceFeature } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
 const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
@@ -31,7 +31,7 @@ export default function Home() {
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
-        <aside className="hero-sidecar" aria-label="Play It Forward trailer and Bandcamp Friday">
+        <aside className="hero-sidecar" aria-label="Play It Forward trailer">
           <figure className="hero-trailer" id="trailer">
             <video controls playsInline preload="none" width={1280} height={720} poster={`${trailerPath}.jpg?v=triptych`} aria-labelledby="hero-trailer-caption">
               <source src={`${trailerPath}.mp4`} type="video/mp4" />
@@ -39,7 +39,7 @@ export default function Home() {
             </video>
             <figcaption id="hero-trailer-caption">Trailer · Music by daddyslittlemortis</figcaption>
           </figure>
-          <BandcampFridayHero />
+
         </aside>
       </section>
 
@@ -112,6 +112,7 @@ export default function Home() {
         </div>
       </section>
 
+      <DanceFeature />
       <section className="section discovery" id="discover">
         <p className="eyebrow">THE NEXT TRACK IS OUT THERE</p>
         <h2>PASS IT ON.</h2>
