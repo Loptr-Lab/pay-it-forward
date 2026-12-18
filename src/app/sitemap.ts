@@ -4,6 +4,8 @@ const base = "https://loptr-lab.github.io/pay-it-forward";
 // /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
+ {url:base+"/artists/token/",lastModified:new Date("2026-12-18"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/field-notes/keeping-a-promise/",lastModified:new Date("2026-12-18"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/the-audience-makes-the-difference/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/when-the-artist-opens-the-door/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
  {url:base+"/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:1},
