@@ -16,7 +16,7 @@ export default function Token(){return <main className="field-notes">
 <h2>The death doula and the student</h2>
 <p>A death doula accompanies rather than directs. A student learns, questions and discovers a way forward. Neither role requires having all the answers. Sometimes the teacher learns from the student, too.</p>
 <p>God is the central character in the story I am telling. My understanding of Jesus as a Jewish teacher informs how I approach companionship, compassion and renewal. That is my faith perspective, not a statement about Token’s beliefs.</p>
-<h2>Listen to the artist</h2>
+<h2>Listen to the artist</h2><p>In his September 2022 interview with Samantha De Leon for Lyrical Lemonade, Token described his discomfort with connecting his father’s death to business conversations and viewing statistics. In his later Mundane interview about I’m Leaving Soon, he explained how loss clarified what matters to him, including the impact his work has on others. Those accounts are a reason to keep this dedication separate from a sales campaign.</p>
 <p>Before exploring our game, spend time with Token’s own work. His music belongs to him, and his story deserves to be heard on his terms.</p>
 <div className="editorial-grid editorial-grid-cards">
 <section className="editorial-card"><h3>A Prayer</h3><div className="music-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/qKEJi2Dqt5s" title="Token — A Prayer" loading="lazy" allowFullScreen /></div><p><a href="https://www.youtube.com/watch?v=qKEJi2Dqt5s">Watch on YouTube</a> · <a href="https://blog.lyricallemonade.com/p/a-prayer-token/">Lyrical Lemonade interview</a></p></section>
