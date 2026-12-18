@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BandcampFridayEvent, ArtistOutlook, DanceFeature } from "./components/BandcampFridayHero";
+import { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
 const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
@@ -112,7 +112,6 @@ export default function Home() {
         </div>
       </section>
 
-      <DanceFeature />
       <section className="section discovery" id="discover">
         <p className="eyebrow">THE NEXT TRACK IS OUT THERE</p>
         <h2>PASS IT ON.</h2>

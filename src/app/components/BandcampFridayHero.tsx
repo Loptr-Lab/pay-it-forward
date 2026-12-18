@@ -43,7 +43,7 @@ export default function BandcampFridayHero() {
 export function BandcampFridayEvent() {
   const { next, active, loaded } = useBandcampDate();
   return <section className="event-section campaign-2027" id="event" aria-labelledby="campaign-2027-title">
-    <div>
+    <div className="campaign-intro-grid">
     <div className="campaign-intro-copy">
     <p className="eyebrow">PLAY IT FORWARD · 2026 IN REVIEW / 2027 OUTLOOK</p>
     <h2 id="campaign-2027-title">ARE YOU READY<br/><em>FOR 2027?</em></h2>
@@ -53,6 +53,16 @@ export function BandcampFridayEvent() {
     <div className="hero-actions"><a className="button primary" href="#artist-outlook-2027">EXPLORE THE ARTISTS ↓</a><Link className="button secondary" href="/every-day/">HELLO, EVERY DAY ↗</Link></div>
     </div>
 
+    <aside className="campaign-dance-card" aria-labelledby="campaign-dance-title">
+      <p className="eyebrow">VIOLET’S DANCE LAB · NEW ADVENTURE</p>
+      <h3 id="campaign-dance-title">The Clock Can&apos;t Dance</h3>
+      <p>Every generation can. Explore the sound, discover Lindy Hop and make the rhythm yours.</p>
+      <iframe className="campaign-suno-player" title="The Clock Can’t Dance — Suno player" src="https://suno.com/embed/db551feb-a67e-44a0-acf4-a9fc92aafde4" width="760" height="240" allow="autoplay; encrypted-media; fullscreen" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+      <div className="hero-actions">
+        <a className="button secondary" href="https://suno.com/song/db551feb-a67e-44a0-acf4-a9fc92aafde4">LISTEN ON SUNO ↗</a>
+        <Link className="button primary" href="/adventure/the-clock-cant-dance/">TRY THE DANCE CHALLENGE ↗</Link>
+      </div>
+    </aside>
     </div>
   </section>;
 }
@@ -84,14 +94,3 @@ export function ArtistOutlook() {
     <p className="disclaimer">Independent editorial discovery; no artist or platform partnership, purchase or participation required. Dates and availability may change. No sales, rights ownership or campaign results are inferred.</p>
   </section>;
 }
-
-export function DanceFeature() { return <section className="event-section" aria-labelledby="campaign-dance-title">    <aside className="campaign-dance-card" aria-labelledby="campaign-dance-title">
-      <p className="eyebrow">VIOLET’S DANCE LAB · NEW ADVENTURE</p>
-      <h3 id="campaign-dance-title">The Clock Can&apos;t Dance</h3>
-      <p>Every generation can. Explore the sound, discover Lindy Hop and make the rhythm yours.</p>
-      <iframe className="campaign-suno-player" title="The Clock Can’t Dance — Suno player" src="https://suno.com/embed/db551feb-a67e-44a0-acf4-a9fc92aafde4" width="760" height="240" allow="autoplay; encrypted-media; fullscreen" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-      <div className="hero-actions">
-        <a className="button secondary" href="https://suno.com/song/db551feb-a67e-44a0-acf4-a9fc92aafde4">LISTEN ON SUNO ↗</a>
-        <Link className="button primary" href="/adventure/the-clock-cant-dance/">TRY THE DANCE CHALLENGE ↗</Link>
-      </div>
-    </aside></section>; }
