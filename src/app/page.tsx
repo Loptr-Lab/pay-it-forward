@@ -10,7 +10,7 @@ export default function Home() {
       <header className="topbar campaign-topbar">
         <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
         <nav className="campaign-main-nav" aria-label="Main navigation">
-          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
+          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a><Link href="/playtest/">Community playtest</Link></div></details>
           <details><summary>Music</summary><div><a href="#tour">All nine artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
           <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
           <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
@@ -27,7 +27,7 @@ export default function Home() {
             <Link className="button primary" href="/every-day/#fans">PLAY A STORY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/tour-resilience/london/#wembley-ticket-access">EXPLORE WEMBLEY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/music/devour/">LISTEN &amp; DISCOVER</Link>
-            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link>
+            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link><Link className="button secondary" href="/playtest/">WANNA PLAY DUET? ↗</Link>
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
