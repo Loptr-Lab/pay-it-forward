@@ -1,5 +1,5 @@
 import Link from "next/link";
-import BandcampFridayHero, { BandcampFridayEvent } from "./components/BandcampFridayHero";
+import { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
 const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
@@ -10,7 +10,7 @@ export default function Home() {
       <header className="topbar campaign-topbar">
         <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
         <nav className="campaign-main-nav" aria-label="Main navigation">
-          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a></div></details>
+          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a><Link href="/playtest/">Community playtest</Link></div></details>
           <details><summary>Music</summary><div><a href="#tour">All nine artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
           <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
           <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
@@ -27,11 +27,11 @@ export default function Home() {
             <Link className="button primary" href="/every-day/#fans">PLAY A STORY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/tour-resilience/london/#wembley-ticket-access">EXPLORE WEMBLEY <span aria-hidden="true">↗</span></Link>
             <Link className="button secondary" href="/music/devour/">LISTEN &amp; DISCOVER</Link>
-            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link>
+            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link><Link className="button secondary" href="/playtest/">WANNA PLAY DUET? ↗</Link>
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
-        <aside className="hero-sidecar" aria-label="Play It Forward trailer and Bandcamp Friday">
+        <aside className="hero-sidecar" aria-label="Play It Forward trailer">
           <figure className="hero-trailer" id="trailer">
             <video controls playsInline preload="none" width={1280} height={720} poster={`${trailerPath}.jpg?v=triptych`} aria-labelledby="hero-trailer-caption">
               <source src={`${trailerPath}.mp4`} type="video/mp4" />
@@ -39,10 +39,29 @@ export default function Home() {
             </video>
             <figcaption id="hero-trailer-caption">Trailer · Music by daddyslittlemortis</figcaption>
           </figure>
-          <BandcampFridayHero />
+
         </aside>
       </section>
 
+
+      <BandcampFridayEvent />
+
+      <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">BREAK THIS BUILD 2027 · INAUGURAL PLAYTEST</p>
+          <h2 id="playtest-feature-title">WANNA PLAY <em>DUET?</em></h2>
+          <p className="pilot-lede">Learn to collaborate. Play together. Make a new connection.</p>
+          <p>Discover why there are 50 Ways to Leave Another. Join the journey from our first externally facilitated playtest to community gatherings where players learn from one another.</p>
+          <div className="pilot-actions"><Link className="button primary" href="/playtest/">EXPLORE THE PLAYTEST &amp; HOST A GATHERING ↗</Link><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT · FOR TOKEN ↗</Link></div>
+        </div>
+        <article className="route-card">
+          <p className="eyebrow">FOUNDING STUDIO · GAMEXCEL</p>
+          <h3>GameXcel.gg</h3>
+          <p>GameXcel offered Loptr Lab its first complimentary studio playtest and results report. DUET is our chosen first game. Help us learn how real players collaborate and where we can improve accessibility.</p>
+          <div className="hero-actions"><Link className="button primary" href="/playtest/">MEET GAMEXCEL &amp; LEARN MORE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
+          <p>Formal playtest dates and registration are not yet announced.</p>
+        </article>
+      </section>
 
       <section className="pilot-feature wembley-feature" id="pilot" aria-labelledby="pilot-title">
         <figure className="wembley-feature-art">
@@ -74,7 +93,7 @@ export default function Home() {
         </div>
       </section>
 
-      <BandcampFridayEvent />
+      <ArtistOutlook />
 
       <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
         <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
