@@ -44,8 +44,8 @@ export default function EveryDayPage() {
         <p className="eyebrow">FEATURED PARTNER · GAMEXCEL</p>
         <h3 id="gamexcel-title">2027 Accessible Playtesting &amp; QA</h3>
         <p><strong>Pilot in preparation · registration not yet announced.</strong></p>
-        <p>GameXcel has offered Loptr Lab a complimentary Founding Studio playtest and results report. The proposed first game is Veiled Dominion: DUET. Learn how to find accessibility barriers, document reproducible findings and turn lived experience into useful feedback. New testers, experienced players and people exploring a new career direction are welcome to learn.</p>
-        <div className="hero-actions"><a className="button primary" href="https://loptrlab.com/training/tracks/accessible-playtesting-qa.html">START FREE TRAINING</a><a className="button secondary" href="https://gamexcel.gg/">EXPLORE GAMEXCEL</a></div>
+        <p>GameXcel has offered Loptr Lab a complimentary Founding Studio playtest and results report. Veiled Dominion: DUET is our chosen first game. Learn how to find accessibility barriers, document reproducible findings and turn lived experience into useful feedback. New testers, experienced players and people exploring a new career direction are welcome to learn.</p>
+        <div className="hero-actions"><a className="button primary" href="https://loptrlab.com/training/tracks/accessible-playtesting-qa.html">START FREE TRAINING</a><a className="button secondary" href="https://gamexcel.gg/">EXPLORE GAMEXCEL</a><Link className="button secondary" href="/playtest/">HOST A DUET GATHERING ↗</Link></div>
         <p>Launch date, tester registration and compensation remain unconfirmed. The free studio playtest offer is not a promise of paid work or automatic tester acceptance.</p>
       </aside>
       <aside className="every-day-feature" aria-labelledby="audience-title">
