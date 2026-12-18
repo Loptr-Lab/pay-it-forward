@@ -18,17 +18,11 @@ const questTemplates = [
   ["community-playtest", "Host a DUET playtest", "Create an independent tabletop or digital playtest gathering: a welcoming venue, beginner teaching, accessible alternatives, opt-in feedback, and a free exit. Use https://duet.loptrlab.com/break/community-host-kit.html and distinguish community events from GameXcel recruitment."],
   ["romanstacy-illustrated", "Romantasy Illustrated · art & book club", "Design an independent book-club-style art gathering around NOT A TOY and the existing fantasy-romance magazine Romantasy Illustrated (https://www.romantasyillustrated.com/themagazine), which covered the Moonbloom tour. Include illustrated storytelling, original zines, optional sketching, and discussion. Do not imply the magazine organizes or endorses the gathering. Include a DUET playtest or creative activity, a concert meetup if desired, and an at-home alternative. No artist attendance or endorsement implied."],
   ["concert-meetup", "Let’s go to the concert", "Plan an opt-in public meetup before or after a verified concert. Include official ticket and access links, a public meeting place, transit, a budget, independent travel options and a no-ticket alternative. Never imply group tickets or artist access."],
-  ["none", "No template — start from scratch", "Build an original adventure based on the visitor's interests."],
-  ["follow-the-noise", "Follow the Noise", "Discover independent musicians, record shops, local venues, radio, and sounds connected to an artist or a feeling."],
-  ["art-after-hours", "Art & After Hours", "Explore murals, galleries, tattoo art, creative neighborhoods, and visual inspiration connected to the artist's mood or themes. No purchase or tattoo required."],
-  ["local-flavor", "Local Flavor", "Create a food and neighborhood adventure near home, a destination or an optional venue, with options for different budgets and dietary needs; verify menus and hours."],
-  ["analog-discovery", "Analog Discovery", "Explore comic shops, zines, vintage stores, toys, collectibles, bookstores, and independent culture."],
-  ["pass-it-forward", "Pass It Forward", "Make a discovery loop that supports independent artists, makers and local businesses, and offers an optional low-pressure way to share a discovery."],
+  ["none", "Create your own adventure", "Build an original adventure based on the visitor’s interests, combining optional activities as needed."],
   ["one-way-to-leave", "50 Ways to Leave Another", "Write a branching adventure about one distinct choice to leave. Begin with a verified real-world breadcrumb and provide an equivalent virtual route. Use a deliberate clue to cross into fiction. Give any unfinished detour a clear way back. Let the player leave freely and choose what comes next. Link shops and music as optional discoveries. If Story Finder supplied a source, record its link and distinguish verified material, intentional clues, and reader interpretation. Keep the archive count open until sources are reviewed."],
   ["ovo-wembley", "(OVO) Wembley", "The garden has a second inscription. Follow the optional Wembley branch in The Exit Is Still Free: historical riddles, reconnecting branches, a fair false lead, an optional Yellow Door and an unrestricted exit. Use public sources; no physical scavenger hunt or unofficial artist claims."],
   ["communication-first", "Communication-first city adventure", "Create an optional city or at-home route that works without spoken communication. Offer typed or AAC-friendly interactions, written booking and instructions, self-guided or relaxed activities, quiet breaks if requested, accessible transit and a free exit. Do not assume sensory preferences, diagnosis, capacity or accompaniment. Verify venue-specific access and use only necessary practical preferences."],
   ["wild-web", "Find Leah — The Wild Web", "Explore public creator resources, seasonal observation, herbal folklore, bushcraft, permaculture, reuse, community food and independent enterprises. Include a free at-home equivalent, no collecting or consuming unidentified plants, and no private whereabouts or implied collaboration. Creator discovery: https://ko-fi.com/s/9d5d7ff1bb. Wembley guide: https://loptr-lab.github.io/pay-it-forward/adventure/find-leah/."],
-  ["show-day", "Show Day, Your Pace", "Plan a flexible show-day route with transit, access information, rest breaks, nearby food, and optional activities. No ticket or attendance required."],
 ];
 
 export default function AdventureBuilder() {
@@ -43,7 +37,7 @@ export default function AdventureBuilder() {
   const [copied, setCopied] = useState(false);
   useEffect(() => { const query = new URLSearchParams(window.location.search); const chosen = query.get("template"); if (questTemplates.some(([value]) => value === chosen) && chosen) setTemplate(chosen); const inspiration = query.get("artist"); if (inspiration) setArtist(inspiration); }, []);
   const sidekickMessage = copied ? "QUEST DATA STOLEN. GO MAKE TROUBLE." : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED. LET’S FIND SOMETHING WEIRD." : "WHAT’S THE PLAN, HUMAN? GIVE ME A PLACE OR A FEELING.";
-  const selectedTemplate = questTemplates.find(([value]) => value === template) ?? questTemplates[0];
+  const selectedTemplate = questTemplates.find(([value]) => value === template) ?? questTemplates.find(([value]) => value === "none")!;
   const [eventName, setEventName] = useState("");
   const [eventTime, setEventTime] = useState("");
   const [eventPlace, setEventPlace] = useState("");
@@ -81,7 +75,7 @@ export default function AdventureBuilder() {
       <div className="builder-intro">
         <p className="eyebrow">PLAY IT FORWARD · MAKE IT YOURS</p>
         <h2 id="builder-title">BUILD AN<br/><em>ADVENTURE.</em></h2>
-        <p>Start with a place, a feeling, an artist, a creator or a skill. Create a plan for exploring at your own pace, in person or at home. Nothing is sent or posted.</p>
+        <p>Choose a curated adventure or create your own. Add optional activities, practical access needs and a gathering invitation where applicable. Nothing is sent or posted.</p>
       </div>
       <div className="builder-panel">
         <div className="builder-fields">
