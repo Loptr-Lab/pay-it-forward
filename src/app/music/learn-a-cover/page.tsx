@@ -66,13 +66,19 @@ export default function LearnACoverPage() {
         </figure>
       </header>
 
-      <section className="music-story-editorial" id="rhythm-warmup" aria-labelledby="rhythm-warmup-title">
-        <p className="eyebrow">OPTIONAL · BEFORE YOU LEARN A COVER</p>
-        <h2 id="rhythm-warmup-title">Find the beat with <em>Falling Motes.</em></h2>
-        <p>Follow four original notes as they reach the hit line, or use Next note to step through them without timing. Play silently or with synthesized tones. This is a rhythm exercise, not a Ren recording or a cover arrangement.</p>
-        <div className="hero-actions">
-          <a className="button primary" href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html#mote-view">Try Falling Motes <span aria-hidden="true">↗</span></a>
+      <section className="music-story-editorial music-cover-tutorial" id="rhythm-warmup" aria-labelledby="rhythm-warmup-title">
+        <div className="music-cover-tutorial-copy">
+          <p className="eyebrow">OPTIONAL · BEFORE YOU LEARN A COVER</p>
+          <h2 id="rhythm-warmup-title">Find the beat with <em>Falling Motes.</em></h2>
+          <p>Follow four original notes as they reach the hit line, or use Next note to step through them without timing. Play silently or with synthesized tones. This is a rhythm exercise, not a Ren recording or a cover arrangement.</p>
+          <div className="hero-actions">
+            <a className="button primary" href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html#mote-view">Try Falling Motes <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
+        <figure className="music-cover-tutorial-media music-cover-gameplay">
+          <Image src="/falling-motes-gameplay.png" alt="Two numbered motes travel down a three-lane tunnel. The yellow mote in lane one is close to the gold hit line." width={734} height={265} unoptimized />
+          <figcaption className="music-story-caption">Falling Motes gameplay. The gold line is where you tap.</figcaption>
+        </figure>
       </section>
 
       <section className="music-story-editorial music-cover-community" aria-labelledby="community-title">
