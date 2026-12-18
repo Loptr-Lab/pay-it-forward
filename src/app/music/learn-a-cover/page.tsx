@@ -78,8 +78,9 @@ export default function LearnACoverPage() {
         <aside className="music-cover-johnson" aria-label="Johnson music learning">
           <Image src="https://ibloud.github.io/tarantula-clone-hero/assets/johnson.jpeg" alt="Johnson’s red rabbit emblem" width={180} height={180} unoptimized />
           <div className="music-story-links">
+          <p className="music-story-caption"><strong>Optional rhythm warm-up.</strong> Change the tempo on an original four-note motif, try the untimed Next note control, then download and reopen the chart in the exercise. This is not a Ren recording or a cover arrangement.</p>
           <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
-          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL MUSIC &amp; CODE EXERCISE ↗</a>
+          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL RHYTHM WARM-UP ↗</a>
           <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
           </div>
         </aside>
