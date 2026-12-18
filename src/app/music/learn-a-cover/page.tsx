@@ -97,6 +97,17 @@ export default function LearnACoverPage() {
               <a className="button secondary" href="https://ibloud.github.io/ren-rhapsody/quiet-beat/">Go straight to Quiet Beat <span aria-hidden="true">↗</span></a>
             </div>
           </div>
+          <section id="handpan-warmup" aria-labelledby="handpan-warmup-title">
+            <h3 id="handpan-warmup-title">Handpan warm-up: four beats, then a choice</h3>
+            <p>For families and educators trying rhythm with kids with ADHD: offer one short round, without scoring or a speed goal. Let the child choose to listen, play, or take a break. They can try it with soft taps on their knees or a tabletop; no handpan purchase is needed.</p>
+            <ol>
+              <li>Use a spoken count or open <a href="https://ibloud.github.io/ren-rhapsody/quiet-beat/">Quiet Beat</a>, choose 48 BPM, and turn on Soft tone only if the child wants it. Leave the visual pulse off if movement is distracting.</li>
+              <li>Model four light beats: left, right, left, right. On a handpan, touch and lift lightly so each note can ring. Let the child echo, tap their own pattern, or listen.</li>
+              <li>Pause after one round. Ask whether to repeat, change the sound, or stop. You can do the entire round away from the screen.</li>
+            </ol>
+            <p>For a listening example, <a href="https://www.youtube.com/shorts/opKfyTG54U0">watch Ren try his handpan</a>. Ren publicly thanked <a href="https://www.meridianhandpans.co.uk/">Meridian Handpans</a>, the Bristol maker. Explore the <a href="https://www.meridianhandpans.co.uk/handpan-videos">Meridian performance videos</a> or the maker’s <a href="https://www.meridianhandpans.co.uk/handpan-academy-bristol">Handpan Academy</a> for further learning.</p>
+            <p>Short instructions, a choice of how to participate, and breaks draw on <a href="https://www.cdc.gov/adhd/treatment/classroom.html">CDC classroom guidance for ADHD</a>. This is an optional music activity, not ADHD treatment. No affiliation or endorsement is implied.</p>
+          </section>
         </div>
         <aside className="music-cover-johnson" aria-label="Johnson music learning">
           <Image src="https://ibloud.github.io/tarantula-clone-hero/assets/johnson.jpeg" alt="Johnson’s red rabbit emblem" width={180} height={180} unoptimized />
