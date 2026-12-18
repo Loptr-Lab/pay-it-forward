@@ -1,5 +1,5 @@
 import Link from "next/link";
-import BandcampFridayHero, { BandcampFridayEvent } from "./components/BandcampFridayHero";
+import BandcampFridayHero, { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
 const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
@@ -44,6 +44,25 @@ export default function Home() {
       </section>
 
 
+      <BandcampFridayEvent />
+
+      <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">BREAK THIS BUILD 2027 · INAUGURAL PLAYTEST</p>
+          <h2 id="playtest-feature-title">WANNA PLAY <em>DUET?</em></h2>
+          <p className="pilot-lede">Learn to collaborate. Play together. Make a new connection.</p>
+          <p>Discover why there are 50 Ways to Leave Another. Join the journey from our first externally facilitated playtest to community gatherings where players learn from one another.</p>
+          <div className="pilot-actions"><Link className="button primary" href="/playtest/">EXPLORE THE PLAYTEST &amp; HOST A GATHERING ↗</Link><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT · FOR TOKEN ↗</Link></div>
+        </div>
+        <article className="route-card">
+          <p className="eyebrow">FOUNDING STUDIO · GAMEXCEL</p>
+          <h3>GameXcel.gg</h3>
+          <p>GameXcel offered Loptr Lab its first complimentary studio playtest and results report. DUET is our chosen first game. Help us learn how real players collaborate and where we can improve accessibility.</p>
+          <div className="hero-actions"><Link className="button primary" href="/playtest/">MEET GAMEXCEL &amp; LEARN MORE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
+          <p>Formal playtest dates and registration are not yet announced.</p>
+        </article>
+      </section>
+
       <section className="pilot-feature wembley-feature" id="pilot" aria-labelledby="pilot-title">
         <figure className="wembley-feature-art">
           <img src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} alt="Original illustrated Road to Wembley fan adventure storyboard" loading="lazy" />
@@ -74,7 +93,7 @@ export default function Home() {
         </div>
       </section>
 
-      <BandcampFridayEvent />
+      <ArtistOutlook />
 
       <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
         <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
