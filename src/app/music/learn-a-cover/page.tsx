@@ -66,6 +66,15 @@ export default function LearnACoverPage() {
         </figure>
       </header>
 
+      <section className="music-story-editorial" id="rhythm-warmup" aria-labelledby="rhythm-warmup-title">
+        <p className="eyebrow">OPTIONAL · BEFORE YOU LEARN A COVER</p>
+        <h2 id="rhythm-warmup-title">Find the beat with <em>Falling Motes.</em></h2>
+        <p>Follow four original notes as they reach the hit line, or use Next note to step through them without timing. Play silently or with synthesized tones. This is a rhythm exercise, not a Ren recording or a cover arrangement.</p>
+        <div className="hero-actions">
+          <a className="button primary" href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html#mote-view">Try Falling Motes <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
       <section className="music-story-editorial music-cover-community" aria-labelledby="community-title">
         <p className="eyebrow">A COMMUNITY QUESTION · A PRACTICAL RESPONSE</p>
         <h2 id="community-title">START WITH<br/><em>WHAT MOVES YOU.</em></h2>
@@ -74,13 +83,19 @@ export default function LearnACoverPage() {
         <p>So this page keeps the first step open: sing, play, follow a visualizer, or simply learn how the parts fit together. You can keep practicing privately; sharing is optional.</p>
         <blockquote>“Had to sit down and figure this one out.”</blockquote>
         <p className="music-story-caption">A brief line from the clip shared for this page. The encouragement here is our interpretation of that moment.</p>
+          <div id="rhythm-adventures" aria-labelledby="rhythm-adventures-title">
+            <h3 id="rhythm-adventures-title">Take rhythm into play</h3>
+            <p>Try beat-assisted rooftop jumps in First Movement, or go straight to Quiet Beat for a calmer session with no score or timing requirement. Neither is required for learning a cover.</p>
+            <div className="hero-actions">
+              <a className="button secondary" href="https://ibloud.github.io/ren-rhapsody/play/">Play First Movement <span aria-hidden="true">↗</span></a>
+              <a className="button secondary" href="https://ibloud.github.io/ren-rhapsody/quiet-beat/">Go straight to Quiet Beat <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
         </div>
         <aside className="music-cover-johnson" aria-label="Johnson music learning">
           <Image src="https://ibloud.github.io/tarantula-clone-hero/assets/johnson.jpeg" alt="Johnson’s red rabbit emblem" width={180} height={180} unoptimized />
           <div className="music-story-links">
-          <p className="music-story-caption"><strong>Optional rhythm warm-up.</strong> Change the tempo on an original four-note motif, try the untimed Next note control, then download and reopen the chart in the exercise. This is not a Ren recording or a cover arrangement.</p>
           <a href="https://ibloud.github.io/tarantula-clone-hero/tutor.html" target="_blank" rel="noreferrer">LEARN WITH JOHNSON ↗</a>
-          <a href="https://ibloud.github.io/ren-tap-tap-revenge/lesson.html" target="_blank" rel="noreferrer">TRY THE ORIGINAL RHYTHM WARM-UP ↗</a>
           <a href="https://ibloud.github.io/tarantula-clone-hero/#find-fit" target="_blank" rel="noreferrer">FIND YOUR FIT · PLAY, RECORD, CODE ↗</a>
           </div>
         </aside>
