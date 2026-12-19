@@ -132,6 +132,7 @@ A ledger circles three London taverns and a portrait of a crowned spirit. Violet
 * [Return to the garden.] -> garden
 * [Leave freely.] -> wembley_exit
 * [Choose another music adventure.] -> exit
+* [Close the ledger and follow Violet across the bridge.] -> room_handoff
 
 === fox ===
 Fox & Goose · The Detours
@@ -218,6 +219,45 @@ Violet looks at the crown and then at her companion. Neither reaches for it. Tog
 === wembley_exit ===
 The Exit Is Still Free · Wembley
 PIXIE closes the ledger at your request. You decide not to pursue the mystery further. You do not claim to have solved it, and you do not owe it another moment. Your journey ends here; the concert announcement is an optional next experience.
+-> END
+
+=== room_handoff ===
+The last page they made together
+At the edge of the maze, Violet and the other maker lay their finished pages on a bench. “I’m not comfortable making the next one this way,” the maker says. “Neither am I,” says Violet. They leave both names on the work they finished. PIXIE saves that copy and marks the permissions they haven’t agreed on. Neither person has to sign a new deal to keep their credit on the old work.
+* [Cross the bridge with Violet.] -> room_bridge
+* [Leave the record here and end the chapter.] -> room_closed
+
+=== room_bridge ===
+Across the bridge
+The maker takes one path. Violet takes the public bridge. She doesn’t carry the unfinished pages into the next room. A strip of light under the old gate becomes a strip of light across a paper stencil. Inside, someone has pulled a spare chair up to a table. Nobody asks where she’s been.
+* [Enter the room.] -> room_table
+* [Keep walking.] -> room_walk
+
+=== room_table ===
+The Room She Chose
+A sketchbook lies open beside a magazine. “Want to see an idea, or just sit?” the artist asks. Violet keeps the key in her own pocket. This is a new conversation, not an extension of the old agreement.
+* [Ask to see the design on paper.] -> room_stencil
+* [Stay and meet the people at the table.] -> room_company
+* [Leave without choosing a design.] -> room_walk
+
+=== room_stencil ===
+A design on paper
+The artist slides the stencil across the table and waits. Violet looks at it in the light. “I’m not deciding today,” she says. “Of course,” says the artist, and closes the sketchbook when she’s ready. Looking was enough.
+-> END
+
+=== room_company ===
+A chair of her own
+Violet leaves the stencil where it is. She pulls the chair into the light, opens the magazine, and asks someone what they’re reading. She tells them her name, not why she left.
+-> END
+
+=== room_walk ===
+The bridge stays open
+Violet steps back outside. The room keeps its light. She owes no explanation, and no one calls her back. There will be other rooms.
+-> END
+
+=== room_closed ===
+The record stands
+The finished pages are still there, with both names on them. Violet closes her notebook and goes on. The story can end here without either person owing another scene.
 -> END
 
 === portal_derry ===
