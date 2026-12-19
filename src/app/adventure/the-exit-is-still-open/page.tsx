@@ -15,6 +15,7 @@ export const metadata = {
 export default function StoryPage() {
   const source = readFileSync(join(process.cwd(), "src/app/adventure/the-exit-is-still-open/story.ink"), "utf8");
   const compiledStory = new Compiler(source).Compile().ToJson();
+  if (typeof compiledStory !== "string") throw new Error("The Ink story did not compile.");
   return <main className="experience-page fy-page exit-adventure">
     <a href="#play-story" className="exit-skip">Skip to story choices</a>
     <header className="experience-nav exit-nav">
