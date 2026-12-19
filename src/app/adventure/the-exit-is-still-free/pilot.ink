@@ -11,6 +11,7 @@ I built a portfolio through Handshake. Those exercises became part of Loptr Lab 
 The Wolf’s Tavern · Room #5
 My room at the Wolf’s Tavern was Number 5. I remember the garden. In this telling, someone has scratched a little rail junction into the back of the key. One line ends at the garden.
 * [Follow the mark to the Secret Garden.] -> garden
+* [Examine the sigil on the Room #5 key.] -> wolf_sigil
 * [Use the illustrated copy instead.] -> replica
 * [The garden is inaccessible; move on.] -> missed
 
@@ -18,7 +19,30 @@ My room at the Wolf’s Tavern was Number 5. I remember the garden. In this tell
 The portable clue
 PIXIE turns the narrator’s account into a fictional field card: a drawing of the Room #5 key, its rail-junction mark and the garden path. The copy contains everything needed. You can use it from any tavern, a different room, a public place or at home. No physical sigil has been planted; no booking or private access is required.
 * [Follow the illustrated mark to the Secret Garden.] -> garden
+* [Examine the sigil on PIXIE’s copy.] -> wolf_sigil
 * [Leave without following the clue.] -> missed
+
+=== wolf_sigil ===
+The Exit Is Still Open · The sigil at Wolf’s Tavern
+Violet traces the upright stroke in the rail-junction mark on the Room #5 key. PIXIE’s field card carries the same mark. In the light, the stroke looks like the edge of a tall doorway. The route still leads to the Secret Garden. That glimpse of a doorway belongs somewhere else: a memory from Violet’s previous life, not a place you can visit in London.
+* [Remember the audition.] -> old_audition
+* [Skip the memory and follow the garden path.] -> garden
+
+=== old_audition ===
+A previous life · The audition
+The set list has three names. The contract has one signature. Behind the clerk, a tall doorway marked HOME casts a strip of light across the floor. “Let me see where they said yes,” Violet says. The clerk looks at the coin. “Lift that and the house owes him nothing. Your way home goes with it.”
+* [See what Violet chose then.] -> old_coin
+* [Return to the Wolf’s Tavern sigil.] -> wolf_sigil
+
+=== old_coin ===
+A previous life · The door marked HOME
+Violet lifts the coin. The HOME door shuts. The audition is lost. The busker takes his set list. Violet opens a magazine on the public stairs instead of looking back.
+* [Return to the present.] -> sigil_return
+
+=== sigil_return ===
+Back at Wolf’s Tavern · A different choice
+The light under the garden gate has the same shape as the light she remembers. This time Violet keeps the key in her palm. She does not have to trade away her way home to walk through. The past is still what it was; her next step is not a repeat.
+* [Continue to the Secret Garden.] -> garden
 
 === missed ===
 The road continues
@@ -175,7 +199,7 @@ Four lines appear on a fictional card: Evidence is not ownership. X marks a choi
 
 === veiled_teaser ===
 Veiled Dominion · The unclaimed crown
-A checkerboard floor stretches beneath a crown of fire. Violet feels the spirit of vengeance stir within her. It offers an answer to every unfinished wrong, at the price of carrying the same reckoning forever. Her companion does not reach for the crown. He offers his hand, then waits. She remembers the garden, the chair beside hers, and the question he left open. He has not asked her to forget the past or surrender her judgment. She can accept his embrace, refuse the crown alongside him, or leave without answering. The crown remains untouched.
+A checkerboard floor stretches beneath a crown of fire. Violet feels the spirit of vengeance stir within her. It offers an answer to every unfinished wrong, at the price of carrying the same reckoning forever. Her companion does not reach for the crown. He offers his hand, then waits. She remembers the garden, the chair beside hers, and the question he left open. An old door could close without taking every exit with it. She does not have to make the old bargain again. He has not asked her to forget the past or surrender her judgment. She can accept his embrace, refuse the crown alongside him, or leave without answering. The crown remains untouched.
 * [Surrender to his embrace and leave together.] -> crown_end
 * [Reject the crown together.] -> crown_rejected
 * [Revisit the earlier receipts.] -> wembley_junction

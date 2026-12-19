@@ -39,12 +39,6 @@ export default function AdventurePage() {
 
     <section className="route-stops" id="existing-adventures">
       <p className="eyebrow">CHOOSE HOW TO EXPLORE</p><h2>Play, create or meet up.</h2><p>Choose a ready-made experience or use the builder to plan your own gathering. Start with the people, story or music that interests you.</p>
-      <article className="route-card" id="violet-story-test">
-        <p className="eyebrow">FEATURED STORY · VIOLET’S REVENGE</p>
-        <h3>The Exit Is Still Open</h3>
-        <p>Revisit Violet’s audition or stay with her on the stairs. A short, self-paced Ink adventure.</p>
-        <Link className="button primary" href="/adventure/the-exit-is-still-open/">Play The Exit Is Still Open</Link>
-      </article>
       <div className="route-cards route-cards-balanced">
         <article className="route-card"><h3>Host a DUET playtest</h3><p>Learn to collaborate and play together. Explore the inaugural GameXcel playtest and host your own independent gathering.</p><Link className="button primary" href="/playtest/">PLAYTEST &amp; HOST RESOURCES ↗</Link><Link className="text-link" href="/artists/token/">Mortis by Candlelight — For Token ↗</Link></article>
         <article className="route-card"><h3>Romantasy Illustrated</h3><p>Explore the magazine and NOT A TOY’s creative world through a book-club-style art space, illustration and music.</p><Link className="button secondary" href="/adventure/?template=romanstacy-illustrated&amp;artist=NOT%20A%20TOY#make-an-adventure">PLAN AN ART GATHERING ↗</Link><Link className="text-link" href="/artists/not-a-toy/#romantasy">Magazine &amp; artist discovery ↗</Link></article>

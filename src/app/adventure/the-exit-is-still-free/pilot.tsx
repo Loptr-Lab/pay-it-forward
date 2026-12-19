@@ -14,7 +14,17 @@ type Scene = {
 export default function Pilot({ start, scenes, artworkSrc }: { start: string; scenes: Record<string, Scene>; artworkSrc: string }) {
   const [trail, setTrail] = useState<string[]>([start]);
   const [loadedVideo, setLoadedVideo] = useState<string | null>(null);
-  useEffect(() => { const entry = new URLSearchParams(window.location.search).get("scene"); if (entry === "unwritten_sister" && scenes[entry]) setTrail([start, entry]); }, [start, scenes]);
+  useEffect(() => {
+    const entry = new URLSearchParams(window.location.search).get("scene");
+    const next = entry === "unwritten_sister" ? "unwritten_sister" : entry === "wolf-sigil" ? "wolf_sigil" : null;
+    if (next && scenes[next]) {
+      setTrail([start, next]);
+      if (next === "wolf_sigil" && window.location.hash === "#play-story") {
+        const frame = window.requestAnimationFrame(() => heading.current?.focus());
+        return () => window.cancelAnimationFrame(frame);
+      }
+    }
+  }, [start, scenes]);
   const heading = useRef<HTMLHeadingElement>(null);
   const current = trail[trail.length - 1];
   const scene = scenes[current];
@@ -88,7 +98,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       {current === "sick_soul" && <p><a className="fy-official-link" href="https://www.patreon.com/cw/renmakesmusic" target="_blank" rel="noopener noreferrer">Join Ren’s Patreon for free (optional, new tab) ↗</a></p>}
       {current === "rebel" && <p><a className="fy-official-link" href="https://www.daddyslittlemortis.com/shop/p/glass-jar-soy-wax-candle">Visit The Rebel’s shop</a></p>}
       {!atEnding && <div className="exit-decisions">
-        {primaryChoices.length > 0 && <><h3>What will you do?</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
+        {primaryChoices.length > 0 && <><h3>{current === "old_coin" ? "Back to the present" : "What will you do?"}</h3><div className="fy-choices">{primaryChoices.map(renderChoice)}</div></>}
         {otherChoices.length > 0 && <details key={current} className="exit-other-choices"><summary>{current === "wembley_junction" ? "Other records and routes" : "Other paths and return options"} ({otherChoices.length})</summary><div className="fy-choices">{otherChoices.map(renderChoice)}</div></details>}
         {exitChoices.length > 0 && <div className="fy-choices exit-independent-choices" aria-label="Ways to leave">{exitChoices.map(renderChoice)}</div>}
       </div>}
