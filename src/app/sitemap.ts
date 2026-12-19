@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/field-notes/the-audience-makes-the-difference/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/when-the-artist-opens-the-door/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
  {url:base+"/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:1},
+ {url:base+"/adventure/the-exit-is-still-open/",lastModified:new Date("2026-12-19"),changeFrequency:"monthly",priority:.7},
  {url:base+"/adventure/",lastModified:new Date("2026-12-16"),changeFrequency:"weekly",priority:.9},
  {url:base+"/adventure/the-clock-cant-dance/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
  ...["/adventure/the-exit-is-still-free/","/adventure/atlas/","/adventure/find-leah/","/tour-resilience/london/","/privacy/","/disclosures/"].map(path=>({url:base+path,changeFrequency:"monthly" as const})),
