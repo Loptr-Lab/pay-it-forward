@@ -38,6 +38,10 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
   const doorArt = { src: artRoot + "yellow-door-threshold.webp", width: 1000, height: 1250, alt: "Violet pauses beside a luminous doorway with musical imagery beyond it.", caption: "The Yellow Door · fictional threshold concept; the destinations remain independent." };
   const departureArt = { src: artRoot + "wembley-crown-renunciation.webp", width: 1000, height: 1250, alt: "Violet and her companion walk hand in hand through an arch, leaving a crown behind on a checkerboard floor.", caption: "The Unclaimed Crown · their shared departure; your choice determines how they reached it." };
   const art = current === "room" || current === "replica" ? roomArt : current === "yellow_door" || current === "sick_soul" ? doorArt : current === "crown_end" || current === "crown_rejected" ? departureArt : contextArt;
+  const auditionArt = { src: artRoot + "violet-audition.webp", alt: "Violet reaches toward a coin on the audition contract. A lit doorway behind her is marked HOME.", caption: "A previous life: Violet at the audition table." };
+  const gardenArt = { src: artRoot + "violet-garden-gate.webp", alt: "Violet stands at an open iron garden gate in the present day.", caption: "Back in the present: the garden gate." };
+  const isFlashback = ["wolf_sigil", "old_audition", "old_coin", "sigil_return"].includes(current);
+  const sceneArt = current === "sigil_return" ? gardenArt : auditionArt;
   const navigation = /^(Return to|Go back|Revisit|Leave|Miss the sigil|I didn't find|The garden is inaccessible|Read again|Take the exit)/i;
   const isSecondary = (choice: Scene["choices"][number]) => navigation.test(choice.label) || (current === "wembley_junction" && ["festival", "empire", "exit"].includes(choice.next)) || (current === "yellow_door" && choice.next === "wembley_junction") || (current === "derry_threshold" && choice.next === "wembley_junction");
   const storyChoices = scene.choices.filter(choice => !isSecondary(choice));
@@ -71,6 +75,20 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       <p className="exit-scene-status" role="status">{atEnding ? "Story ending · choose what comes next" : "Your current scene"}</p>
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
+      {isFlashback && <figure className="exit-flashback-media">
+        {/* Static, optimized WebP files are served from the same host as the reader. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={sceneArt.src} alt={sceneArt.alt} width={current === "sigil_return" ? 944 : 960} height={current === "sigil_return" ? 532 : 540} decoding="async" />
+        <figcaption>{sceneArt.caption}</figcaption>
+        {(current === "wolf_sigil" || current === "old_coin") && <details key={current}>
+          <summary>{current === "wolf_sigil" ? "Watch the 5-second preview (shows Violet’s choice)" : "Watch the 5-second audition shot"}</summary>
+          <video controls playsInline preload="none" poster={auditionArt.src} aria-label="Violet’s audition, a silent production test" aria-describedby="violet-audition-description" width={768} height={432}>
+            <source src={artRoot + "violet-audition-preview.mp4"} type="video/mp4" />
+            <a href={artRoot + "violet-audition-preview.mp4"}>Open the audition clip</a>
+          </video>
+          <p id="violet-audition-description">Silent Root timing test: Violet lifts the coin and turns toward the door marked HOME as it closes. Watching is optional; all choices are available in the text.</p>
+        </details>}
+      </figure>}
       {video && <section className="exit-video" aria-label={video.title}><h3>{video.title}</h3>{video.warning && <p className="fy-disclaimer">Content note: {video.warning}</p>}{loadedVideo === current ? <iframe title={video.title} src={`https://www.youtube-nocookie.com/embed/${video.id}`} allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /> : <button className="button secondary" type="button" onClick={() => setLoadedVideo(current)}>Load video</button>}<p><a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">Watch on YouTube (new tab)</a> · Optional playback; loading connects to YouTube.</p></section>}
       {current === "sick_boi" && <p><a href="https://youtube.com/playlist?list=PLHbj3Gti2ieMOnRfdDEmwsUEd3KWtzyI8" target="_blank" rel="noopener noreferrer">Sick Boi film playlist (new tab)</a></p>}
       {(current === "sick_boi" || current === "sick_slaughter") && <details><summary>Clothing and merchandise (optional)</summary><p><a href="https://sickboi.com/" target="_blank" rel="noopener noreferrer">Sick Boi</a> · <a href="https://renmakesmerch.com/" target="_blank" rel="noopener noreferrer">Ren makes merch</a>. No purchase affects the story.</p></details>}
