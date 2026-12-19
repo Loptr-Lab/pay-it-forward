@@ -1,6 +1,7 @@
 export const dynamic = "force-static";
 const site = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"Pass the Mic: From a Sample Brief to Paid Work","path":"/field-notes/pass-the-mic/","description":"A 15-second music exercise and a concrete path from a first portfolio sample to one fairly scoped paid commission.","pubDate":"Sat, 19 Dec 2026 12:47:10 GMT"},
 {"title":"The Audience Makes the Difference","path":"/field-notes/the-audience-makes-the-difference/","description":"The Skinner Brothers, grassroots autism fundraising, and ethical routes from fandom to community, skills and optional paid work.","pubDate":"Thu, 17 Dec 2026 19:29:00 GMT"},
 {"title":"From Ghostwriter to Shared Stage","path":"/field-notes/from-ghostwriter-to-shared-stage/","description":"Independent Variable, musical homage, human recording rights, and an accessibility-first virtual concert proposal for the Atmosphere.","pubDate":"Mon, 14 Dec 2026 08:00:00 GMT"},
 {"title":"Plan B: Who Speaks for the Audience?","path":"/field-notes/who-speaks-for-the-audience/","description":"Turning ticketing frustration into collective audience representation, accessible participation and independent accountability.","pubDate":"Fri, 11 Dec 2026 14:00:00 GMT"},
