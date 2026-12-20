@@ -92,7 +92,7 @@ async function run() {
         assert.deepEqual(attemptedRequests.filter(url => /^https?:/.test(url)), [], label);
         page.off("request", recordRequest);
         await personal.click();
-        assert.equal(await player.count(), 0, label);
+        await player.waitFor({ state: "detached" });
         await personal.click();
         assert.equal(await sign.inputValue(), "", label);
         assert.equal(await house.inputValue(), "", label);
