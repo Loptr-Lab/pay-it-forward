@@ -14,6 +14,23 @@ type Scene = {
 export default function Pilot({ start, scenes, artworkSrc }: { start: string; scenes: Record<string, Scene>; artworkSrc: string }) {
   const [trail, setTrail] = useState<string[]>([start]);
   const [loadedVideo, setLoadedVideo] = useState<string | null>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    const jump = document.getElementById("exit-open-flashback");
+    function reopen(event: MouseEvent) {
+      if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (window.location.search !== "?scene=wolf-sigil" || window.location.hash !== "#play-story" || !scenes.wolf_sigil) return;
+      event.preventDefault();
+      flushSync(() => {
+        setLoadedVideo(null);
+        setTrail([start, "wolf_sigil"]);
+      });
+      heading.current?.focus();
+    }
+    jump?.addEventListener("click", reopen);
+    return () => jump?.removeEventListener("click", reopen);
+  }, [start, scenes]);
+
   useEffect(() => {
     const entry = new URLSearchParams(window.location.search).get("scene");
     const next = entry === "unwritten_sister" ? "unwritten_sister" : entry === "wolf-sigil" ? "wolf_sigil" : null;
@@ -25,7 +42,6 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       }
     }
   }, [start, scenes]);
-  const heading = useRef<HTMLHeadingElement>(null);
   const current = trail[trail.length - 1];
   const scene = scenes[current];
   const atEnding = scene.choices.length === 0;

@@ -443,15 +443,21 @@
 .exit-adventure .exit-nav nav{flex:1 1 24rem;justify-content:flex-end;gap:.25rem clamp(.8rem,2vw,1.5rem)}
 .exit-adventure .exit-nav nav a{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem;min-height:3rem;font-size:1rem;line-height:1.4;letter-spacing:normal;text-transform:none;color:var(--text);overflow-wrap:anywhere}
 .exit-adventure .exit-nav-note{font-size:.8em;color:var(--muted)}
-.exit-adventure .exit-hero{padding:clamp(1.6rem,4vw,3rem) max(5vw,calc((100% - 72rem)/2));background:radial-gradient(ellipse at 80% 30%,#3a102b 0,transparent 65%),var(--bg)}
+.exit-adventure .exit-hero{display:flex;flex-wrap:wrap;align-items:start;gap:clamp(1rem,3vw,2rem);padding:clamp(1.6rem,4vw,3rem) max(5vw,calc((100% - 72rem)/2));background:radial-gradient(ellipse at 80% 30%,#3a102b 0,transparent 65%),var(--bg)}
+.exit-adventure .exit-hero-copy{flex:1.4 1 28rem;min-width:0}
+.exit-adventure .exit-hero-flashback{flex:1 1 20rem;min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:1rem;background:var(--surface)}
+.exit-adventure .exit-hero-flashback img{display:block;width:100%;height:auto}
+.exit-adventure .exit-hero-flashback figcaption{padding:clamp(1rem,2vw,1.5rem);line-height:1.5;overflow-wrap:anywhere}
+.exit-adventure .exit-hero-flashback figcaption strong{display:block;font-size:1.2rem}
+.exit-adventure .exit-hero-flashback figcaption p{margin:.45rem 0 1rem;color:var(--muted)}
 .exit-adventure .exit-hero h1{font:500 clamp(2.5rem,6vw,5.4rem)/1.1 Georgia,"Times New Roman",serif;letter-spacing:normal;overflow-wrap:break-word;margin:.6rem 0 1rem}
 .exit-adventure .exit-hero h1 em{font-style:italic;font-weight:400;color:var(--accent)}
 .exit-adventure .exit-hero .eyebrow{font-size:.85rem;letter-spacing:.08em;line-height:1.5}
-.exit-adventure .experience-lede{font-size:clamp(1.1rem,2vw,1.35rem);max-width:62ch;line-height:1.6;margin:.8rem 0}
+.exit-adventure .experience-lede{font-size:clamp(1.1rem,2vw,1.35rem);max-width:none;line-height:1.6;margin:.8rem 0}
 .exit-adventure .exit-intro-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.2rem 0}
 .exit-adventure .button{align-items:center;justify-content:center;min-height:3rem;line-height:1.4;font-size:1rem;letter-spacing:normal;border-radius:.45rem;max-width:100%;overflow-wrap:anywhere;text-align:center}
 .exit-adventure .fy-disclaimer{font-size:.95rem;color:var(--muted);margin:.65rem 0}
-.exit-adventure .exit-context{max-width:70ch;margin-top:1rem}
+.exit-adventure .exit-context{margin-top:1rem}
 .exit-adventure details summary{cursor:pointer;min-height:3rem;padding:.6rem 0;line-height:1.5;overflow-wrap:anywhere;color:var(--text)}
 .exit-adventure details summary:focus-visible,.exit-adventure [tabindex="-1"]:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 .exit-adventure .exit-context p,.exit-adventure .exit-references p,.exit-adventure .exit-references li{line-height:1.65;color:var(--muted);overflow-wrap:anywhere}
