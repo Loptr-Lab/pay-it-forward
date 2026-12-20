@@ -46,6 +46,40 @@ export default function Home() {
       </section>
 
 
+      <section className="pilot-feature" id="your-first-15" aria-labelledby="first-fifteen-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">PLAY IT FORWARD · 2027</p>
+          <h2 id="first-fifteen-title">START WITH 15. <em>SCHEDULE 5.</em></h2>
+          <p className="pilot-lede">See the difference you made.</p>
+          <p>Pick one thing you can do in fifteen minutes for yourself, something you&apos;re making, or your community. Rename a file you keep losing. Save a rough musical idea. Draft a note about a streetlight that&apos;s out. Give yourself five minutes later to see what changed, or be done for today.</p>
+          <p>In Penny Marshall&apos;s <a href="https://www.loc.gov/item/prn-14-148/packard-campus-september-films/2014-08-18/"><cite>Jumpin&apos; Jack Flash</cite></a> (1986), Whoopi Goldberg plays Terry, a bank worker who receives a cryptic message on her computer and decides what to do with it. The Library of Congress identifies it as one of the early films to put online communication at the center of the plot. To us, Terry makes the point: the person at the keyboard matters more than the machine.</p>
+          <p>Off-screen, Goldberg, Billy Crystal and Robin Williams used comedy to draw attention and raise support for people experiencing homelessness through <a href="https://www.comicrelief.org/press/comic-relief-us-hosts-comic-relief-live-a-star-studded-evening-of-laughter-music-and-entertainment-for-good">Comic Relief US</a>. Our small version of that invitation starts with whatever time you have. It doesn&apos;t have to be time for us.</p>
+          <div className="pilot-actions">
+            <Link className="button primary" href="/adventure/#make-an-adventure">BUILD YOUR OWN ADVENTURE <span aria-hidden="true">↗</span></Link>
+          </div>
+          <p className="disclaimer">Try it manually today. PIXIE&apos;s action card and scheduling are still in development. No membership, purchase, or volunteering required.</p>
+        </div>
+        <article className="route-card">
+          <p className="eyebrow">FROM THE ARCHIVE</p>
+          <h3>Whoopi Goldberg on volunteering</h3>
+          <div className="music-video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/6k1OmwCNLUQ"
+              title="Archived volunteering public service announcement featuring Whoopi Goldberg"
+              width={560}
+              height={315}
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <p><a className="text-link" href="https://www.youtube.com/watch?v=6k1OmwCNLUQ">Watch the archived PSA on YouTube <span aria-hidden="true">↗</span></a></p>
+          <p>The PSA encourages people to give some of their time to others. It is not the source of our fifteen-minute format. You don&apos;t need to watch it to try the exercise.</p>
+          <p className="disclaimer">Historical reference. No affiliation with or endorsement by Whoopi Goldberg or Comic Relief US.</p>
+        </article>
+      </section>
+
       <BandcampFridayEvent />
 
       <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
