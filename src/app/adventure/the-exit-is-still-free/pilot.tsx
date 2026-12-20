@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { portals, videos } from "./routes";
+import PersonalSignal from "./personal-signal";
 
 type Scene = {
   title: string;
@@ -100,6 +101,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
           <source src={artRoot + "violet-home-signal.mp3"} type="audio/mpeg" />
           <a href={artRoot + "violet-home-signal.mp3"}>Open the optional Home signal audio</a>
         </audio>
+        <PersonalSignal />
       </aside>}
       {isFlashback && <figure className="exit-flashback-media">
         {/* Static, optimized WebP files are served from the same host as the reader. */}
