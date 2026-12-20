@@ -7,7 +7,7 @@ export default function RepairingBabel() {
   const [help, setHelp] = useState(false);
 
   return (
-    <details className="exit-home-signal">
+    <details className="exit-home-signal exit-babel">
       <summary>Repairing Babel (optional language exercise)</summary>
       <p>Violet spots a scrap from the missing Rojo Ledger page. Its words echo the lettering on the sigil. You can skip this and use any of the normal story choices.</p>
       <fieldset>

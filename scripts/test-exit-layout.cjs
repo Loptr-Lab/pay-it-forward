@@ -52,6 +52,10 @@ async function run() {
         await babel.press("Enter");
         const exercise = reader.locator("details").filter({ has: babel });
         assert.equal(await exercise.getByRole("radio", { name: "English translation" }).isChecked(), true, label);
+        const targets = await exercise.locator("label").evaluateAll(labels =>
+          labels.map(label => { const {top, bottom, height} = label.getBoundingClientRect(); return {top, bottom, height}; }));
+        assert.equal(targets.length, 3, label);
+        assert.ok(targets.every((target, idx) => target.height >= 44 && (idx === 0 || target.top >= targets[idx - 1].bottom)), label);
         const translation = exercise.getByText("The door is still open.", { exact: false });
         assert.equal(await translation.isVisible(), true, label);
         await exercise.getByRole("radio", { name: "Guided practice" }).check();
