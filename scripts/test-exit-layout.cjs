@@ -50,7 +50,7 @@ async function run() {
         const babel = reader.getByText("Repairing Babel (optional language exercise)", { exact: true });
         await babel.focus();
         await babel.press("Enter");
-        const exercise = reader.locator("details").filter({ has: babel });
+        const exercise = reader.locator("details.exit-babel");
         assert.equal(await exercise.getByRole("radio", { name: "English translation" }).isChecked(), true, label);
         const targets = await exercise.locator("label").evaluateAll(labels =>
           labels.map(label => { const {top, bottom, height} = label.getBoundingClientRect(); return {top, bottom, height}; }));
