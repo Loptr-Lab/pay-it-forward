@@ -46,6 +46,48 @@ export default function Home() {
       </section>
 
 
+      <section className="pilot-feature" id="your-first-15" aria-labelledby="first-fifteen-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">PLAY IT FORWARD · 2027</p>
+          <h2 id="first-fifteen-title">START WITH 15. <em>SCHEDULE 5.</em></h2>
+          <p className="pilot-lede">You reach a certain age with your wits about you. What do you want to do with what you know?</p>
+          <p>By now you know which problem is worth your time, and which one isn&apos;t yours to carry. Take fifteen minutes for something you choose: pass on a trick you learned the hard way, make a first move on a story you&apos;ve been carrying, or write down what would make an entrance easier to find. Give yourself five minutes later to see what changed, or be done for today.</p>
+          <p>Start on the Enterprise bridge. Nichelle Nichols played <a href="https://www.startrek.com/news/star-trek-magazine-31-preview">Nyota Uhura, a Starfleet communications officer whose expertise took her from interpreting signals to taking the helm and, in one crisis, command</a>. She went on to greater responsibility at Starfleet Academy. The communications chair wasn&apos;t decoration. Knowing what a message meant, who needed to hear it, and what to do next was part of keeping the ship safe.</p>
+          <p>Whoopi Goldberg saw Uhura as a child and pursued a role on <cite>Star Trek: The Next Generation</cite>. <a href="https://www.startrek.com/news/listening-to-the-universe-the-el-aurians">Gene Roddenberry rewrote Guinan for her.</a> Guinan is a centuries-old listener whose history with Picard is still partly a mystery. Uhura showed what a Black woman could do with authority on the bridge. Guinan showed what she could do with judgment earned over a lifetime, without having to explain herself.</p>
+          <p>There&apos;s a real-world bridge, too: <a href="https://www.nasa.gov/history/55-years-ago-star-trek-debuts-begins-an-enduring-relationship-with-nasa/">NASA hired Nichols to encourage women and minorities to apply to the astronaut corps</a>. People who saw a place for themselves on screen got a real invitation to take a first step.</p>
+          <p>In Penny Marshall&apos;s <a href="https://www.loc.gov/item/prn-14-148/packard-campus-september-films/2014-08-18/"><cite>Jumpin&apos; Jack Flash</cite></a> (1986), Whoopi Goldberg plays Terry, a bank worker who receives a cryptic message on her computer and decides what to do with it. The Library of Congress identifies it as one of the early films to put online communication at the center of the plot. We love Terry because she has the wit to decide what the message is worth, and what she&apos;s willing to do about it. The machine doesn&apos;t supply that judgment. Neither does PIXIE.</p>
+          <p>The thread keeps going. Zoë Saldaña brings her own reading to <a href="https://www.startrek.com/en-un/news/zen-of-zoe-saldana-kelvin-uhura">Uhura in the Kelvin films</a>; as <a href="https://www.avatar.com/movies/avatar/">Neytiri in <cite>Avatar</cite></a>, she is the one who knows Pandora when a stranger arrives. In <a href="https://www.legendary.com/film/dune-part-two/"><cite>Dune: Part Two</cite></a>, Zendaya&apos;s Chani knows Arrakis and won&apos;t hand her judgment over to a prophecy. These are different worlds, but each asks whose knowledge counts and who gets to decide what happens next.</p>
+          <details>
+            <summary>What it would mean to give Storm her due</summary>
+            <p>Halle Berry&apos;s Storm is a reminder that putting a Black woman on screen is not the same as giving her a say in the story. Director Matthew Vaughn <a href="https://www.youtube.com/watch?v=Y03YwrUyI3A">recalled</a> seeing a draft of <cite>X-Men: The Last Stand</cite> that gave Storm an opening scene he was told would be dropped after Berry signed. <a href="https://x.com/halleberry/status/1842631728877429190">Berry publicly thanked him for speaking up.</a> That is Vaughn&apos;s account, not an independently established finding. Our hope for <a href="https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/">Kevin Feige and Marvel Studios</a>: if they invite Berry back, start by asking what she wants for Storm, and give her a meaningful creative role if she wants one. A cameo alone isn&apos;t the repair.</p>
+          </details>
+          <p>Off-screen, Goldberg, Billy Crystal and Robin Williams used comedy to draw attention and raise support for people experiencing homelessness through <a href="https://www.comicrelief.org/press/comic-relief-us-hosts-comic-relief-live-a-star-studded-evening-of-laughter-music-and-entertainment-for-good">Comic Relief US</a>. What we take from her is the example of using what you&apos;ve learned without letting anyone else claim your time. You can spend these minutes on your own life. They don&apos;t have to be for us.</p>
+          <div className="pilot-actions">
+            <Link className="button primary" href="/adventure/#make-an-adventure">BUILD YOUR OWN ADVENTURE <span aria-hidden="true">↗</span></Link>
+          </div>
+          <p className="disclaimer">Try it manually today. PIXIE&apos;s action card and scheduling are still in development. No membership, purchase, or volunteering required.</p>
+        </div>
+        <article className="route-card">
+          <p className="eyebrow">FROM THE ARCHIVE</p>
+          <h3>Whoopi Goldberg on volunteering</h3>
+          <div className="music-video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/6k1OmwCNLUQ"
+              title="Archived volunteering public service announcement featuring Whoopi Goldberg"
+              width={560}
+              height={315}
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <p><a className="text-link" href="https://www.youtube.com/watch?v=6k1OmwCNLUQ">Watch the archived PSA on YouTube <span aria-hidden="true">↗</span></a></p>
+          <p>The PSA encourages people to give some of their time to others. It is not the source of our fifteen-minute format. You don&apos;t need to watch it to try the exercise.</p>
+          <p className="disclaimer">Historical reference. No affiliation with or endorsement by Whoopi Goldberg or Comic Relief US.</p>
+        </article>
+      </section>
+
       <BandcampFridayEvent />
 
       <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
