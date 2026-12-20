@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Playwright is installed outside the project on CI and resolved through NODE_PATH. */
 const assert = require("node:assert/strict");
 const { chromium } = require("playwright");
 
