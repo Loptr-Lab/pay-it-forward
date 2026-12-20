@@ -46,8 +46,18 @@ async function run() {
         await page.waitForURL("**/?scene=wolf-sigil#play-story");
         await sigil.waitFor();
         await page.waitForFunction(() => document.activeElement === document.querySelector("#play-story h2"));
+        const transmission = reader.getByRole("complementary", { name: "Incoming transmission · Home" });
+        await transmission.getByText("Violet, this is Home. The key still works from your side.").waitFor();
+        const cue = transmission.locator("audio");
+        assert.equal(await cue.evaluate((audio) => audio.controls && audio.paused && !audio.autoplay && audio.preload === "none" && audio.getBoundingClientRect().right <= window.innerWidth), true, label);
+        const source = await cue.locator("source").getAttribute("src");
+        assert.ok(source, label);
+        const sound = await page.request.get(new URL(source, url).href);
+        assert.equal(sound.status(), 200, label);
+        assert.match(sound.headers()["content-type"], /audio\/mpeg/, label);
         await reader.getByRole("button", { name: "Skip the memory and follow the garden path." }).click();
         await reader.getByRole("heading", { name: "The Secret Garden" }).waitFor();
+        assert.equal(await cue.count(), 0, label);
         await open.press("Enter");
         await sigil.waitFor();
         await page.waitForFunction(() => document.activeElement === document.querySelector("#play-story h2"));

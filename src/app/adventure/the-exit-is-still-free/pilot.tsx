@@ -91,6 +91,16 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
       <p className="exit-scene-status" role="status">{atEnding ? "Story ending · choose what comes next" : "Your current scene"}</p>
       <h2 ref={heading} tabIndex={-1}>{scene.title}</h2>
       <p>{scene.text}</p>
+      {current === "wolf_sigil" && <aside className="exit-home-signal" aria-labelledby="exit-home-signal-title">
+        <h3 id="exit-home-signal-title">Incoming transmission · Home</h3>
+        <p>At the sigil, Violet pauses over a loose contact. Three soft tones come through on the maintenance channel. PIXIE puts the message on screen.</p>
+        <p><q>Violet, this is Home. The key still works from your side.</q></p>
+        <p id="exit-home-signal-note">Optional five-second signal. There’s no spoken audio, and listening doesn’t unlock or change any choice.</p>
+        <audio controls preload="none" aria-label="Play the three-tone Home signal" aria-describedby="exit-home-signal-note">
+          <source src={artRoot + "violet-home-signal.mp3"} type="audio/mpeg" />
+          <a href={artRoot + "violet-home-signal.mp3"}>Open the optional Home signal audio</a>
+        </audio>
+      </aside>}
       {isFlashback && <figure className="exit-flashback-media">
         {/* Static, optimized WebP files are served from the same host as the reader. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
