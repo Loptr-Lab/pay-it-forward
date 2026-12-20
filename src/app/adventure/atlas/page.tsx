@@ -68,6 +68,10 @@ export default function AdventureAtlas() {
       </ol></details>
       <div className="route-cards route-cards-balanced"><article className="route-card"><h3>Companion evidence lab</h3><p><a href="https://ibloud.github.io/violets-revenge/story/">Violet’s Revenge: The Forensics Trail</a> is a separate non-canon exercise in evaluating three sources. No mandatory completion or shared story state.</p></article><article className="route-card"><h3>Explore the wider portfolio</h3><p><a href="https://ibloud.github.io/sitemap/">Loptr Lab world map</a> connects the independent games, screen proposals, creator resources and research evidence. This is a project selector, not a claim of integrated gameplay.</p></article></div>
     </section>
+    <section className="route-stops" aria-labelledby="atlas-signal">
+      <h2 id="atlas-signal">The Hidden Atmosphere</h2>
+      <p><Link href="/field-notes/map-of-gossip/">Follow the Signal in the Map of Gossip</Link>: a sourced guide to how clips travel and an optional route back to the Wolf’s Tavern flashback. This layer connects reading and play without changing the adventure or treating public timelines as story evidence.</p>
+    </section>
     <section className="route-stops" aria-labelledby="atlas-lineage">
       <h2 id="atlas-lineage">Design lineage · Battle the Beast</h2>
       <p><a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> documents the earlier interactive story atlas and Ink prototype. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/story/battle-the-beast.ink">playable source</a> uses a fountain threshold, musical navigation, memory and returning to a junction. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/src/data.js">story atlas</a> identifies travel between realms as a narrative infrastructure. These are precedents for the secret-door and realm-transition design, not proof of a current franchise crossover.</p>
