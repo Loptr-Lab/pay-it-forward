@@ -47,6 +47,21 @@ async function run() {
         await page.waitForURL("**/?scene=wolf-sigil#play-story");
         await sigil.waitFor();
         await page.waitForFunction(() => document.activeElement === document.querySelector("#play-story h2"));
+        const babel = reader.getByText("Repairing Babel (optional language exercise)", { exact: true });
+        await babel.focus();
+        await babel.press("Enter");
+        const exercise = reader.locator("details").filter({ has: babel });
+        assert.equal(await exercise.getByRole("radio", { name: "English translation" }).isChecked(), true, label);
+        const translation = exercise.getByText("The door is still open.", { exact: false });
+        assert.equal(await translation.isVisible(), true, label);
+        await exercise.getByRole("radio", { name: "Guided practice" }).check();
+        await exercise.getByText("Try swapping just the noun:", { exact: false }).waitFor();
+        assert.equal(await translation.isVisible(), false, label);
+        await exercise.getByRole("radio", { name: "Spanish immersion" }).check();
+        assert.equal(await exercise.locator("[lang=es]", { hasText: "La puerta sigue abierta" }).first().isVisible(), true, label);
+        await exercise.getByRole("button", { name: "Reveal translation help" }).press("Enter");
+        assert.equal(await translation.isVisible(), true, label);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, label);
         const transmission = reader.getByRole("complementary", { name: "Incoming transmission · Home" });
         await transmission.getByText("Violet, this is Home. The key still works from your side.").waitFor();
         const cue = transmission.locator("audio");
@@ -99,9 +114,12 @@ async function run() {
         await reader.getByRole("button", { name: "Skip the memory and follow the garden path." }).click();
         await reader.getByRole("heading", { name: "The Secret Garden" }).waitFor();
         assert.equal(await cue.count(), 0, label);
+        assert.equal(await babel.count(), 0, label);
         await open.press("Enter");
         await sigil.waitFor();
         await page.waitForFunction(() => document.activeElement === document.querySelector("#play-story h2"));
+        await babel.click();
+        assert.equal(await exercise.getByRole("radio", { name: "English translation" }).isChecked(), true, label);
         console.log(`${label}: aligned, ${sideBySide ? "two columns" : "stacked"}, one CSS, keyboard route and re-entry passed`);
       } finally {
         await page.close();

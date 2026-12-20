@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { portals, videos } from "./routes";
+import RepairingBabel from "./repairing-babel";
 import PersonalSignal from "./personal-signal";
 
 type Scene = {
@@ -103,6 +104,7 @@ export default function Pilot({ start, scenes, artworkSrc }: { start: string; sc
         </audio>
         <PersonalSignal />
       </aside>}
+      {current === "wolf_sigil" && <RepairingBabel />}
       {isFlashback && <figure className="exit-flashback-media">
         {/* Static, optimized WebP files are served from the same host as the reader. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -34,3 +34,9 @@ Landing page, adventure selector, sample city quest, music discovery prompts, an
 ## Status
 
 Scaffold and initial prototype in progress. No official endorsement or integration is implied.
+
+### Repairing Babel (Wolf’s Tavern prototype)
+
+The existing Wolf’s Tavern sigil scene in *The Exit Is Still Open* contains one optional fiction-based Spanish exercise. It uses the same route and choices: translation is the default, guided practice questions how the wording changes, and Spanish immersion hides English until requested. The player can leave normally without answering. It has no score, personal inputs, audio, network calls, or persistence, and Spanish cues carry language tags. Browser coverage for keyboard opening, help, normal exit and re-entry lives in `scripts/test-exit-layout.cjs`. A native iPad VoiceOver session is still needed to verify pronunciation and controls.
+
+Related review work: [Training PR #102](https://github.com/Loptr-Lab/training/pull/102).
