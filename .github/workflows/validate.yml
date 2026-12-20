@@ -123,6 +123,7 @@ jobs:
           python3 -m http.server 4173 --directory "$GITHUB_WORKSPACE/out" --bind 127.0.0.1 > "$RUNNER_TEMP/pif-preview.log" 2>&1 &
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/every-day/ >/dev/null && break; sleep 1; done
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-every-day-layout.cjs
+          NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-exit-layout.cjs
       - name: Preserve responsive layout evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import Pilot from "./pilot";
 
@@ -44,14 +45,24 @@ export default function PilotPage() {
     </header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Every Day", href: "/every-day/" }, { label: "The Exit Is Still Free", href: "/adventure/the-exit-is-still-free/" }]} />
     <section className="fy-hero exit-hero" aria-labelledby="exit-title">
-      <p className="eyebrow">50 Ways to Leave Another · Play It Forward</p>
-      <h1 id="exit-title">The Exit <em>Is Still Free</em></h1>
-      <p className="experience-lede">A key, a secret garden and a choice. Follow the narrator’s field notes from Room #5, or take the illustrated clue. Decide when to leave.</p>
-      <div className="exit-intro-actions"><a className="button primary" href="#play-story">Begin the adventure</a><Link className="button secondary" href="/tour-resilience/london/">London side quest</Link></div>
-      <p className="fy-disclaimer">Interactive prototype · No booking, purchase, sign-in or venue access required.</p>
-      <details className="exit-context"><summary>About the story and its real-world setting</summary>
-        <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. Both the Room #5 key and PIXIE’s illustrated copy can open the same optional memory, The Exit Is Still Open. Neither the flashback nor the garden requires a booking, private access, or a real-world object. You can also miss the discovery entirely and move on to another adventure. Play the full route here, or use the London side quest to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
-      </details>
+      <div className="exit-hero-copy">
+        <p className="eyebrow">50 Ways to Leave Another · Play It Forward</p>
+        <h1 id="exit-title">The Exit <em>Is Still Free</em></h1>
+        <p className="experience-lede">A key, a secret garden and a choice. Follow the narrator’s field notes from Room #5, or take the illustrated clue. Decide when to leave.</p>
+        <div className="exit-intro-actions"><a className="button primary" href="#play-story">Begin the adventure</a><Link className="button secondary" href="/tour-resilience/london/">London side quest</Link></div>
+        <p className="fy-disclaimer">Interactive prototype · No booking, purchase, sign-in or venue access required.</p>
+        <details className="exit-context"><summary>About the story and its real-world setting</summary>
+          <p>Room #5 and the Secret Garden come from a real stay. The mark on the key, the sigil and the realm beyond it belong to the fictional treatment. Both the Room #5 key and PIXIE’s illustrated copy can open the same optional memory, The Exit Is Still Open. Neither the flashback nor the garden requires a booking, private access, or a real-world object. You can also miss the discovery entirely and move on to another adventure. Play the full route here, or use the London side quest to explore the area in person. No booking, purchase or venue access is needed to finish.</p>
+        </details>
+      </div>
+      <figure className="exit-hero-flashback">
+        <Image src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/story-art/violet-audition.webp`} width={960} height={540} loading="eager" alt="Violet reaches for a coin at the audition table, beside a doorway marked HOME." />
+        <figcaption>
+          <strong>The Exit Is Still Open</strong>
+          <p>An optional flashback at Wolf’s Tavern, inside this adventure.</p>
+          <a className="button secondary" id="exit-open-flashback" href="?scene=wolf-sigil#play-story">Open the flashback</a>
+        </figcaption>
+      </figure>
     </section>
     <Pilot start={start} scenes={scenes} artworkSrc={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} />
     <section className="fy-story-wrap exit-references" aria-labelledby="exit-references-title">
