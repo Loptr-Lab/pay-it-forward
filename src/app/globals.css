@@ -443,7 +443,7 @@
 .exit-adventure .exit-nav nav{flex:1 1 24rem;justify-content:flex-end;gap:.25rem clamp(.8rem,2vw,1.5rem)}
 .exit-adventure .exit-nav nav a{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem;min-height:3rem;font-size:1rem;line-height:1.4;letter-spacing:normal;text-transform:none;color:var(--text);overflow-wrap:anywhere}
 .exit-adventure .exit-nav-note{font-size:.8em;color:var(--muted)}
-.exit-adventure .exit-hero{display:flex;flex-wrap:wrap;align-items:start;gap:clamp(1rem,3vw,2rem);padding:clamp(1.6rem,4vw,3rem) max(5vw,calc((100% - 72rem)/2));background:radial-gradient(ellipse at 80% 30%,#3a102b 0,transparent 65%),var(--bg)}
+.exit-adventure .exit-hero{display:flex;flex-wrap:wrap;align-items:flex-start;gap:clamp(1rem,3vw,2rem);padding:clamp(1.6rem,4vw,3rem) max(5vw,calc((100% - 72rem)/2));background:radial-gradient(ellipse at 80% 30%,#3a102b 0,transparent 65%),var(--bg)}
 .exit-adventure .exit-hero-copy{flex:1.4 1 28rem;min-width:0}
 .exit-adventure .exit-hero-flashback{flex:1 1 20rem;min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:1rem;background:var(--surface)}
 .exit-adventure .exit-hero-flashback img{display:block;width:100%;height:auto}
