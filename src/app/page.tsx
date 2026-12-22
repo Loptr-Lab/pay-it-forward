@@ -1,7 +1,9 @@
 import Link from "next/link";
+import Image from "next/image";
 import { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
 
+const campaignPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/campaign/2027`;
 const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-it-forward-trailer`;
 
 export default function Home() {
@@ -12,7 +14,7 @@ export default function Home() {
         <nav className="campaign-main-nav" aria-label="Main navigation">
           <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a><Link href="/playtest/">Community playtest</Link></div></details>
           <details><summary>Music</summary><div><a href="#tour">All nine artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
-          <details><summary>2027</summary><div><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
+          <details><summary>2027</summary><div><a href="#15-for-5">15 for 5</a><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
           <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
         </nav>
       </header>
@@ -46,6 +48,25 @@ export default function Home() {
       </section>
 
 
+      <section className="pilot-feature" id="15-for-5" aria-labelledby="revolution-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">PLAY IT FORWARD · A NEW YEAR&apos;S INVITATION</p>
+          <h2 id="revolution-title">ARE YOU READY<br /><em>FOR 2027?</em></h2>
+          <p className="pilot-lede">Welcome to the Revolution. One person can change a life. Theirs.</p>
+          <p>Take 15 seconds to choose how you want to spend the next five minutes. Listen, move, make, learn, rest or share something you know. Space is the freedom to exist without having to perform, explain yourself, or become what someone else needs. Start where you are. It gets better.</p>
+          <div className="pilot-actions">
+            <a className="button primary" href={`${campaignPath}/welcome-to-the-revolution.pdf`} download>FREE CAMPAIGN PACKET (PDF) <span aria-hidden="true">↓</span></a>
+            <a className="button secondary" href={`${campaignPath}/15-for-5.png`} download>SHARE THE ACTION CARD (PNG) <span aria-hidden="true">↓</span></a>
+          </div>
+          <p>With gratitude to Whoopi Goldberg, Billy Crystal, the late Robin Williams, and the performers, crews, organizers and volunteers who made room for others. An independent tribute and invitation; no endorsement or affiliation is implied.</p>
+          <a className="text-link" href="#your-first-15">The wisdom in the room · our inspiration <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure className="wembley-feature-art">
+          <Image src={`${campaignPath}/15-for-5.png`} width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs. Welcome to the Revolution." />
+          <figcaption>Choose something that feels like you. No sign-up, purchase or obligation to share.</figcaption>
+        </figure>
+      </section>
+
       <section className="pilot-feature" id="your-first-15" aria-labelledby="first-fifteen-title">
         <div className="pilot-copy">
           <p className="eyebrow">PLAY IT FORWARD · A TRIBUTE TO WHOOPI GOLDBERG</p>
@@ -54,7 +75,7 @@ export default function Home() {
           <p>Whoopi Goldberg&apos;s Guinan sits at the center of the Enterprise&apos;s diplomacy without needing the captain&apos;s chair. People come to her when rank and protocol can&apos;t tell them what to do. She listens long enough to ask the question they&apos;ve missed.</p>
           <div className="pilot-actions">
             <a className="button primary" href="#what-we-leave-behind">WHAT WE LEAVE BEHIND <span aria-hidden="true">↓</span></a>
-            <a className="button secondary" href="#start-with-15">START WITH 15 <span aria-hidden="true">↓</span></a>
+            <a className="button secondary" href="#start-with-15">OPTIONAL 15-MINUTE EXERCISE <span aria-hidden="true">↓</span></a>
           </div>
         </div>
         <article className="route-card" aria-labelledby="whoopi-psa-title">
@@ -73,7 +94,7 @@ export default function Home() {
             />
           </div>
           <p><a className="text-link" href="https://www.youtube.com/watch?v=6k1OmwCNLUQ">Watch the archived PSA on YouTube <span aria-hidden="true">↗</span></a></p>
-          <p>The PSA asks people to give time to others. Our fifteen-minute exercise is separate, and you can try it without watching. No endorsement or affiliation is implied.</p>
+          <p>The PSA asks people to give time to others. Our 15-for-5 invitation and optional fifteen-minute exercise are separate, and you can try either without watching. No endorsement or affiliation is implied.</p>
         </article>
       </section>
 
