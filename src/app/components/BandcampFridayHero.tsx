@@ -33,7 +33,7 @@ export default function BandcampFridayHero() {
   return (
     <Link className="bandcamp-hero" href="#event">
       <span className="event-kicker">{active ? "BANDCAMP FRIDAY · TODAY (PACIFIC TIME)" : "INDEPENDENT MUSIC · 2027"}</span>
-      <strong>ARE YOU READY FOR 2027?</strong>
+      <strong>HELLO, EVERY DAY. MAKE TIME FOR THE MUSIC.</strong>
       <span className="event-date">{next ? (active ? "Today · " : "Next · ") + formatDate(next) : loaded ? "2027 schedule complete · support every day" : "See the confirmed 2027 dates"}</span>
       <span aria-hidden="true">↗</span>
     </Link>
@@ -46,7 +46,7 @@ export function BandcampFridayEvent() {
     <div className="campaign-intro-grid">
     <div className="campaign-intro-copy">
     <p className="eyebrow">PLAY IT FORWARD · 2026 IN REVIEW / 2027 OUTLOOK</p>
-    <h2 id="campaign-2027-title">ARE YOU READY<br/><em>FOR 2027?</em></h2>
+    <h2 id="campaign-2027-title">HELLO, EVERY DAY.<br/><em>MAKE TIME FOR THE MUSIC.</em></h2>
     <p className="event-date">{next ? (active ? "BANDCAMP FRIDAY TODAY · " : "NEXT BANDCAMP FRIDAY · ") + formatDate(next) : loaded ? "2027 SCHEDULE COMPLETE" : "BANDCAMP FRIDAY · 2027 SCHEDULE"}</p>
     <p>Discover what independent artists built in 2026, follow their next chapter, and choose how to support them. Bandcamp waives its revenue share on announced Bandcamp Fridays; processing fees may still apply. Listening, sharing and buying remain separate choices.</p>
     <details className="campaign-schedule"><summary>View all eight 2027 Bandcamp Friday dates</summary><ul>{DATES.map(date => <li key={date}><time dateTime={date}>{formatDate(date)}</time></li>)}</ul><p>Dates follow Pacific time. <a href={SOURCE}>Official Bandcamp announcement ↗</a></p></details>
