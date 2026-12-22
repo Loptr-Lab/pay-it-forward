@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title="When the Artist Opens the Door, Does the Industry Let People In?";
 const description="Ren’s Wembley inclusion goals, HeartSupport’s peer-support model, practical concert safety and the evolution from box-office queues to digital gatekeepers.";
-const canonical="https://loptr-lab.github.io/pay-it-forward/field-notes/when-the-artist-opens-the-door/";
-export const metadata: Metadata={title:title+" | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title,description,url:canonical,type:"article",publishedTime:"2026-12-15"}};
+const canonical=SITE_ORIGIN + "/field-notes/when-the-artist-opens-the-door/";
+export const metadata: Metadata=definePageMetadata({title:title+" | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title,description,url:canonical,type:"article",publishedTime:"2026-12-15"}});
 export default function Page(){return <main className="field-notes"><header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/tour-resilience/">Tour resilience</Link></nav></header><article className="editorial-article editorial-article-spaced">
 <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 026 · MEDIA DISCUSSION</p><h1>{title}</h1><p>Dominique Devereaux / I. B. Loud · <time dateTime="2026-12-15">December 15, 2026</time></p>
 <p className="editorial-lede-fluid">A sellout measures demand. It does not measure whether everyone had a fair, accessible and safely supported opportunity to participate.</p>

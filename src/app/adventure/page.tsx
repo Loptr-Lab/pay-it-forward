@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Image from "next/image";
 import wildWebArtwork from "../../../public/images/IMG_3585.png";
@@ -6,9 +7,9 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/adventure/";
+const canonical = SITE_ORIGIN + "/adventure/";
 const description = "Build a self-paced adventure around independent music, art, nature, local culture, creative skills and community. Explore 2027 dates or start anywhere, including at home.";
-export const metadata: Metadata = { title: "Build Your Adventure", description, alternates: { canonical }, openGraph: { title: "Build Your Adventure · PLAY IT FORWARD", description, url: canonical, type: "website" } };
+export const metadata: Metadata = definePageMetadata({ title: "Build Your Adventure", description, alternates: { canonical }, openGraph: { title: "Build Your Adventure · PLAY IT FORWARD", description, url: canonical, type: "website" } });
 
 export default function AdventurePage() {
   return <main className="experience-page">

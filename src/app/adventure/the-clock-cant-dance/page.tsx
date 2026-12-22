@@ -1,17 +1,18 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import LindyArchiveVideo from "../../components/LindyArchiveVideo";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/adventure/the-clock-cant-dance/";
+const canonical = SITE_ORIGIN + "/adventure/the-clock-cant-dance/";
 const description = "Violet’s self-paced Lindy Hop dance challenge: discover Harlem’s swing history, learn solo or partner steps, and create to The Clock Can't Dance.";
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "The Clock Can't Dance — Violet's Dance Challenge",
   description,
   alternates: { canonical },
   openGraph: { title: "The Clock Can't Dance · PLAY IT FORWARD", description, url: canonical, type: "website" },
-};
+});
 
 const lessons = [
   { title: "Start with the pulse", body: "Learn the fundamentals with Temujin Gill and Wendy Steatham. Greenwich Dance also offers an audio-described version.", url: "https://greenwichdance.org.uk/whats-on/online-lindy-hop-tutorial-1-introduction-to-lindy-hop/", label: "Free introduction · audio-described option" },

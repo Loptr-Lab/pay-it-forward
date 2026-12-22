@@ -1,9 +1,10 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const path="/artists/token/";
-export const metadata: Metadata={title:"Mortis by Candlelight — For Token | PLAY IT FORWARD",description:"A personal dedication about a death doula, a student, faith, remembrance and beginning another chapter through DUET.",alternates:{canonical:"https://loptr-lab.github.io/pay-it-forward"+path}};
+export const metadata: Metadata=definePageMetadata({title:"Mortis by Candlelight — For Token | PLAY IT FORWARD",description:"A personal dedication about a death doula, a student, faith, remembrance and beginning another chapter through DUET.",alternates:{canonical:SITE_ORIGIN+path}});
 export default function Token(){return <main className="experience-page artist-adventure">
 <header className="experience-nav"><Link className="wordmark" href="/">PIF<span aria-hidden="true">✳</span></Link><nav aria-label="Main navigation"><Link href="/#tour">Artists</Link><Link href="/field-notes/">Field Notes</Link><Link href="/every-day/">Hello, Every Day</Link></nav></header>
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Token",href:path}]}/>

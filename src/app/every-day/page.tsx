@@ -1,13 +1,14 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import ThreadsEmbed from "./ThreadsEmbed";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
-export const metadata = {
+export const metadata = definePageMetadata({
   title: "Every Day · Connect, Play, Learn, Earn",
   description: "Find music-led adventures, community connections, accessible playtesting with GameXcel and practical fan opportunity pathways.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/every-day/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/every-day/" },
+});
 
 export default function EveryDayPage() {
   return <main className="experience-page every-day-page" id="main">

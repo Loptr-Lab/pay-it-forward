@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
 const path = "/field-notes/there-can-be-more-than-one/";
-export const metadata: Metadata = { title: "There Can Be More Than One | PLAY IT FORWARD", description: "Two initiatives, one shared name: what music fundraising reveals about competition, cooperation and the cost of putting people first.", alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward"+path } };
+export const metadata: Metadata = definePageMetadata({ title: "There Can Be More Than One | PLAY IT FORWARD", description: "Two initiatives, one shared name: what music fundraising reveals about competition, cooperation and the cost of putting people first.", alternates: { canonical: SITE_ORIGIN+path } });
 
 export default function ThereCanBeMoreThanOne(){return <main className="field-notes">
 <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>

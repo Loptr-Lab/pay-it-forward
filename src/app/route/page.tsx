@@ -1,9 +1,10 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import TourStopGroups from "../components/TourStopGroups";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "NOT A TOY Tour Map", description: "Explore tour cities for local music, art, tattoo culture, food, quiet places, and public transit to venues.", alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/route/" } };
+export const metadata: Metadata = definePageMetadata({ title: "NOT A TOY Tour Map", description: "Explore tour cities for local music, art, tattoo culture, food, quiet places, and public transit to venues.", alternates: { canonical: SITE_ORIGIN + "/route/" } });
 
 
 import { tourStops } from "../music/tour-stops";

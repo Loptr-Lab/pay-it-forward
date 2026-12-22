@@ -1,18 +1,19 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "After the Momentum: What an Independent Tour Can Build | PLAY IT FORWARD",
   description: "Field notes on independent touring, direct audience relationships and infrastructure, using Token and Never Too Different as a discussion case.",
-  openGraph: { title: "After the Momentum", description: "What an independent touring artist can build beyond the next release.", url: "https://loptr-lab.github.io/pay-it-forward/field-notes/after-the-momentum/", type: "article" },
+  openGraph: { title: "After the Momentum", description: "What an independent touring artist can build beyond the next release.", url: SITE_ORIGIN + "/field-notes/after-the-momentum/", type: "article" },
   twitter: { card: "summary", title: "After the Momentum", description: "Independent artist touring and audience infrastructure." },
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/field-notes/after-the-momentum/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/field-notes/after-the-momentum/" },
+});
 
-const articleUrl = "https://loptr-lab.github.io/pay-it-forward/field-notes/after-the-momentum/";
+const articleUrl = SITE_ORIGIN + "/field-notes/after-the-momentum/";
 
 export default function AfterTheMomentum() {
   return <main className="field-notes">

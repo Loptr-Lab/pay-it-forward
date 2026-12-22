@@ -1,12 +1,13 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/field-notes/one-billion-mission/";
+const canonical = SITE_ORIGIN + "/field-notes/one-billion-mission/";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "A Number I Lost, A Mission I Found | Play It Forward",
   description: "A lost signup email from Chris Do's 1 Billion Mission becomes a lens for the journey from creative education to ownership, independence, and infrastructure.",
   alternates: { canonical },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     url: canonical,
     type: "article",
   },
-};
+});
 
 export default function Page() {
   return <main>

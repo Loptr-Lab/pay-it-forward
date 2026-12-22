@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import Link from "next/link";
@@ -5,11 +6,11 @@ import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import Pilot from "./pilot";
 
-export const metadata = {
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/adventure/the-exit-is-still-free/" },
+export const metadata = definePageMetadata({
+  alternates: { canonical: SITE_ORIGIN + "/adventure/the-exit-is-still-free/" },
   title: "The Exit Is Still Free",
   description: "Explore Room #5, a secret garden and a playable way to leave another in a free interactive story that requires no booking or purchase.",
-};
+});
 
 export default function PilotPage() {
   const source = readFileSync(join(process.cwd(), "src/app/adventure/the-exit-is-still-free/pilot.ink"), "utf8");

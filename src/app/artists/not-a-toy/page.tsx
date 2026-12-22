@@ -1,12 +1,13 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import ArtistConcertDiscovery from "../../components/ArtistConcertDiscovery";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/artists/not-a-toy/";
+const canonical = SITE_ORIGIN + "/artists/not-a-toy/";
 const description = "NOT A TOY and VOILÀ: the FILTHY YUCK! and Moonbloom 2026 story, verified early 2027 dates, tour archive and independent fan adventures.";
-export const metadata: Metadata = {title:"NOT A TOY · 2026 to 2027 | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"NOT A TOY · From FILTHY YUCK! to 2027",description,url:canonical,type:"website"},twitter:{card:"summary",title:"NOT A TOY · 2026 to 2027",description}};
+export const metadata: Metadata = definePageMetadata({title:"NOT A TOY · 2026 to 2027 | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"NOT A TOY · From FILTHY YUCK! to 2027",description,url:canonical,type:"website"},twitter:{card:"summary",title:"NOT A TOY · 2026 to 2027",description}});
 
 export default function ArtistAdventure() {
   return <main className="experience-page artist-adventure">

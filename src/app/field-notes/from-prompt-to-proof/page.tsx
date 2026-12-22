@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -5,15 +6,15 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const title = "From Prompt to Proof";
 const path = "/field-notes/from-prompt-to-proof/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "A 2027 Play It Forward plan for testing creative tools, sharing a gentle holiday message, and bringing people back to community and artist-led projects.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, type: "article" },
-};
+});
 
 export default function Page() {
   return <main className="field-notes">

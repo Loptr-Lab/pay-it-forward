@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
-const canonical = "https://loptr-lab.github.io/pay-it-forward/press/";
+const canonical = SITE_ORIGIN + "/press/";
 const description = "Independent reporting, artist announcements, ticketing sources and editorial contacts for Are You Ready for 2027?";
-export const metadata: Metadata = { title:"Press & Media | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Press & Media · Are You Ready for 2027?",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Press & Media",description} };
+export const metadata: Metadata = definePageMetadata({ title:"Press & Media | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Press & Media · Are You Ready for 2027?",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Press & Media",description} });
 const articles = [
   [
     "ren",

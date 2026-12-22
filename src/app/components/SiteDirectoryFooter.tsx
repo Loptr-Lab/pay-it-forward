@@ -3,7 +3,8 @@ import Link from "next/link";
 const groups = [
   { title: "EXPLORE", links: [
     { label: "Home", href: "/" },
-    { label: "Are You Ready for 2027?", href: "/#event" },
+    { label: "Are You Ready for 2027?", href: "/#15-for-5" },
+    { label: "Hello, Every Day · Bandcamp Friday", href: "/#event" },
     { label: "Build an Adventure", href: "/adventure/" },
     { label: "Host a Playtest or Gathering", href: "/playtest/#host" },
     { label: "Radio · Your Week on Air", href: "/radio/" },

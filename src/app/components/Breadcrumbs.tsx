@@ -1,6 +1,7 @@
+import { SITE_ORIGIN } from "@/lib/site-metadata";
 type Crumb = { label: string; href: string };
 
-const site = "https://loptr-lab.github.io/pay-it-forward";
+const site = SITE_ORIGIN;
 
 export default function Breadcrumbs({ items }: { items: Crumb[] }) {
   const structuredData = {
