@@ -70,6 +70,11 @@ for (const [route, html] of htmlByRoute) {
     }
   }
 }
+// Press artwork source has moved to the event co-organizer's archive.
+const press = htmlByRoute.get("/press/");
+assert(press.includes('src="https://www.globallymealliance.org/hubfs/events%20pg.jpg"'), "Project Lab Coat poster missing");
+assert(press.includes("Read the official event announcement"), "Project Lab Coat text fallback missing");
+assert(!press.includes("ProjectLabCoatHeader-1024x309.jpg"), "Retired Project Lyme image URL");
 const feed = read("out/field-notes/feed.xml");
 for (const m of feed.matchAll(/<link>([^<]+)<\/link>/g)) assert(m[1].startsWith(base + "/"), "Old RSS link: " + m[1]);
 assert(feed.includes('href="' + base + '/field-notes/feed.xml"'), "Wrong RSS self link");
