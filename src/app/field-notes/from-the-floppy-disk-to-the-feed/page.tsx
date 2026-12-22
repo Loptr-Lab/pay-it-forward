@@ -89,6 +89,12 @@ export default function FloppyDiskToFeed() {
 
       <h2 id="practitioners">Learn from practitioners</h2>
       <p>Another public research lead is Laze Elliott (Uncle Laze), identified in <a href="https://podcasts.apple.com/gb/podcast/the-raw-perspective/id1586533084">his podcast’s description</a>; the official recording metadata for M.O.P.’s <a href="https://www.youtube.com/watch?v=V0Yi26tNrLA">Ante Up (2000)</a> lists Laze E. Laze and DJ Premier as executive producers. The <a href="https://whytry.org/laze-elliott-2/">WhyTry interview</a> gives people interested in audio production and youth learning a lead to explore. The <a href="https://www.youtube.com/watch?v=e5rYc62Bn1Q">December 22 Morning Email Show episode</a> is a research lead, not yet transcribed or used as evidence for any specific recording or claim in this note. No participation or endorsement has been requested or confirmed.</p>
+      <section className="editorial-card editorial-card-spaced" id="homework">
+        <h3>Listening homework · today’s Morning Email Show</h3>
+        <p><a href="https://www.youtube.com/watch?v=e5rYc62Bn1Q">Open the December 22, 2026 replay ↗</a> when available. Choose one passage that catches your ear, or listen across the hour if you wish. Use YouTube’s native transcript if captions become available; do not treat an unmatched lyric, sample or artist identification as fact.</p>
+        <ol className="editorial-line-loose"><li>Record the start and end timestamps and the track or artist name as stated (if not established, mark unknown).</li><li>Look for the official release year, recording and production credits; keep the evidence link beside your notes.</li><li>Describe how a voice, percussion or sample sits against the pulse. Separate what you heard from what the speaker claimed and what you independently verified.</li><li>Keep the research for personal study unless you have permission to publish the original audio or transcript. Read the existing <a href="https://loptrlab.com/training/ai-engineering/applied-projects/play-it-forward/02-creative-economics-goodbye-bandcamp-friday.html">Creative Economics lesson</a> to connect the next creative choice to artist-controlled support.</li></ol>
+        <p>No grade, purchase, contact with the host or compulsory listening duration. A five-minute study counts too.</p>
+      </section>
 
       <h2 id="questions">Questions for archivists, creators, media and developers</h2>
       <ul className="editorial-line-loose">
