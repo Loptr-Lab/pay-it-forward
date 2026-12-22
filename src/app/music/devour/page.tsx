@@ -1,12 +1,13 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-const site = "https://loptr-lab.github.io/pay-it-forward";
+const site = SITE_ORIGIN;
 const pageUrl = `${site}/music/devour/`;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Devour — VOILÀ × NOT A TOY | PLAY IT FORWARD",
   description: "DEVOUR by VOILÀ and NOT A TOY shows how shared releases, touring and digital touchpoints can connect independent artists and their audiences.",
   alternates: { canonical: pageUrl },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     url: pageUrl,
     type: "article",
   },
-};
+});
 
 import { playlist } from "../catalog";
 
@@ -118,7 +119,7 @@ export default function DevourPage() {
           <section><h3>TECH SUPPORT</h3><p>Keep links, shared data, accessibility, exports and deployments working. Verify what is live, document rights and integration limits, and avoid unnecessary paid services or duplicate systems.</p></section>
         </div>
         <p>Start small: a shared release, accurate links, a reusable listening route and one post-show destination. No streaming API credentials are required for these steps.</p>
-        <div className="music-story-links"><Link href="/radio/#radio-builder-title">TRY THE PORTABLE RADIO BUILDER ↗</Link><Link href="/field-notes/from-plan-b-to-plan-a/">READ THE TOUR DEMAND FIELD NOTES ↗</Link><Link href="/field-notes/the-art-of-staying-independent/">THE ART OF STAYING INDEPENDENT ↗</Link></div>
+        <div className="music-story-links"><Link href="/artists/not-a-toy/#radio-builder-title">TRY THE PORTABLE RADIO BUILDER ↗</Link><Link href="/field-notes/from-plan-b-to-plan-a/">READ THE TOUR DEMAND FIELD NOTES ↗</Link><Link href="/field-notes/the-art-of-staying-independent/">THE ART OF STAYING INDEPENDENT ↗</Link></div>
       </section>
       <section className="music-story-quest">
         <p className="eyebrow">YOUR MUSIC QUEST</p>

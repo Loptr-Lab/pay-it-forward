@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -5,15 +6,15 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const title = "Build the Experience Before You Market the Product";
 const path = "/field-notes/build-the-experience-before-you-market/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "The Road to Wembley: an event-led pre-alpha case study in reusable creative work, accessible fan participation and evidence before scaling.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, type: "article" },
-};
+});
 
 export default function Page() {
   return <main className="field-notes">

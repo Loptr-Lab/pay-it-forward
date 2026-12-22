@@ -1,6 +1,7 @@
 "use client";
+import { SITE_ORIGIN } from "@/lib/site-metadata";
 import { useState } from "react";
-const url = "https://loptr-lab.github.io/pay-it-forward/tour-resilience/london/";
+const url = SITE_ORIGIN + "/tour-resilience/london/";
 export default function AdventureShare(){
  const [status,setStatus]=useState("");
  const [showLink,setShowLink]=useState(false);

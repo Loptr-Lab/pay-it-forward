@@ -1,11 +1,12 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/artists/lily-fangz/";
+const canonical = SITE_ORIGIN + "/artists/lily-fangz/";
 const description = "Discover Lily Fangz through wordplay, independent music, her 2026 collaborations and the optional CYPHR word-decoding adventure.";
-export const metadata: Metadata = {title:"Lily Fangz · The Wordsmith | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Lily Fangz · The Wordsmith",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Lily Fangz · The Wordsmith",description}};
+export const metadata: Metadata = definePageMetadata({title:"Lily Fangz · The Wordsmith | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Lily Fangz · The Wordsmith",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Lily Fangz · The Wordsmith",description}});
 
 export default function LilyFangz(){
  return <main>

@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -5,17 +6,17 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const title = "Who Pays When the Software Fails?";
 const path = "/field-notes/who-pays-when-the-software-fails/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "After the first Wembley pre-sale: ticketing reliability, artist leverage, accessibility, compliance remedies and the wider economic cost of digital exclusion.";
 const published = "2026-12-08";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
   alternates: { canonical },
-  openGraph: { title, description, url: canonical, type: "article", publishedTime: published, images: [{url:"https://loptr-lab.github.io/pay-it-forward/wolfs-gambit/road-to-wembley.webp",alt:"Illustrated Road to Wembley journey"}] },
-  twitter: { card: "summary_large_image", title, description, images: ["https://loptr-lab.github.io/pay-it-forward/wolfs-gambit/road-to-wembley.webp"] },
-};
+  openGraph: { title, description, url: canonical, type: "article", publishedTime: published, images: [{url:SITE_ORIGIN + "/wolfs-gambit/road-to-wembley.webp",alt:"Illustrated Road to Wembley journey"}] },
+  twitter: { card: "summary_large_image", title, description, images: [SITE_ORIGIN + "/wolfs-gambit/road-to-wembley.webp"] },
+});
 
 export default function Page() {
   return <main className="field-notes">

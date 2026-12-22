@@ -1,9 +1,10 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const path="/field-notes/keeping-a-promise/";
-export const metadata: Metadata={title:"Keeping a Promise: Why We Want to License ROOKIE | PLAY IT FORWARD",description:"A founder’s development diary on grief, faith, chess and honoring an artist through responsible music licensing.",alternates:{canonical:"https://loptr-lab.github.io/pay-it-forward"+path}};
+export const metadata: Metadata=definePageMetadata({title:"Keeping a Promise: Why We Want to License ROOKIE | PLAY IT FORWARD",description:"A founder’s development diary on grief, faith, chess and honoring an artist through responsible music licensing.",alternates:{canonical:SITE_ORIGIN+path}});
 export default function KeepingAPromise(){return <main className="field-notes"><header className="topbar"><Link className="wordmark" href="/">PIF<span aria-hidden="true">✳</span></Link><nav aria-label="Main navigation"><Link href="/artists/token/">Mortis by Candlelight</Link><Link href="/field-notes/">Field Notes</Link></nav></header><article className="editorial-article editorial-article-spaced">
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"Keeping a Promise",href:path}]}/>
 <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 028 · DEVELOPMENT DIARY</p>

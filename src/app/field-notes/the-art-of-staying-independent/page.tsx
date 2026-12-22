@@ -1,9 +1,10 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 const path = "/field-notes/the-art-of-staying-independent/";
-export const metadata: Metadata = { title: "The Art of Staying Independent | PLAY IT FORWARD", description: "Ren, The Skinner Brothers and Chris Webby: different creative businesses, complementary audiences and the little things that make discovery natural.", alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward"+path } };
+export const metadata: Metadata = definePageMetadata({ title: "The Art of Staying Independent | PLAY IT FORWARD", description: "Ren, The Skinner Brothers and Chris Webby: different creative businesses, complementary audiences and the little things that make discovery natural.", alternates: { canonical: SITE_ORIGIN+path } });
 export default function IndependentArtists(){return <main className="field-notes">
 <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>
 <article className="editorial-article editorial-article-spaced">

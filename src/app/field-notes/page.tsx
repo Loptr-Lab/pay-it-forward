@@ -1,8 +1,9 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import Breadcrumbs from "../components/Breadcrumbs";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Field Notes | PLAY IT FORWARD", description: "Independent observations and case discussions on music discovery, touring, artist sustainability, audience participation, and creative infrastructure.", alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/field-notes/", types: { "application/rss+xml": [{ url: "https://loptr-lab.github.io/pay-it-forward/field-notes/feed.xml", title: "Play It Forward Field Notes RSS" }] } }, openGraph: { title: "Play It Forward Field Notes", description: "Independent music, culture, touring and creative infrastructure.", url: "https://loptr-lab.github.io/pay-it-forward/field-notes/", type: "website" } };
+export const metadata: Metadata = definePageMetadata({ title: "Field Notes | PLAY IT FORWARD", description: "Independent observations and case discussions on music discovery, touring, artist sustainability, audience participation, and creative infrastructure.", alternates: { canonical: SITE_ORIGIN + "/field-notes/", types: { "application/rss+xml": [{ url: SITE_ORIGIN + "/field-notes/feed.xml", title: "Play It Forward Field Notes RSS" }] } }, openGraph: { title: "Play It Forward Field Notes", description: "Independent music, culture, touring and creative infrastructure.", url: SITE_ORIGIN + "/field-notes/", type: "website" } });
 const posts=[
 {"n":"029","title":"Pass the Mic: From a Sample Brief to Paid Work","desc":"A 15-second music exercise and a concrete path from a first portfolio sample to one fairly scoped paid commission.","href":"/field-notes/pass-the-mic/","tag":"Music Production · Training · Paid Work"},
 {"n":"028","title":"Keeping a Promise: Why We Want to License ROOKIE","desc":"A personal development diary about Token, grief, faith, chess and honoring independent music.","href":"/field-notes/keeping-a-promise/","tag":"Artist Agency · Music Licensing · DUET"},

@@ -1,13 +1,14 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
  title: "The Unwritten Sister | Cultural Rabbit Hole",
  description: "A self-paced source-reading quest about music, visual storytelling and independent creative agency.",
- alternates: {canonical:"https://loptr-lab.github.io/pay-it-forward/culture/unwritten-sister/"},
-};
+ alternates: {canonical:SITE_ORIGIN + "/culture/unwritten-sister/"},
+});
 
 export default function UnwrittenSister(){return <main className="experience-page">
 <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/culture/">Cultural rabbit hole</Link><Link href="/adventure/">Fan adventure</Link><Link href="/filthy-yuck/">FILTHY YUCK!</Link></nav></header>

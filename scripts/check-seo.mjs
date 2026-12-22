@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
-const base = "https://loptr-lab.github.io/pay-it-forward";
+const base = JSON.parse(readFileSync("src/lib/site-config.json", "utf8")).origin;
+assert.equal(base, "https://playitforward.loptrlab.com", "Public origin must match the deployed custom domain");
 const alias = new Map([["/tour-side-quests/", "/route/"]]);
 const read = (path) => readFileSync(path, "utf8");
 for (const name of ["sitemap.xml", "robots.txt"]) {
@@ -21,16 +22,55 @@ function walk(dir) {
   });
 }
 const expected = new Set();
+const htmlByRoute = new Map();
+const titles = new Set();
+const descriptions = new Set();
+const attributes = (tag) => Object.fromEntries([...tag.matchAll(/([\w:-]+)=["']([^"']*)["']/g)].map(m => [m[1], m[2]]));
+function meta(html, key) {
+  return [...html.matchAll(/<meta\b[^>]*>/g)].map(m => attributes(m[0])).find(a => a.name === key || a.property === key)?.content;
+}
 for (const file of walk("src/app")) {
   const dir = relative("src/app", file).split(sep).slice(0, -1).join("/");
   const route = dir ? "/" + dir + "/" : "/";
   const html = read(join("out", dir, "index.html"));
+  htmlByRoute.set(route, html);
   const tags = [...html.matchAll(/<link\b[^>]*>/g)].map((match) => match[0]);
   const canonicals = tags.filter((tag) => /\brel=["']canonical["']/.test(tag));
   assert.equal(canonicals.length, 1, "Expected exactly one canonical: " + route);
   const canonical = canonicals[0].match(/\bhref=["']([^"']+)["']/)?.[1];
   assert.equal(canonical, base + (alias.get(route) ?? route), "Wrong canonical: " + route);
+  const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+  const description = meta(html, "description");
+  assert(title && description, "Missing title or description: " + route);
+  assert(!titles.has(title), "Duplicate title: " + route);
+  assert(!descriptions.has(description), "Duplicate description: " + route);
+  titles.add(title); descriptions.add(description);
+  assert.equal(meta(html, "og:url"), canonical, "Wrong social canonical: " + route);
+  const image = meta(html, "og:image");
+  assert(image?.startsWith(base + "/"), "Missing or wrong social image: " + route);
+  assert(existsSync(join("out", new URL(image).pathname.slice(1))), "Social image missing from export: " + route);
+  assert(!/noindex/i.test(meta(html, "robots") ?? ""), "Unexpected noindex: " + route);
   if (!alias.has(route)) expected.add(base + route);
 }
 assert.deepEqual([...listed].sort(), [...expected].sort(), "Sitemap differs from canonical exported pages");
-console.log("Verified " + expected.size + " canonical sitemap URLs and " + alias.size + " intentional alias.");
+for (const [route, html] of htmlByRoute) {
+  for (const match of html.matchAll(/<a\b[^>]*>/g)) {
+    const href = attributes(match[0]).href?.replaceAll("&amp;", "&");
+    if (!href || /^(mailto:|tel:|javascript:)/i.test(href)) continue;
+    const url = new URL(href, base + route);
+    assert(!url.href.startsWith("https://loptr-lab.github.io/pay-it-forward"), "Legacy self-link: " + route + " → " + href);
+    if (url.origin !== base) continue;
+    const path = decodeURIComponent(url.pathname);
+    const routePath = path.endsWith("/") ? path : path + "/";
+    const target = htmlByRoute.get(routePath);
+    assert(target || existsSync(join("out", path.slice(1))), "Broken internal URL: " + route + " → " + href);
+    if (target && url.hash) {
+      const id = decodeURIComponent(url.hash.slice(1));
+      assert([...target.matchAll(/<[^>]+\bid=["']([^"']+)["']/g)].some(m => m[1] === id), "Broken fragment: " + route + " → " + href);
+    }
+  }
+}
+const feed = read("out/field-notes/feed.xml");
+for (const m of feed.matchAll(/<link>([^<]+)<\/link>/g)) assert(m[1].startsWith(base + "/"), "Old RSS link: " + m[1]);
+assert(feed.includes('href="' + base + '/field-notes/feed.xml"'), "Wrong RSS self link");
+console.log("Verified " + expected.size + " canonical sitemap URLs and " + alias.size + " intentional alias; social metadata, internal links and RSS.");

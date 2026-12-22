@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Image from "next/image";
 import renspaceArtwork from "../../../public/images/renspace-birthday.jpeg";
@@ -5,11 +6,11 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "The Cultural Rabbit Hole | PLAY IT FORWARD",
   description: "Discover music, games, independent culture and accessible city adventures for 2027, including communication access, relaxed events and nonspeaking participation.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/culture/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/culture/" },
+});
 
 const [featured, ...sources] = [
   { title: "The Unwritten Sister", description: "Trace dated music releases and visual storytelling, distinguish public evidence from interpretation, and return to an original story.", href: "/culture/unwritten-sister/" },

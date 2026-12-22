@@ -1,4 +1,5 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,15 +7,15 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const title = "From Ghostwriter to Shared Stage";
 const path = "/field-notes/from-ghostwriter-to-shared-stage/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "Independent Variable, musical homage, human recording rights, and an accessibility-first virtual concert proposal for the Atmosphere.";
 const published = "2026-12-14";
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, type: "article", publishedTime: published },
-};
+});
 
 export default function Page() {
   return <main className="field-notes">

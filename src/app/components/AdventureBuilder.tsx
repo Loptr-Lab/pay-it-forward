@@ -1,4 +1,5 @@
 "use client";
+import { SITE_ORIGIN } from "@/lib/site-metadata";
 import { useEffect, useState } from "react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-sdk/react/select";
 
@@ -22,7 +23,7 @@ const questTemplates = [
   ["one-way-to-leave", "50 Ways to Leave Another", "Write a branching adventure about one distinct choice to leave. Begin with a verified real-world breadcrumb and provide an equivalent virtual route. Use a deliberate clue to cross into fiction. Give any unfinished detour a clear way back. Let the player leave freely and choose what comes next. Link shops and music as optional discoveries. If Story Finder supplied a source, record its link and distinguish verified material, intentional clues, and reader interpretation. Keep the archive count open until sources are reviewed."],
   ["ovo-wembley", "(OVO) Wembley", "The garden has a second inscription. Follow the optional Wembley branch in The Exit Is Still Free: historical riddles, reconnecting branches, a fair false lead, an optional Yellow Door and an unrestricted exit. Use public sources; no physical scavenger hunt or unofficial artist claims."],
   ["communication-first", "Communication-first city adventure", "Create an optional city or at-home route that works without spoken communication. Offer typed or AAC-friendly interactions, written booking and instructions, self-guided or relaxed activities, quiet breaks if requested, accessible transit and a free exit. Do not assume sensory preferences, diagnosis, capacity or accompaniment. Verify venue-specific access and use only necessary practical preferences."],
-  ["wild-web", "Find Leah — The Wild Web", "Explore public creator resources, seasonal observation, herbal folklore, bushcraft, permaculture, reuse, community food and independent enterprises. Include a free at-home equivalent, no collecting or consuming unidentified plants, and no private whereabouts or implied collaboration. Creator discovery: https://ko-fi.com/s/9d5d7ff1bb. Wembley guide: https://loptr-lab.github.io/pay-it-forward/adventure/find-leah/."],
+  ["wild-web", "Find Leah — The Wild Web", "Explore public creator resources, seasonal observation, herbal folklore, bushcraft, permaculture, reuse, community food and independent enterprises. Include a free at-home equivalent, no collecting or consuming unidentified plants, and no private whereabouts or implied collaboration. Creator discovery: https://ko-fi.com/s/9d5d7ff1bb. Wembley guide: " + SITE_ORIGIN + "/adventure/find-leah/."],
 ];
 
 export default function AdventureBuilder() {
@@ -42,7 +43,7 @@ export default function AdventureBuilder() {
   const [eventTime, setEventTime] = useState("");
   const [eventPlace, setEventPlace] = useState("");
   const hosting = ["community-playtest","romanstacy-illustrated","concert-meetup"].includes(template);
-  const invitation = [eventName || selectedTemplate[1], "When: " + (eventTime || "To be agreed"), "Where: " + (eventPlace || "Public accessible venue or online — to be agreed"), "Join us for a welcoming, optional gathering. Beginners welcome. No purchase required; concert admission, if chosen, is separate. Contact the organizer privately to discuss access or RSVP.", "Plan and resources: https://loptr-lab.github.io/pay-it-forward/playtest/#host", "Independent community event; not official artist or GameXcel registration."].join("\n");
+  const invitation = [eventName || selectedTemplate[1], "When: " + (eventTime || "To be agreed"), "Where: " + (eventPlace || "Public accessible venue or online — to be agreed"), "Join us for a welcoming, optional gathering. Beginners welcome. No purchase required; concert admission, if chosen, is separate. Contact the organizer privately to discuss access or RSVP.", "Plan and resources: " + SITE_ORIGIN + "/playtest/#host", "Independent community event; not official artist or GameXcel registration."].join("\n");
   const prompt = [
     "Build an accessible, self-paced PLAY IT FORWARD adventure around curiosity, independent music, art, nature, local culture, creative skills or community. Music and events are optional.",
     "Side Quest template: " + selectedTemplate[1],

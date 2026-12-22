@@ -1,11 +1,12 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
-export const metadata = {
+export const metadata = definePageMetadata({
   title: "Adventure Atlas",
   description: "Explore the Play It Forward narrative routes, documented design lineage and optional commerce pathways.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/adventure/atlas/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/adventure/atlas/" },
+});
 
 export default function AdventureAtlas() {
   return <main className="experience-page fy-page">

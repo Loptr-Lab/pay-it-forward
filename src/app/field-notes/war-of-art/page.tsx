@@ -1,12 +1,13 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/field-notes/war-of-art/";
+const canonical = SITE_ORIGIN + "/field-notes/war-of-art/";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "The War of Art Shouldn't Be the Artist's Business Model | PLAY IT FORWARD",
   description: "Artists face Resistance in the work—and sometimes resistance from the systems meant to support them. What infrastructure would make creative autonomy practical?",
   alternates: { canonical },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     url: canonical,
     type: "article",
   },
-};
+});
 
 export default function Page() {
   return <main>

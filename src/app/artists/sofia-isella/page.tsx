@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
-const canonical = "https://loptr-lab.github.io/pay-it-forward/artists/sofia-isella/";
+const canonical = SITE_ORIGIN + "/artists/sofia-isella/";
 const description = "Explore SOFIA ISELLA’s music, poetry, 2026 releases and social commentary on autonomy, gender and creative expression.";
-export const metadata: Metadata = {title:"SOFIA ISELLA · Art with Purpose | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"SOFIA ISELLA · Art with Purpose",description,url:canonical,type:"website"},twitter:{card:"summary",title:"SOFIA ISELLA · Art with Purpose",description}};
+export const metadata: Metadata = definePageMetadata({title:"SOFIA ISELLA · Art with Purpose | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"SOFIA ISELLA · Art with Purpose",description,url:canonical,type:"website"},twitter:{card:"summary",title:"SOFIA ISELLA · Art with Purpose",description}});
 export default function ArtistPage(){return <main>
 <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Adventures</Link><a href="#retrospective">2026</a><a href="#watch">Watch</a><a href="#press">Press</a></nav></header>
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"SOFIA ISELLA",href:"/artists/sofia-isella/"}]}/>

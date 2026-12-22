@@ -1,14 +1,15 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
 const path = "/field-notes/who-defines-victory/";
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Who Defines Victory? | PLAY IT FORWARD",
   description: "A field note on AI-assisted storytelling, Veiled Dominion, and building endings where agency matters more than domination.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward" + path }
-};
+  alternates: { canonical: SITE_ORIGIN + path }
+});
 
 export default function WhoDefinesVictory() {
   return <main className="field-notes">

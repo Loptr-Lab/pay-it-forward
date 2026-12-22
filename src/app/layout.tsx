@@ -1,11 +1,12 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import "./globals.css";
 import Script from "next/script";
 import PixieHelper from "./components/PixieHelper";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://loptr-lab.github.io/pay-it-forward/"),
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/" },
+export const metadata: Metadata = definePageMetadata({
+  metadataBase: new URL(SITE_ORIGIN + "/"),
+  alternates: { canonical: SITE_ORIGIN + "/" },
   title: { default: "PLAY IT FORWARD — Music-Led Fan Adventure", template: "%s" },
   description: "Explore music, cities, independent artists, and live shows through an accessible, self-paced fan adventure.",
   applicationName: "PLAY IT FORWARD",
@@ -14,16 +15,16 @@ export const metadata: Metadata = {
     siteName: "PLAY IT FORWARD",
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Music is a map. Explore cities, discover artists, and make your own fan adventure.",
-    url: "https://loptr-lab.github.io/pay-it-forward/",
-    images: [{ url: "https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg", alt: "Play It Forward trailer artwork" }],
+    url: SITE_ORIGIN + "/",
+    images: [{ url: SITE_ORIGIN + "/play-it-forward-trailer.jpg", alt: "Play It Forward trailer artwork" }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg"],
+    images: [SITE_ORIGIN + "/play-it-forward-trailer.jpg"],
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Explore music, cities, independent artists, and live shows through an accessible, self-paced fan adventure.",
   },
-};
+});
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,14 +7,14 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const path = "/field-notes/pass-the-mic/";
 const title = "Pass the Mic: From a Sample Brief to Paid Work";
 const description = "A 15-second music exercise and a concrete path from a first portfolio sample to one fairly scoped paid commission.";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, type: "article" },
-};
+});
 
 export default function PassTheMic() {
   return (

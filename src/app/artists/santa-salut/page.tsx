@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
-const canonical = "https://loptr-lab.github.io/pay-it-forward/artists/santa-salut/";
+const canonical = SITE_ORIGIN + "/artists/santa-salut/";
 const description = "Discover Santa Salut’s multilingual hip-hop, feminist creative practice and 2026 Cypher FEM Chile collaboration through music and interviews.";
-export const metadata: Metadata = {title:"Santa Salut · Art with Purpose | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Santa Salut · Art with Purpose",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Santa Salut · Art with Purpose",description}};
+export const metadata: Metadata = definePageMetadata({title:"Santa Salut · Art with Purpose | PLAY IT FORWARD",description,alternates:{canonical},openGraph:{title:"Santa Salut · Art with Purpose",description,url:canonical,type:"website"},twitter:{card:"summary",title:"Santa Salut · Art with Purpose",description}});
 export default function ArtistPage(){return <main>
 <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Adventures</Link><a href="#retrospective">2026</a><a href="#watch">Watch</a><a href="#press">Press</a></nav></header>
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Santa Salut",href:"/artists/santa-salut/"}]}/>
