@@ -102,12 +102,7 @@ export default function FloppyDiskToFeed() {
         <p>No grade, purchase, contact with the host or compulsory listening duration. A five-minute study counts too.</p>
       </section>
 
-      <section className="editorial-card editorial-card-spaced" id="homework">
-        <h3>Listening homework · today’s Morning Email Show</h3>
-        <p><a href="https://www.youtube.com/watch?v=e5rYc62Bn1Q">Open the December 22, 2026 replay ↗</a> when available. Choose one passage that catches your ear, or listen across the hour if you wish. Use YouTube’s native transcript if captions become available; do not treat an unmatched lyric, sample or artist identification as fact.</p>
-        <ol className="editorial-line-loose"><li>Record the start and end timestamps and the track or artist name as stated (if not established, mark unknown).</li><li>Look for the official release year, recording and production credits; keep the evidence link beside your notes.</li><li>Describe how a voice, percussion or sample sits against the pulse. Separate what you heard from what the speaker claimed and what you independently verified.</li><li>Keep the research for personal study unless you have permission to publish the original audio or transcript. Read the existing <a href="https://loptrlab.com/training/ai-engineering/applied-projects/play-it-forward/02-creative-economics-goodbye-bandcamp-friday.html">Creative Economics lesson</a> to connect the next creative choice to artist-controlled support.</li></ol>
-        <p>No grade, purchase, contact with the host or compulsory listening duration. A five-minute study counts too.</p>
-      </section>
+      
 
       <h2 id="questions">Questions for archivists, creators, media and developers</h2>
       <ul className="editorial-line-loose">
