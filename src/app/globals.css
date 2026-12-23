@@ -762,3 +762,9 @@
 .builder-spec figure img { display:block; width:100%; height:auto; max-width:100%; }
 @media(max-width:900px){.adventure-builder-section.builder-with-spec{grid-template-columns:minmax(0,1fr);}.builder-with-spec .builder-workspace{max-width:none;}.builder-spec{max-width:36rem;}}
 @media(max-width:600px){.builder-with-spec .builder-fields{grid-template-columns:minmax(0,1fr);}.builder-with-spec .builder-template-field{grid-column:auto;}}
+
+.builder-with-spec .builder-intro { align-self:stretch; width:100%; max-width:100%; min-width:0; }
+.builder-with-spec .builder-intro h2 { font-size:var(--reading-title-size); line-height:var(--reading-title-leading); letter-spacing:-.035em; overflow-wrap:anywhere; }
+.builder-with-spec .builder-output,.builder-with-spec .builder-output-head,.builder-with-spec .builder-template-description,.builder-with-spec .builder-select-trigger,.builder-with-spec .builder-select-trigger > * { min-width:0; max-width:100%; overflow-wrap:anywhere; white-space:normal; }
+.builder-with-spec .builder-prompt { min-width:0; max-width:100%; }
+.builder-with-spec .builder-output-head .button { white-space:normal; overflow-wrap:anywhere; min-height:44px; }
