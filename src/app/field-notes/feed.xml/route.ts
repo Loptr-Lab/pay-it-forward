@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"NICE JACKET. WHERE’S MY CHECK?","path":"/field-notes/nice-jacket-wheres-my-check/","description":"Phuck Godfellow’s unofficial workwear satire shows how a creator can test a public pitch before a partnership, preserve transparency, and make play accessible without giving labor away.","pubDate":"Wed, 23 Dec 2026 21:08:00 GMT","currentGuid":true},
 {"title":"The Map of Gossip: Follow the Signal","path":"/field-notes/map-of-gossip/","description":"From a halftime broadcast to a personalized feed: a source map and a playable response.","pubDate":"Wed, 23 Dec 2026 17:08:00 GMT","currentGuid":true},
 {"title":"The Flip Side of MTV","path":"/field-notes/the-flip-side-of-mtv/","description":"MTV Rewind, RAD and the 15 for 5 challenge: independent cultural preservation, attribution and responsible stewardship.","pubDate":"Wed, 23 Dec 2026 10:00:00 GMT","currentGuid":true},
 {"title":"The Signal Trail: Bay Area Homecoming","path":"/field-notes/the-signal-trail/","description":"An independent catalogue-to-story adventure and optional July 2027 Alameda County Fair destination.","pubDate":"Tue, 22 Dec 2026 16:00:00 GMT","currentGuid":true},
