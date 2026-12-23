@@ -124,6 +124,7 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:4173/every-day/ >/dev/null && break; sleep 1; done
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-every-day-layout.cjs
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-exit-layout.cjs
+          NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-editorial-layout.cjs
       - name: Preserve responsive layout evidence
         if: always()
         uses: actions/upload-artifact@v4
