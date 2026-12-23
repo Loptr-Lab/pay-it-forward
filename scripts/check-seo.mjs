@@ -34,6 +34,7 @@ for (const file of walk("src/app")) {
   const route = dir ? "/" + dir + "/" : "/";
   const html = read(join("out", dir, "index.html"));
   htmlByRoute.set(route, html);
+  assert(!/clarity\.ms\/tag\/|microsoft-clarity|zgmfoczmor/i.test(html), "Retired session analytics present in exported page: " + route);
   const tags = [...html.matchAll(/<link\b[^>]*>/g)].map((match) => match[0]);
   const canonicals = tags.filter((tag) => /\brel=["']canonical["']/.test(tag));
   assert.equal(canonicals.length, 1, "Expected exactly one canonical: " + route);
@@ -70,6 +71,8 @@ for (const [route, html] of htmlByRoute) {
     }
   }
 }
+// Prevent reintroduction of the removed site-wide tracker in the shared layout.
+assert(!/clarity\.ms\/tag\/|microsoft-clarity|zgmfoczmor/i.test(read("src/app/layout.tsx")), "Retired analytics loader in root layout");
 // Press artwork source has moved to the event co-organizer's archive.
 const press = htmlByRoute.get("/press/");
 assert(press.includes('src="https://www.globallymealliance.org/hubfs/events%20pg.jpg"'), "Project Lab Coat poster missing");
