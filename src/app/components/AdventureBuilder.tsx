@@ -70,7 +70,7 @@ export default function AdventureBuilder() {
   }
   return (
     <section className="adventure-builder-section builder-with-spec" id="make-an-adventure" aria-labelledby="builder-title">
-      <div className="builder-workspace">
+      <div className="builder-header">
       <div className="builder-intro">
         <p className="eyebrow">PLAY IT FORWARD · MAKE IT YOURS</p>
         <h2 id="builder-title">BUILD AN<br/><em>ADVENTURE.</em></h2>
@@ -79,6 +79,7 @@ export default function AdventureBuilder() {
       <div className="danger-mobile" role="status" aria-live="polite">
         <div className="danger-mobile-copy"><span className="danger-mobile-label">DANGER MOBILE // COMPANION MODULE</span><strong>{copied ? "QUEST ACQUIRED" : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED" : "QUEST SYSTEM ONLINE"}</strong><p>{sidekickMessage}</p></div>
         <span className="danger-mobile-status" aria-hidden="true">●</span>
+      </div>
       </div>
       <div className="builder-panel">
         <div className="builder-fields">
@@ -108,7 +109,6 @@ export default function AdventureBuilder() {
           <textarea aria-label="Generated adventure prompt" className="builder-prompt" value={prompt} readOnly rows={15}/>
           <p className="builder-note" role="status">{copied ? "Copied to clipboard. Use it with your chosen assistant—or edit it yourself." : "This preview updates as you make choices. It stays on this page until you copy it."}</p>
         </div>
-      </div>
       </div>
       <aside className="builder-spec" aria-labelledby="builder-spec-title">
         <p className="eyebrow">UNOFFICIAL SATIRE · UNPAID SPEC AD</p>
