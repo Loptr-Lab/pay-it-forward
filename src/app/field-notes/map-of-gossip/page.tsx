@@ -29,7 +29,7 @@ export default function MapOfGossip() {
         <p className="eyebrow">PLAY IT FORWARD · MEDIA LITERACY &amp; FICTION</p>
         <h1 className="editorial-title-wide">{title}</h1>
         <p className="editorial-lede-fluid">A broadcast makes a moment. An edit gives it a meaning. A feed decides who sees it again.</p>
-        <p>This map follows decisions, not rumors about people. Each source shows only what it can establish. The signal and the hacker belong to the fiction; none of the links below implies a private connection, a real breach, or coordination among the artists.</p>
+        <p>This is an independent, proposed media-literacy exercise, not an addition to story canon or an investigation of real people. The map follows decisions, not rumors about people. Each source shows only what it can establish. The signal and the hacker belong to the fiction; none of the links below implies a private connection, a real breach, or coordination among the artists.</p>
 
         <h2 id="public-record">Three focal points in the public record</h2>
         <ol>
