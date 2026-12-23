@@ -9,7 +9,7 @@ export const metadata = definePageMetadata({
 });
 
 export default function AdventureAtlas() {
-  return <main className="experience-page fy-page">
+  return <main className="experience-page fy-page atlas-page">
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Build Your Adventure", href: "/adventure/" }, { label: "Adventure Atlas", href: "/adventure/atlas/" }]} />
     <section className="fy-hero">
       <p className="eyebrow">PLAY IT FORWARD · STORY AND WORLD MAP</p>

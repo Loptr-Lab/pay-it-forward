@@ -36,6 +36,25 @@ async function run() {
         assert.equal(typography.styles,1,label+" shared stylesheet");
         checks++;
       }
+      assert.equal((await page.goto(origin + "/adventure/atlas/", {waitUntil:"domcontentloaded"})).status(), 200);
+      if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+      const atlas = await page.evaluate(() => {
+        const title = getComputedStyle(document.querySelector(".atlas-page h1"));
+        const body = getComputedStyle(document.querySelector(".atlas-steps p"));
+        return {title:parseFloat(title.fontSize), body:parseFloat(body.fontSize),
+          leading:parseFloat(body.lineHeight)/parseFloat(body.fontSize),
+          overflow:document.documentElement.scrollWidth>innerWidth+1,
+          violet:!!document.querySelector("#violet-path"),
+          ren:!!document.querySelector("#ren-path"),
+          converge:!!document.querySelector("#wembley-convergence"),
+          link:!!document.querySelector('a[href="/field-notes/map-of-gossip/"]')};
+      });
+      assert.ok(atlas.title>=32*zoom/100 && atlas.title<=48*zoom/100);
+      assert.ok(atlas.body>=20*zoom/100 && atlas.leading>=1.65);
+      assert.ok(!atlas.overflow && atlas.violet && atlas.ren && atlas.converge && atlas.link);
+      await page.locator(".atlas-page details summary").click();
+      assert.ok(await page.locator(".atlas-page details").evaluate(el=>el.open));
+      checks++;
       await page.close();
     }
     console.log(`Passed ${checks} editorial typography checks.`);
