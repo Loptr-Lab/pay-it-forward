@@ -698,3 +698,44 @@
 .atlas-page .route-cards.route-cards-balanced { grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
 .atlas-page .route-stops a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
 .atlas-page details summary { cursor: pointer; padding-block: .5em; }
+
+
+/* Shared editorial spotlight: text and supporting media, never fixed-height. */
+.editorial-spotlight {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));
+  gap:clamp(1rem,3vw,2rem);
+  align-items:start;
+}
+.editorial-spotlight > * { min-width:0; }
+.editorial-spot-art { margin:0; width:min(100%,17rem); justify-self:end; text-align:right; }
+.editorial-spot-art img { display:block; width:100%; height:auto; }
+.editorial-media-figure { margin:0; min-width:0; }
+.editorial-media-figure .editorial-note { line-height:var(--reading-leading); margin:.65rem 0 0; }
+@media(max-width:700px){.editorial-spot-art{width:min(100%,13rem);justify-self:center;text-align:center}}
+.editorial-video-load {
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  width:100%;
+  border:1px solid var(--line);
+  padding:0;
+  background:var(--surface);
+  color:var(--text);
+  cursor:pointer;
+  font:inherit;
+}
+.editorial-video-load img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.editorial-video-load span {
+  position:relative;
+  max-width:95%;
+  padding:.55em .8em;
+  background:var(--bg);
+  border:2px solid var(--lime);
+  border-radius:.5rem;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.editorial-video-load:focus-visible { outline-offset:4px; }
+.editorial-media-figure > .button { margin-block:.75rem; }

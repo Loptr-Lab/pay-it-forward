@@ -34,6 +34,31 @@ async function run() {
         assert.ok(typography.body >= 20*zoom/100 && typography.bodyLine >= 1.55, label + " body " + JSON.stringify(typography));
         assert.ok(typography.titleFits && typography.bodyFits, label + " text overflow");
         assert.equal(typography.styles,1,label+" shared stylesheet");
+        if(path === "/field-notes/"){
+          await page.locator(".editorial-spot-art img").scrollIntoViewIfNeeded();
+          await page.waitForFunction(() => document.querySelector(".editorial-spot-art img")?.naturalWidth > 0);
+          const spotlight = await page.evaluate(() => {
+            const card=document.querySelector("#featured-artist");
+            const button=card.querySelector(".editorial-video-load");
+            const art=document.querySelector(".editorial-spot-art img");
+            return {title:card.querySelector("h2").textContent,thumb:button.querySelector("img").getAttribute("src"),label:button.getAttribute("aria-label"),unloaded:!card.querySelector("iframe"),
+              image:art.getAttribute("src"),imageLoaded:art.complete&&art.naturalWidth>0, imageAlt:art.getAttribute("alt"),
+              link:!!card.querySelector('a[href="/field-notes/the-art-of-staying-independent/#call-me-karizma"]'),
+              overflow:document.documentElement.scrollWidth>innerWidth+1};
+          });
+          assert.equal(spotlight.title,"Call Me Karizma");
+          assert.match(spotlight.thumb,/i\.ytimg\.com\/vi\/K3GQjjVlrF4\/hqdefault\.jpg$/);
+          assert.ok(spotlight.unloaded);
+          assert.match(spotlight.label,/official music video/);
+          assert.equal(spotlight.image,"/images/field-notes-journal.png");
+          assert.equal(spotlight.imageAlt,"");
+          assert.ok(spotlight.imageLoaded&&spotlight.link&&!spotlight.overflow,label+" featured card");
+          await page.getByRole("button",{name:/Load Call Me Karizma/}).click();
+          const active=page.locator("#featured-artist iframe");
+          assert.equal(await active.getAttribute("src"),"https://www.youtube-nocookie.com/embed/K3GQjjVlrF4");
+          await page.getByRole("button",{name:"Close external video"}).click();
+          assert.equal(await active.count(),0);
+        }
         checks++;
       }
       assert.equal((await page.goto(origin + "/adventure/atlas/", {waitUntil:"domcontentloaded"})).status(), 200);
@@ -52,8 +77,21 @@ async function run() {
       assert.ok(atlas.title>=32*zoom/100 && atlas.title<=48*zoom/100);
       assert.ok(atlas.body>=20*zoom/100 && atlas.leading>=1.65);
       assert.ok(!atlas.overflow && atlas.violet && atlas.ren && atlas.converge && atlas.link);
-      await page.locator(".atlas-page details summary").click();
-      assert.ok(await page.locator(".atlas-page details").evaluate(el=>el.open));
+      const mainNav=page.getByRole("navigation",{name:"Main navigation"});
+      assert.equal(await mainNav.count(),1);
+      const play=mainNav.getByText("Play",{exact:true});
+      await play.focus();
+      await play.press("Enter");
+      assert.ok(await mainNav.getByRole("link",{name:"Adventure Atlas"}).isVisible());
+      assert.equal(await mainNav.getByRole("link",{name:"Adventure Atlas"}).getAttribute("aria-current"),"page");
+      await play.press("Enter");
+      assert.equal(await page.getByRole("navigation",{name:"Site directory"}).count(),1);
+      await page.locator(".atlas-page .editorial-spot-art img").scrollIntoViewIfNeeded();
+      await page.waitForFunction(() => document.querySelector(".atlas-page .editorial-spot-art img")?.naturalWidth>0);
+      assert.equal(await page.locator(".atlas-page .editorial-spot-art img").getAttribute("alt"),"");
+
+      await page.locator(".atlas-page .route-stops details summary").click();
+      assert.ok(await page.locator(".atlas-page .route-stops details").evaluate(el=>el.open));
       checks++;
       await page.close();
     }

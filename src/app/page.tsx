@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SiteMainNavigation from "./components/SiteMainNavigation";
 import Image from "next/image";
 import { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
@@ -9,15 +10,7 @@ const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-i
 export default function Home() {
   return (
     <main>
-      <header className="topbar campaign-topbar">
-        <Link className="wordmark" href="/" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
-        <nav className="campaign-main-nav" aria-label="Main navigation">
-          <details><summary>Play</summary><div><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link><Link href="/every-day/#fans">Interactive stories</Link><Link href="/every-day/#fan-opportunities">Fan opportunities</Link><a href="https://duet.loptrlab.com/">DUET</a><Link href="/playtest/">Community playtest</Link></div></details>
-          <details><summary>Music</summary><div><a href="#tour">All nine artist adventures</a><Link href="/music/devour/">DEVOUR</Link><Link href="/radio/">Your Week on Air</Link><Link href="/music/learn-a-cover/">Learn a cover</Link></div></details>
-          <details><summary>2027</summary><div><a href="#15-for-5">15 for 5</a><a href="#event">Bandcamp Friday</a><a href="#artist-outlook-2027">Artist outlook</a><a href="#pilot">Wembley</a></div></details>
-          <details><summary>About</summary><div><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field Notes</Link><Link href="/press/">Press &amp; Media</Link><Link href="/culture/">Cultural Rabbit Hole</Link><Link href="/field-notes/reaction-economy/#from-reaction-to-reflection">Community action</Link></div></details>
-        </nav>
-      </header>
+      <SiteMainNavigation homePage />
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-noise" aria-hidden="true" />

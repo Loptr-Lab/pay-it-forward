@@ -1,5 +1,8 @@
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
+import Image from "next/image";
+import SiteMainNavigation from "../../components/SiteMainNavigation";
+import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
 export const metadata = definePageMetadata({
@@ -10,13 +13,14 @@ export const metadata = definePageMetadata({
 
 export default function AdventureAtlas() {
   return <main className="experience-page fy-page atlas-page">
+    <SiteMainNavigation current="atlas" />
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Build Your Adventure", href: "/adventure/" }, { label: "Adventure Atlas", href: "/adventure/atlas/" }]} />
-    <section className="fy-hero">
+    <section className="fy-hero editorial-spotlight"><div>
       <p className="eyebrow">PLAY IT FORWARD · STORY AND WORLD MAP</p>
       <h1>Adventure Atlas</h1>
       <p className="experience-lede">Real places. Original stories. Optional commerce. One freely chosen exit.</p>
       <p>Follow either narrative perspective, explore optional games and listening windows, or leave freely. This map combines existing routes and design references, not a claim of artist participation or completed production.</p>
-    </section>
+    </div><figure className="editorial-spot-art"><Image src="/images/adventure-atlas-map.png" alt="" width={1448} height={1086} unoptimized /><figcaption className="editorial-note">Original AI-assisted illustration.</figcaption></figure></section>
     <section className="route-stops" aria-labelledby="atlas-map">
       <h2 id="atlas-map">The story network</h2>
       <div className="atlas-path-map" aria-label="Two narrative paths toward Wembley">
@@ -89,5 +93,6 @@ export default function AdventureAtlas() {
       </div>
     </section>
     <section className="route-stops"><h2>Expansion and validation</h2><p><Link href="/adventure/find-leah/">Find Leah — The Wild Web</Link> is an optional real-world nature and alternative-living discovery route, separate from fictional canon and without implied creator participation.</p><p>Extend the network with independently cleared stories and city modules. Keep entry and exit routes equivalent, preserve accessible alternatives, verify source records, and test the complete narrative path before release. Existing <a href="https://github.com/Loptr-Lab/training/blob/main/docs/NARRATIVE_CONTINUITY_INK.md">narrative continuity training</a> supplies the review method.</p><p><Link href="/adventure/#make-an-adventure">Build your own adventure</Link> · <Link href="/every-day/#fans">Explore existing pilots</Link></p></section>
+    <SiteDirectoryFooter tagline="INDEPENDENT · SELF-PACED · ADVENTURE ATLAS" />
   </main>;
 }
