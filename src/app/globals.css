@@ -306,27 +306,66 @@
 .editorial-callout-spaced { padding: 12px 20px; margin: 40px 0; }
 .editorial-accent { color: var(--accent); }
 .editorial-line-relaxed { line-height: 1.7; }
-.editorial-note { color: var(--muted); font-size: .9rem; }
-.editorial-kicker { color: var(--muted); letter-spacing: .12em; font-size: .8rem; }
+.editorial-note { color: var(--muted); font-size: 1rem; }
+.editorial-kicker { color: var(--muted); letter-spacing: .08em; font-size: 1rem; }
 .editorial-muted { color: var(--muted); }
 .editorial-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
 .editorial-grid { display: grid; grid-template-columns:minmax(0,1fr); gap: 16px; }
 .editorial-grid-spaced { margin-top: 40px; }
 .editorial-grid-cards { grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); }
-.editorial-note-small { font-size: .85rem; color: var(--muted); }
-.editorial-lede { font-size: 1.3rem; color: var(--muted); line-height: 1.6; }
+.editorial-note-small { font-size: 1rem; color: var(--muted); }
+/* Reading typography is deliberately separate from campaign and experience heroes.
+   Rem sizes preserve user text enlargement; no fixed line heights or clipping. */
+.editorial-article,
+.editorial-index {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.editorial-article h1,
+.editorial-index h1 {
+  font-size: clamp(2rem, calc(1.5rem + 2vw), 3rem);
+  line-height: 1.18;
+  letter-spacing: -.025em;
+  font-weight: 750;
+  margin: .5em 0 .65em;
+}
+.editorial-article h2,
+.editorial-index h2 {
+  font-size: clamp(1.5rem, calc(1.3rem + .6vw), 1.875rem);
+  line-height: 1.3;
+  letter-spacing: -.02em;
+  margin: 1.5em 0 .5em;
+}
+.editorial-article h3,
+.editorial-index h3 {
+  font-size: 1.375rem;
+  line-height: 1.4;
+  letter-spacing: normal;
+  margin: 1.2em 0 .5em;
+}
+.editorial-article p,
+.editorial-article li,
+.editorial-index p,
+.editorial-index li {
+  line-height: 1.7;
+}
+.editorial-article p:not([class]), .editorial-article li,
+.editorial-index p:not([class]), .editorial-index li { color: var(--text); }
+.editorial-article li + li { margin-top: .65em; }
+.editorial-article .eyebrow,
+.editorial-index .eyebrow { font-size: 1rem; letter-spacing: .08em; }
+.editorial-article :is(p, li) a:not(.button),
+.editorial-index :is(p, li) a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
+.editorial-lede { font-size: 1.3rem; color: var(--text); line-height: 1.65; }
 .editorial-lede-large { font-size: 1.35rem; }
-.editorial-lede-fluid { font-size: clamp(1.2rem,3vw,1.8rem); line-height: 1.5; color: var(--muted); }
-.editorial-title { font-size: clamp(3rem,8vw,6.5rem); line-height: .9; }
-.editorial-title-tight { letter-spacing: -.07em; }
-.editorial-title-resource { font-size: clamp(3rem,8vw,6rem); line-height: .9; }
-.editorial-title-wide { font-size: clamp(3rem,9vw,7rem); line-height: .9; letter-spacing: -.07em; }
+.editorial-lede-fluid { font-size: clamp(1.25rem, calc(1.15rem + .45vw), 1.5rem); line-height: 1.65; color: var(--text); }
 .editorial-line-open { line-height: 1.8; }
 .editorial-line-loose { line-height: 1.9; }
 .editorial-followup { margin-top: 32px; }
 .editorial-index { max-width: 1100px; margin: auto; }
-.editorial-summary { max-width: 700px; color: var(--muted); font-size: 1.2rem; line-height: 1.7; }
-.editorial-resource-lede { max-width: 760px; line-height: 1.7; color: var(--muted); }
+.editorial-summary { max-width: 700px; color: var(--text); font-size: 1.25rem; line-height: 1.7; }
+.editorial-resource-lede { max-width: 760px; line-height: 1.7; color: var(--text); }
 .editorial-article { max-width: 900px; margin: auto; padding: 5vw; }
 .editorial-article-spaced { padding: clamp(28px,6vw,80px) 5vw; }
 .editorial-table-scroll { overflow-x: auto; }
