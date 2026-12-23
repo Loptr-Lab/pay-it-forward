@@ -1,20 +1,21 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import AdventureShare from "./AdventureShare";
 import WembleyExperiment from "./WembleyExperiment";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
-const pageUrl = "https://loptr-lab.github.io/pay-it-forward/tour-resilience/london/";
+const pageUrl = SITE_ORIGIN + "/tour-resilience/london/";
 const description = "Ren Does OVO Wembley: three sold-out shows, ticket access, accessibility, self-paced London fan adventure and the original November archive.";
 const socialTitle = "The Wolf’s Gambit · Road to Wembley | PLAY IT FORWARD";
 const socialImage = {
-  url: "https://loptr-lab.github.io/pay-it-forward/play-it-forward-trailer.jpg",
+  url: SITE_ORIGIN + "/play-it-forward-trailer.jpg",
   width: 1536,
   height: 1024,
   alt: "Play It Forward’s illustrated trailer triptych",
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "London — The Wolf's Gambit | Plan B",
   description,
   alternates: { canonical: pageUrl },
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     description,
     images: [{ url: socialImage.url, alt: socialImage.alt }],
   },
-};
+});
 const wolf="Wolf's Tavern, 195 Evelyn Street, London SE8 5RE, UK";
 const yard="Deptford Market Yard, Deptford High Street, London SE8 4BX, UK";
 const wembleyVenue="OVO Arena Wembley, Arena Square, Engineers Way, Wembley Park, Wembley HA9 0AA, UK";

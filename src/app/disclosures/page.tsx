@@ -1,7 +1,8 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
-export const metadata = { alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/disclosures/" }, title: "Project & AI Disclosure | PLAY IT FORWARD", description: "Project status, independence, AI assistance, rights and participation boundaries." };
+export const metadata = definePageMetadata({ alternates: { canonical: SITE_ORIGIN + "/disclosures/" }, title: "Project & AI Disclosure | PLAY IT FORWARD", description: "Project status, independence, AI assistance, rights and participation boundaries." });
 
 export default function DisclosuresPage() {
   return <main className="experience-page">

@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
@@ -5,10 +6,10 @@ import FanEventBudget from "../../components/FanEventBudget";
 import type { Metadata } from "next";
 
 const path = "/field-notes/the-audience-makes-the-difference/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward"+path;
+const canonical = SITE_ORIGIN+path;
 const title = "The Audience Makes the Difference";
 const description = "The Skinner Brothers, grassroots autism fundraising, and ethical routes from music fandom to community, skills and paid work.";
-export const metadata: Metadata = {title: title+" | Play It Forward",description,alternates:{canonical},openGraph:{title,description,url:canonical,type:"article",publishedTime:"2026-12-17"}};
+export const metadata: Metadata = definePageMetadata({title: title+" | Play It Forward",description,alternates:{canonical},openGraph:{title,description,url:canonical,type:"article",publishedTime:"2026-12-17"}});
 const fees = [
  ["Three approved promotional posts","1–2 hours","$30–$60"],
  ["One captioned short video from supplied clips","1–2 hours","$40–$80"],

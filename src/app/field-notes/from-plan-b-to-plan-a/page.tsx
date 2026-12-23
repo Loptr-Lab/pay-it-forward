@@ -1,18 +1,19 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const articleUrl = "https://loptr-lab.github.io/pay-it-forward/field-notes/from-plan-b-to-plan-a/";
+const articleUrl = SITE_ORIGIN + "/field-notes/from-plan-b-to-plan-a/";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "From Plan B to Plan A: Letting Fans Help Build the Tour | PLAY IT FORWARD",
   description: "How Plan B Tour, Build Your Adventure, venue voting and Bandsintown opt-ins could help artists measure demand and plan resilient tours.",
   alternates: { canonical: articleUrl },
   openGraph: { title: "From Plan B to Plan A", description: "Letting fans help build the tour—with transparent demand signals and consent-based opt-ins.", url: articleUrl, type: "article" },
   twitter: { card: "summary", title: "From Plan B to Plan A", description: "Fan-powered tour discovery and resilient planning." },
-};
+});
 
 export default function FromPlanBToPlanA() {
   return <main className="field-notes">

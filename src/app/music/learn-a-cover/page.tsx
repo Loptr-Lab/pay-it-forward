@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-const site = "https://loptr-lab.github.io/pay-it-forward";
+const site = SITE_ORIGIN;
 const pageUrl = `${site}/music/learn-a-cover/`;
 const renVideoSrc = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment.mp4`;
 const renVideoPoster = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/ren-learning-moment-poster.jpg`;
@@ -13,7 +14,7 @@ const arrangementUrl = "https://whop.com/don-midi/prod_vrqRU0K4A2zFj/";
 const synthesiaUrl = "https://synthesiagame.com/";
 const synthesiaImportGuide = "https://www.synthesiagame.com/support/guide/addSongs";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Learn a Cover at Your Own Pace",
   description: "A beginner-friendly path from loving a song to learning a cover with Synthesia, authorized sheet music or MIDI, and room to make the performance your own.",
   alternates: { canonical: pageUrl },
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
     images: [`${site}/play-it-forward-trailer.jpg`],
   },
-};
+});
 
 export default function LearnACoverPage() {
   return <main className="experience-page music-story-page">

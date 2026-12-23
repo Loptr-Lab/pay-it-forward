@@ -1,17 +1,18 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const articleUrl = "https://loptr-lab.github.io/pay-it-forward/field-notes/reaction-economy/";
-export const metadata: Metadata = {
+const articleUrl = SITE_ORIGIN + "/field-notes/reaction-economy/";
+export const metadata: Metadata = definePageMetadata({
   title: "The Reaction Economy: Creator Alliances and Music Discovery | PLAY IT FORWARD",
   description: "How reaction creators can help emerging artists find audiences, and how opt-in permissions could reduce Content ID friction.",
   alternates: { canonical: articleUrl },
   openGraph: { title: "The Reaction Economy", description: "Creator alliances, Content ID friction, and a proposed permission program for music discovery.", url: articleUrl, type: "article" },
   twitter: { card: "summary", title: "The Reaction Economy", description: "Creator alliances and a better path for emerging music discovery." },
-};
+});
 
 export default function ReactionEconomy() {
   return <main className="field-notes">

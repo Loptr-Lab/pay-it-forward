@@ -1,10 +1,11 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "A Break, Not an Exit";
 const description = "Quieter concert spaces, relaxed venue partnerships and a transparent cost model for making cultural participation less exhausting.";
-const canonical = "https://loptr-lab.github.io/pay-it-forward/field-notes/a-break-not-an-exit/";
-export const metadata: Metadata = { title: title + " | PLAY IT FORWARD", description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "article", publishedTime: "2026-12-15" } };
+const canonical = SITE_ORIGIN + "/field-notes/a-break-not-an-exit/";
+export const metadata: Metadata = definePageMetadata({ title: title + " | PLAY IT FORWARD", description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "article", publishedTime: "2026-12-15" } });
 export default function Page() { return <main className="field-notes">
 <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/tour-resilience/">Tour resilience</Link></nav></header>
 <article className="editorial-article editorial-article-spaced">

@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -7,9 +8,9 @@ const title = "Plan B: Who Speaks for the Audience?";
 const path = "/field-notes/who-speaks-for-the-audience/";
 const description = "Turning ticketing frustration into collective audience representation, accessible participation and independent accountability.";
 const published = "2026-12-11";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
-const image = "https://loptr-lab.github.io/pay-it-forward/wolfs-gambit/road-to-wembley.webp";
-export const metadata: Metadata = { title: title + " | PLAY IT FORWARD", description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "article", publishedTime: published, images: [{url:image,alt:"Illustrated Road to Wembley journey"}] }, twitter: {card:"summary_large_image", title, description, images:[image]} };
+const canonical = SITE_ORIGIN + path;
+const image = SITE_ORIGIN + "/wolfs-gambit/road-to-wembley.webp";
+export const metadata: Metadata = definePageMetadata({ title: title + " | PLAY IT FORWARD", description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "article", publishedTime: published, images: [{url:image,alt:"Illustrated Road to Wembley journey"}] }, twitter: {card:"summary_large_image", title, description, images:[image]} });
 
 export default function Page() {
   return <main className="field-notes">

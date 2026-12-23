@@ -1,12 +1,13 @@
 /* eslint react/no-unescaped-entities: off */
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import type { Metadata } from "next";
 
-const canonical = "https://loptr-lab.github.io/pay-it-forward/field-notes/your-pds-your-terms/";
+const canonical = SITE_ORIGIN + "/field-notes/your-pds-your-terms/";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Your PDS, Your Terms: Owning an AT Protocol Identity | Play It Forward",
   description: "A people-first guide to AT Protocol PDS self-hosting, portable identity and account migration, including risks and costs, without sponsorship.",
   alternates: { canonical },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     url: canonical,
     type: "article",
   },
-};
+});
 
 export default function Page() {
   return <main>

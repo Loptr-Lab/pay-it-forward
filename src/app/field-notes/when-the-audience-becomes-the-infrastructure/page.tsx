@@ -1,14 +1,15 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "Plan B: When the Audience Becomes the Infrastructure";
 const path = "/field-notes/when-the-audience-becomes-the-infrastructure/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "A Minneapolis pilot for local entertainment and optional licensed concert exhibition, with artist control, territorial rights and resilient ticketing.";
 const published = "2026-12-09";
-const image = "https://loptr-lab.github.io/pay-it-forward/wolfs-gambit/road-to-wembley.webp";
-export const metadata: Metadata = { title, description, alternates: {canonical}, openGraph: {title, description, url:canonical, type:"article", publishedTime:published, images:[{url:image,alt:"Original illustrated Road to Wembley journey"}]}, twitter:{card:"summary_large_image",title,description,images:[image]} };
+const image = SITE_ORIGIN + "/wolfs-gambit/road-to-wembley.webp";
+export const metadata: Metadata = definePageMetadata({ title, description, alternates: {canonical}, openGraph: {title, description, url:canonical, type:"article", publishedTime:published, images:[{url:image,alt:"Original illustrated Road to Wembley journey"}]}, twitter:{card:"summary_large_image",title,description,images:[image]} });
 export default function Page(){return <main className="field-notes">
 <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/">Home</Link><Link href="/field-notes/">Field Notes</Link><Link href="/tour-resilience/">Plan B</Link></nav></header>
 <article className="editorial-article editorial-article-spaced">

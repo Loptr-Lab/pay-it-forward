@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -6,15 +7,15 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const title = "When the Pass Is the Clue";
 const published = "2026-11-26T09:00:00-06:00";
 const path = "/field-notes/when-the-pass-is-the-clue/";
-const canonical = "https://loptr-lab.github.io/pay-it-forward" + path;
+const canonical = SITE_ORIGIN + path;
 const description = "What two Hunger Games passes taught me about making a souvenir that opens a story.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title,
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, type: "article", publishedTime: published },
-};
+});
 
 export default function Page() {
   return <main className="field-notes">

@@ -1,14 +1,15 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 import RoutingReview from "./RoutingReview";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Tour Resilience & Local Creators | PLAY IT FORWARD",
   description: "A framework for tour contingencies, fan travel and local creators: verified updates, alternatives, creator sustainability and rights-cleared stories.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/tour-resilience/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/tour-resilience/" },
+});
 
 const routePressure = [
   { endDate: "2026-11-24", dates: "NOV 23 → 24", route: "Glasgow → Manchester", flag: "CONSECUTIVE SHOW DAYS", note: "No show-day travel buffer. Confirm the overnight, transport mode, load-in, soundcheck and crew call." },

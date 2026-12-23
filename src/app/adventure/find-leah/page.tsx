@@ -1,14 +1,15 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import WildWebReel from "../../components/WildWebReel";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: "Find Leah — The Wild Web",
   description: "A self-paced nature, folklore, bushcraft and alternative-living adventure with independent creator discovery and community stops around Wembley.",
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward/adventure/find-leah/" },
-};
+  alternates: { canonical: SITE_ORIGIN + "/adventure/find-leah/" },
+});
 
 const stops = [
   { title: "Union Park — pause near the arena", place: "Wembley Park, HA9", body: "An urban green space for a short observation or journaling break. Event-day noise and crowding may vary.", url: "https://wembleypark.com/live/wembley-park-neighbourhood-guide/", label: "Neighbourhood guide" },

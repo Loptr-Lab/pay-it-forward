@@ -1,3 +1,4 @@
+import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -7,11 +8,11 @@ const path = "/field-notes/map-of-gossip/";
 const title = "The Map of Gossip: Follow the Signal";
 const description = "From a halftime broadcast to a personalized feed: a source map and a playable response.";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = definePageMetadata({
   title: title + " | PLAY IT FORWARD",
   description,
-  alternates: { canonical: "https://loptr-lab.github.io/pay-it-forward" + path },
-};
+  alternates: { canonical: SITE_ORIGIN + path },
+});
 
 export default function MapOfGossip() {
   return (
@@ -32,9 +33,9 @@ export default function MapOfGossip() {
 
         <h2 id="public-record">Three focal points in the public record</h2>
         <ol>
-          <li><strong>2004 · Janet Jackson: the broadcast becomes the story.</strong> The <a href="https://www.justice.gov/osg/brief/fcc-v-cbs-corp-petition-0">CBS and FCC record</a> documents a two-performer halftime segment and a penalty directed at the broadcaster. Compare who acted, who was named in the headline, and whose account was included. The court record establishes a dispute over broadcasting, not the full consequences for Jackson or a finding of racial bias.</li>
+          <li><strong>2004 · Janet Jackson: the broadcast becomes the story.</strong> The <a href="https://www.justice.gov/osg/brief/fcc-v-cbs-corp-petition-0">federal government’s 2008 petition in FCC v. CBS</a> describes a two-performer halftime segment and a penalty directed at the broadcaster. Compare who acted, who was named in the headline, and whose account was included. The court record establishes a dispute over broadcasting, not the full consequences for Jackson or a finding of racial bias.</li>
           <li><strong>2018 · Halsey: a voice on its own terms.</strong> In <a href="https://music.apple.com/us/post/1438130796">her Apple Music interview about <em>Without Me</em></a>, Halsey has space to speak about her work in her own voice. Use this as a comparison in access to authorship, not as a racial foil, a finding about how every outlet treated her, or a factual verdict about another artist. A song is not a deposition.</li>
-          <li><strong>2020 · Megan Thee Stallion: who is asked to prove she deserves a hearing?</strong> In <a href="https://www.youtube.com/watch?v=x14j9J6tLvs"><em>Why I Speak Up for Black Women</em></a>, Megan names the racism and sexism Black women face when speaking about harm. Read that account first, then compare whose credibility coverage scrutinizes, who gets quoted directly, and whether later context is as visible as the first clip. Jackson and Megan are different cases; the shared question is who gets to define what happened and how anti-Black sexism can shape that answer.</li>
+          <li><strong>2020 · Megan Thee Stallion: who is asked to prove she deserves a hearing?</strong> In <a href="https://www.youtube.com/watch?v=x14j9J6tLvs"><em>Why I Speak Up for Black Women</em></a>, Megan names the racism and sexism Black women face when speaking about harm. See her <a href="https://www.nytimes.com/2020/10/13/opinion/megan-thee-stallion-black-women.html">original opinion essay</a> as well. Read that account first, then compare whose credibility coverage scrutinizes, who gets quoted directly, and whether later context is as visible as the first clip. Jackson and Megan are different cases; the shared question is who gets to define what happened and how anti-Black sexism can shape that answer.</li>
         </ol>
 
         <h2 id="amplification">From the control room to the feed</h2>
