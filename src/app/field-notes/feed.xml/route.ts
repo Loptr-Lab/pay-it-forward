@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"The Flip Side of MTV","path":"/field-notes/the-flip-side-of-mtv/","description":"MTV Rewind, RAD and the 15 for 5 challenge: independent cultural preservation, attribution and responsible stewardship.","pubDate":"Wed, 23 Dec 2026 10:00:00 GMT","currentGuid":true},
 {"title":"The Signal Trail: Bay Area Homecoming","path":"/field-notes/the-signal-trail/","description":"An independent catalogue-to-story adventure and optional July 2027 Alameda County Fair destination.","pubDate":"Tue, 22 Dec 2026 16:00:00 GMT","currentGuid":true},
 {"title":"From the Floppy Disk to the Feed","path":"/field-notes/from-the-floppy-disk-to-the-feed/","description":"Harlem jazz, hip-hop sampling, DatPiff, archives and cooperative discovery: preserving creative history without turning attention into the product.","pubDate":"Tue, 22 Dec 2026 12:00:00 GMT","currentGuid":true},
 {"title":"Pass the Mic: From a Sample Brief to Paid Work","path":"/field-notes/pass-the-mic/","description":"A 15-second music exercise and a concrete path from a first portfolio sample to one fairly scoped paid commission.","pubDate":"Sat, 19 Dec 2026 12:47:10 GMT"},

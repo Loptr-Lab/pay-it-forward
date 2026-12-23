@@ -5,6 +5,7 @@ const base = SITE_ORIGIN;
 // /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
+ {url:base+"/field-notes/the-flip-side-of-mtv/",lastModified:new Date("2026-12-23"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/the-signal-trail/",lastModified:new Date("2026-12-22"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/from-the-floppy-disk-to-the-feed/",lastModified:new Date("2026-12-22"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/pass-the-mic/",lastModified:new Date("2026-12-19"),changeFrequency:"monthly",priority:.7},
@@ -13,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/field-notes/keeping-a-promise/",lastModified:new Date("2026-12-18"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/the-audience-makes-the-difference/",lastModified:new Date("2026-12-17"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/when-the-artist-opens-the-door/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
- {url:base+"/",lastModified:new Date("2026-12-22"),changeFrequency:"weekly",priority:1},
+ {url:base+"/",lastModified:new Date("2026-12-23"),changeFrequency:"weekly",priority:1},
  {url:base+"/adventure/",lastModified:new Date("2026-12-22"),changeFrequency:"weekly",priority:.9},
  {url:base+"/adventure/purple-path/",lastModified:new Date("2026-12-22"),changeFrequency:"monthly",priority:.8},
  {url:base+"/adventure/the-clock-cant-dance/",lastModified:new Date("2026-12-16"),changeFrequency:"monthly",priority:.8},
@@ -26,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/route/",lastModified:new Date("2026-12-13"),changeFrequency:"weekly",priority:.9},
  {url:base+"/tour-resilience/",lastModified:new Date("2026-12-11"),changeFrequency:"weekly",priority:.7},
  {url:base+"/culture/unwritten-sister/",lastModified:new Date("2026-11-25"),changeFrequency:"monthly",priority:.8},
- {url:base+"/culture/",lastModified:new Date("2026-12-13"),changeFrequency:"monthly",priority:.8},
+ {url:base+"/culture/",lastModified:new Date("2026-12-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/devour/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
  {url:base+"/music/learn-a-cover/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.8},
  {url:base+"/filthy-yuck/",lastModified:new Date("2026-11-23"),changeFrequency:"monthly",priority:.8},
@@ -34,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
  {url:base+"/field-notes/when-the-audience-becomes-the-infrastructure/",lastModified:new Date("2026-12-09"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/who-speaks-for-the-audience/",lastModified:new Date("2026-12-11"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/a-break-not-an-exit/",lastModified:new Date("2026-12-15"),changeFrequency:"monthly",priority:.7},
- {url:base+"/field-notes/",lastModified:new Date("2026-12-22"),changeFrequency:"monthly",priority:.7},
+ {url:base+"/field-notes/",lastModified:new Date("2026-12-23"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/from-ghostwriter-to-shared-stage/",lastModified:new Date("2026-12-14"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/who-pays-when-the-software-fails/",lastModified:new Date("2026-12-08"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/build-the-experience-before-you-market/",lastModified:new Date("2026-12-06"),changeFrequency:"monthly",priority:.7},

@@ -75,7 +75,18 @@ const press = htmlByRoute.get("/press/");
 assert(press.includes('src="https://www.globallymealliance.org/hubfs/events%20pg.jpg"'), "Project Lab Coat poster missing");
 assert(press.includes("Read the official event announcement"), "Project Lab Coat text fallback missing");
 assert(!press.includes("ProjectLabCoatHeader-1024x309.jpg"), "Retired Project Lyme image URL");
+// Cultural preservation is an outbound discovery path, not a third-party embed or archive copy.
+const flipPath = "/field-notes/the-flip-side-of-mtv/";
+const flip = htmlByRoute.get(flipPath);
+assert(flip, "MTV preservation field note missing");
+for (const route of ["/", flipPath]) {
+  const page = htmlByRoute.get(route);
+  for (const url of ["https://wantmymtv.org/", "https://radarchive.org/"]) assert(page.includes(`href="${url}"`), "Missing archive link: " + route + " → " + url);
+}
+for (const route of ["/", "/culture/", "/field-notes/"]) assert(htmlByRoute.get(route).includes(flipPath), "Field note not discoverable from " + route);
+assert(!/<iframe\b/i.test(flip), "Archive exploration must not silently load third-party embeds");
 const feed = read("out/field-notes/feed.xml");
+assert(feed.includes(base + flipPath), "MTV field note missing from RSS");
 for (const m of feed.matchAll(/<link>([^<]+)<\/link>/g)) assert(m[1].startsWith(base + "/"), "Old RSS link: " + m[1]);
 assert(feed.includes('href="' + base + '/field-notes/feed.xml"'), "Wrong RSS self link");
 console.log("Verified " + expected.size + " canonical sitemap URLs and " + alias.size + " intentional alias; social metadata, internal links and RSS.");

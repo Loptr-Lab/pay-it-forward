@@ -95,6 +95,9 @@ export default function Home() {
           </div>
           <p><a className="text-link" href="https://www.youtube.com/watch?v=6k1OmwCNLUQ">Watch the archived PSA on YouTube <span aria-hidden="true">↗</span></a></p>
           <p>The PSA asks people to give time to others. Our 15-for-5 invitation and optional fifteen-minute exercise are separate, and you can try either without watching. No endorsement or affiliation is implied.</p>
+          <h4>Welcome to the flip side.</h4>
+          <p>One fan used his skills to preserve music television. Rediscover a decade with <a href="https://wantmymtv.org/">MTV Rewind</a>, then explore the people and craft behind the videos through <a href="https://radarchive.org/">RAD</a>.</p>
+          <Link className="text-link" href="/field-notes/the-flip-side-of-mtv/#15-for-5">Try the cultural preservation 15 for 5 ↗</Link>
         </article>
       </section>
 
