@@ -1,6 +1,8 @@
 "use client";
 import { SITE_ORIGIN } from "@/lib/site-metadata";
 import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ui-sdk/react/select";
 
 const activities = [
@@ -67,16 +69,16 @@ export default function AdventureBuilder() {
     catch { setCopied(false); }
   }
   return (
-    <section className="adventure-builder-section" id="make-an-adventure" aria-labelledby="builder-title">
-      <div className="danger-mobile" role="status" aria-live="polite">
-        <div className="danger-mobile-avatar" aria-hidden="true"><span className="danger-antenna"/><span className="danger-eye danger-eye-left"/><span className="danger-eye danger-eye-right"/><span className="danger-mouth"/><span className="danger-bolt danger-bolt-left"/><span className="danger-bolt danger-bolt-right"/></div>
-        <div className="danger-mobile-copy"><span className="danger-mobile-label">DANGER MOBILE // COMPANION MODULE</span><strong>{copied ? "QUEST ACQUIRED" : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED" : "QUEST SYSTEM ONLINE"}</strong><p>{sidekickMessage}</p></div>
-        <span className="danger-mobile-status" aria-hidden="true">●</span>
-      </div>
+    <section className="adventure-builder-section builder-with-spec" id="make-an-adventure" aria-labelledby="builder-title">
+      <div className="builder-workspace">
       <div className="builder-intro">
         <p className="eyebrow">PLAY IT FORWARD · MAKE IT YOURS</p>
         <h2 id="builder-title">BUILD AN<br/><em>ADVENTURE.</em></h2>
         <p>Choose a curated adventure or create your own. Add optional activities, practical access needs and a gathering invitation where applicable. Nothing is sent or posted.</p>
+      </div>
+      <div className="danger-mobile" role="status" aria-live="polite">
+        <div className="danger-mobile-copy"><span className="danger-mobile-label">DANGER MOBILE // COMPANION MODULE</span><strong>{copied ? "QUEST ACQUIRED" : (artist || location || interests || template !== "none") ? "SIGNAL LOCKED" : "QUEST SYSTEM ONLINE"}</strong><p>{sidekickMessage}</p></div>
+        <span className="danger-mobile-status" aria-hidden="true">●</span>
       </div>
       <div className="builder-panel">
         <div className="builder-fields">
@@ -107,6 +109,18 @@ export default function AdventureBuilder() {
           <p className="builder-note" role="status">{copied ? "Copied to clipboard. Use it with your chosen assistant—or edit it yourself." : "This preview updates as you make choices. It stays on this page until you copy it."}</p>
         </div>
       </div>
+      </div>
+      <aside className="builder-spec" aria-labelledby="builder-spec-title">
+        <p className="eyebrow">UNOFFICIAL SATIRE · UNPAID SPEC AD</p>
+        <h3 id="builder-spec-title" className="editorial-title-wide">NICE JACKET.<br/><em>WHERE’S MY CHECK?</em></h3>
+        <figure className="editorial-media-figure">
+          <a href="https://us.carhartt-wip.com/en-us/products/og-detroit-jacket-raven-black-stone-canvas-1129" aria-label="View the Carhartt WIP OG Detroit Jacket styling reference">
+            <Image src="/images/phuck-unofficial-workwear-concept.webp" width={1122} height={1402} unoptimized alt="Phuck Godfellow, fictional esports broadcaster, in an imagined dark green workwear jacket. Unpaid spec concept: Nice jacket. Where’s my check? Play is free. Production isn’t." />
+          </a>
+          <figcaption className="editorial-note">AI-generated outfit visualization, not a product photo. Unofficial concept; no sponsorship or endorsement.</figcaption>
+        </figure>
+        <p>Find the <a href="https://us.carhartt-wip.com/en-us/products/og-detroit-jacket-raven-black-stone-canvas-1129">actual Carhartt WIP jacket reference</a> or <Link href="/field-notes/nice-jacket-wheres-my-check/">read Field Note 034 about the test</Link>. Exploring the outfit and supporting production are optional; the adventure remains free.</p>
+      </aside>
     </section>
   );
 }

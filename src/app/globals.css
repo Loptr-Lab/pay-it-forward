@@ -711,6 +711,7 @@
 .editorial-spot-art { margin:0; width:min(100%,17rem); justify-self:end; text-align:right; }
 .editorial-spot-art img { display:block; width:100%; height:auto; }
 .editorial-media-figure { margin:0; min-width:0; }
+.editorial-media-figure > img { display:block; width:100%; max-width:100%; height:auto; }
 .editorial-media-figure .editorial-note { line-height:var(--reading-leading); margin:.65rem 0 0; }
 @media(max-width:700px){.editorial-spot-art{width:min(100%,13rem);justify-self:center;text-align:center}}
 .editorial-video-load {
@@ -739,3 +740,31 @@
 }
 .editorial-video-load:focus-visible { outline-offset:4px; }
 .editorial-media-figure > .button { margin-block:.75rem; }
+
+/* Keep the adventure tool compact beside the editorial spec concept, without shrinking controls. */
+.adventure-builder-section.builder-with-spec { grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); align-items:start; gap:clamp(24px,4vw,56px); }
+.builder-with-spec .builder-workspace { min-width:0; display:flex; flex-direction:column; align-items:stretch; gap:22px; max-width:54rem; }
+.builder-with-spec .danger-mobile { width:100%; max-width:none; grid-template-columns:minmax(0,1fr); margin:0; padding:14px 36px 14px 16px; }
+.builder-with-spec .danger-mobile-copy { grid-column:1; }
+.builder-with-spec .danger-mobile-copy p { max-width:none; font-size:1rem; }
+.builder-with-spec .danger-mobile-copy strong { font-size:1rem; }
+.builder-with-spec .danger-mobile-label { font-size:.85rem; }
+.builder-with-spec .builder-panel { width:100%; }
+.builder-with-spec .builder-fields { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.builder-with-spec .builder-field,.builder-with-spec .builder-field-label { font-size:1rem; overflow-wrap:anywhere; }
+.builder-with-spec .builder-template-description,.builder-with-spec .builder-note,.builder-with-spec .builder-prompt { font-size:1rem; line-height:1.55; }
+.builder-with-spec .builder-output-head { flex-wrap:wrap; }
+.builder-spec { min-width:0; max-width:34rem; width:100%; margin:0 auto; align-self:start; padding:clamp(14px,2.5vw,24px); border:1px solid var(--line); background:var(--surface); }
+.builder-spec h3 { font-size:var(--reading-section-size); line-height:var(--reading-section-leading); letter-spacing:normal; margin:.6em 0; overflow-wrap:normal; }
+.builder-spec > p:not(.eyebrow) { font-size:var(--reading-body-size); line-height:var(--reading-leading); color:var(--muted); }
+.builder-spec a:not(.button) { color:var(--lime); text-underline-offset:.14em; }
+.builder-spec figure a { display:block; }
+.builder-spec figure img { display:block; width:100%; height:auto; max-width:100%; }
+@media(max-width:900px){.adventure-builder-section.builder-with-spec{grid-template-columns:minmax(0,1fr);}.builder-with-spec .builder-workspace{max-width:none;}.builder-spec{max-width:36rem;}}
+@media(max-width:600px){.builder-with-spec .builder-fields{grid-template-columns:minmax(0,1fr);}.builder-with-spec .builder-template-field{grid-column:auto;}}
+
+.builder-with-spec .builder-intro { align-self:stretch; width:100%; max-width:100%; min-width:0; }
+.builder-with-spec .builder-intro h2 { font-size:var(--reading-title-size); line-height:var(--reading-title-leading); letter-spacing:-.035em; overflow-wrap:anywhere; }
+.builder-with-spec .builder-output,.builder-with-spec .builder-output-head,.builder-with-spec .builder-template-description,.builder-with-spec .builder-select-trigger,.builder-with-spec .builder-select-trigger > * { min-width:0; max-width:100%; overflow-wrap:anywhere; white-space:normal; }
+.builder-with-spec .builder-prompt { min-width:0; max-width:100%; }
+.builder-with-spec .builder-output-head .button { white-space:normal; overflow-wrap:anywhere; min-height:44px; }
