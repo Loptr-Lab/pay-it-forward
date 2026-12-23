@@ -95,6 +95,55 @@ async function run() {
       checks++;
       await page.close();
     }
+    // The companion status and builder share a header; the optional artwork begins on the next row.
+    for (const width of [320,390,820,1024,1440]) {
+      for (const zoom of [100,200]) {
+        const page = await browser.newPage({ viewport:{width,height:1000} });
+        await page.route("**/*", route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
+        assert.equal((await page.goto(origin + "/adventure/", {waitUntil:"domcontentloaded"})).status(),200);
+        if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+        const poster=page.locator(".builder-spec img");
+        await poster.scrollIntoViewIfNeeded();
+        await page.waitForFunction(()=>document.querySelector(".builder-spec img").naturalWidth > 0);
+        const data = await page.evaluate((zoom) => {
+          const section=document.querySelector(".builder-with-spec");
+          const head=section.querySelector(".builder-header");
+          const status=section.querySelector(".danger-mobile");
+          const label=status.querySelector(".danger-mobile-label");
+          const state=status.querySelector("strong");
+          const intro=section.querySelector(".builder-intro");
+          const panel=section.querySelector(".builder-panel");
+          const aside=section.querySelector(".builder-spec");
+          const image=aside.querySelector("img");
+          const bounds=el=>el.getBoundingClientRect();
+          const H=bounds(head),I=bounds(intro),D=bounds(status),P=bounds(panel),A=bounds(aside);
+          return { labelsAligned:Math.abs(bounds(label).left-bounds(state).left)<=2,
+            headerBeforeContent:H.bottom<=Math.min(P.top,A.top)+2,
+            headerSideBySide:D.left>=I.right-2 && Math.abs(D.top-I.top)<=2,
+            contentAligned:Math.abs(P.top-A.top)<=2 && A.left>=P.right-2,
+            headerStacked:D.top>=I.bottom-2,
+            contentStacked:A.top>=P.bottom-2,
+            noOverflow:[section,head,status,intro,panel,aside].every(el=>el.scrollWidth<=el.clientWidth+2),
+            fitsImage:bounds(image).width <= A.width && image.naturalWidth>0,
+            readable:parseFloat(getComputedStyle(section.querySelector(".builder-field-label")).fontSize)>=16*zoom/100,
+            dotNormalFlow:getComputedStyle(status.querySelector(".danger-mobile-status")).position==="static",
+            styleCount:document.querySelectorAll('link[rel="stylesheet"]').length };
+        }, zoom);
+        const testLabel=`Adventure builder ${width}px / ${zoom}%`;
+        assert.ok(data.labelsAligned&&data.headerBeforeContent&&data.noOverflow&&data.fitsImage&&data.readable&&data.dotNormalFlow&&data.styleCount===1,testLabel+" "+JSON.stringify(data));
+        assert.ok(width>900 ? data.headerSideBySide&&data.contentAligned : data.headerStacked&&data.contentStacked,testLabel+" content order "+JSON.stringify(data));
+        assert.equal(await poster.locator("xpath=..").getAttribute("href"),"https://us.carhartt-wip.com/en-us/products/og-detroit-jacket-raven-black-stone-canvas-1129");
+        assert.equal(await page.locator(".builder-spec a[href='/field-notes/nice-jacket-wheres-my-check/']").count(),1);
+        if (width===1024 && zoom===100) {
+          await page.getByLabel("Artist, creator or inspiration").fill("Layout QA");
+          await page.waitForFunction(()=>document.querySelector(".danger-mobile strong").textContent==="SIGNAL LOCKED"&&document.querySelector("textarea[aria-label='Generated adventure prompt']").value.includes("Layout QA"));
+          await page.locator(".builder-with-spec").screenshot({path:"layout-evidence/adventure-builder-desktop.png"});
+        }
+        if (width===390 && zoom===100) await page.locator(".builder-header").screenshot({path:"layout-evidence/adventure-builder-mobile-header.png"});
+        console.log("PASS "+testLabel);
+        await page.close();
+      }
+    }
     console.log(`Passed ${checks} editorial typography checks.`);
   } finally { await browser.close(); }
 }
