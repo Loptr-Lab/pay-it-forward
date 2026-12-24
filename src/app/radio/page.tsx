@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Breadcrumbs from "../components/Breadcrumbs";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
@@ -8,6 +9,20 @@ export default function RadioPage() {
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Your Week on Air",href:"/radio/"}]}/>
     <article>
       <header className="radio-hero"><p className="eyebrow">PLAY IT FORWARD · MUSIC DISCOVERY</p><h1>YOUR WEEK<br/><em>ON AIR.</em></h1><p className="experience-lede">Choose a theme, discover a track and build a listening journey around music that matters to you.</p><div className="hero-actions"><Link className="button primary" href="/#tour">EXPLORE ALL SIX ARTISTS ↗</Link><a className="button secondary" href="https://ibloud.github.io/pixie-creator-os/digital-jockey.html">CREATOR RADIO TOOLS ↗</a></div></header>
+      <section className="route-stops editorial-index editorial-spotlight" id="mayhem-on-air" aria-labelledby="mayhem-on-air-title">
+        <div>
+          <p className="eyebrow">COMMERCIAL BREAK · MAYHEM ON AIR</p>
+          <h2 id="mayhem-on-air-title">Your future is on the air!</h2>
+          <p className="editorial-spotlight-subtitle"><strong>Urban Alien Adventures · Next episode preview</strong></p>
+          <p>Phuck Godfellow interrupts your listening journey with a report from the Off-World Travel Bureau. His employee was sent to find Earth a new owner. She returned with a branching story and choices that refuse to reset. What could possibly go wrong?</p>
+          <p><a className="button primary" href="https://loptrlab.com/mayhem/#episode-preview">Open the episode preview</a></p>
+          <p className="editorial-note">Original fictional house ad. AI-assisted art and writing. Episode in development, not an actual broadcast schedule, paid placement or outside advertising network.</p>
+        </div>
+        <figure className="editorial-spot-art">
+          <Image src="/images/mayhem-on-air-poster.webp" alt="Space-age illustrated Mayhem On Air poster showing a flying commuter car, orbital radio tower, traveler and announcer. Your future is on the air! Urban Alien Adventures, next episode preview." width={1122} height={1402} unoptimized />
+          <figcaption className="editorial-note">Off-World Travel Bureau · original AI-assisted poster, Loptr Lab.</figcaption>
+        </figure>
+      </section>
       <section className="route-stops" id="independent-variable" aria-labelledby="independent-variable-title">
         <p className="eyebrow">PLAY IT FORWARD · ORIGINAL AI-ASSISTED LISTENING FEATURE</p>
         <h2 id="independent-variable-title">INDEPENDENT<br/><em>VARIABLE.</em></h2>

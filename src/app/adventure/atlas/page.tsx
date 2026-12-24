@@ -75,24 +75,61 @@ export default function AdventureAtlas() {
     </section>
     <section className="route-stops" aria-labelledby="atlas-signal">
       <h2 id="atlas-signal">The Hidden Atmosphere · non-canon reading exercise</h2>
-      <p><Link href="/field-notes/map-of-gossip/">Follow the Signal in the Map of Gossip</Link>: a sourced guide to how clips travel and an optional route back to the Wolf’s Tavern flashback. This proposed editorial exercise connects reading and play without changing the adventure, establishing story canon, or treating public timelines as story evidence.</p>
+      <div className="editorial-spotlight">
+        <p>A proposed editorial exercise connecting reading and play without changing the adventure, establishing story canon, or treating public timelines as story evidence.</p>
+        <article className="route-card"><h3>Follow the Signal</h3><p><Link href="/field-notes/map-of-gossip/">Open the Map of Gossip</Link>: a sourced guide to how clips travel and an optional route back to the Wolf’s Tavern flashback.</p></article>
+      </div>
     </section>
     <section className="route-stops" aria-labelledby="atlas-lineage">
       <h2 id="atlas-lineage">Design lineage · Battle the Beast</h2>
-      <p><a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> documents the earlier interactive story atlas and Ink prototype. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/story/battle-the-beast.ink">playable source</a> uses a fountain threshold, musical navigation, memory and returning to a junction. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/src/data.js">story atlas</a> identifies travel between realms as a narrative infrastructure. These are precedents for the secret-door and realm-transition design, not proof of a current franchise crossover.</p>
-      <p>The historical fan project remains separate. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/docs/VEILED_DOMINION_LINEAGE.md">Veiled Dominion lineage record</a> permits transferring abstract design principles, not franchise characters, settings, dialogue or media. The present pilot uses original fictional clues and a new narrative transition. The exact historical secret-door scene has not been located in the inspected source.</p>
-      <p>Ren’s 2024 Secret Garden Party performance is a real event and a possible false lead in the fictional mystery. The creator’s contemporaneous social archive is a separate provenance question; the relevant posts have not yet been recovered or verified. No artist influence, approval or collaboration is inferred.</p>
+      <div className="editorial-spotlight">
+        <div>
+        <p><a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> documents the earlier interactive story atlas and Ink prototype. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/story/battle-the-beast.ink">playable source</a> uses a fountain threshold, musical navigation, memory and returning to a junction. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/src/data.js">story atlas</a> identifies travel between realms as a narrative infrastructure. These are precedents for the secret-door and realm-transition design, not proof of a current franchise crossover.</p>
+        <p>The historical fan project remains separate. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/docs/VEILED_DOMINION_LINEAGE.md">Veiled Dominion lineage record</a> permits transferring abstract design principles, not franchise characters, settings, dialogue or media. The present pilot uses original fictional clues and a new narrative transition. The exact historical secret-door scene has not been located in the inspected source.</p>
+        </div>
+        <article className="route-card"><h3>Recovered creative provenance</h3>
+        <p>Ren’s 2024 Secret Garden Party performance is a real event and a possible false lead in the fictional mystery. Four contemporaneous public posts from I.B. Loud’s archive were recovered and their dates, text and linked-media descriptions verified on December 24, 2026. They document the creator’s developing story associations, not artist participation.</p>
+        <ul>
+          <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kwvbsjxujd2b">July 10, 2024</a>: letting go and freedom, reflected through a fictional character relationship.</li>
+          <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kyeahrzm662d">July 28, 2024</a>: Secret Garden, Battle the Beast and the original linked story.</li>
+          <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kygp3djjql2y">July 29, 2024</a>: Secret Garden Party, friendship and a linked television scene.</li>
+          <li><a href="https://bsky.app/profile/ibloud.xyz/post/3l6sg25jvtt2r">October 18, 2024</a>: audience, objective, map and stage as a framework for production.</li>
+        </ul>
+        <p>This is dated creative provenance, not evidence of personal communication, artist influence, approval or collaboration. The sources do not establish a shared fictional universe or alter the current adventure’s choices and endings.</p>
+        </article>
+      </div>
+    </section>
+    <section className="route-stops" aria-labelledby="atlas-production-review">
+      <h2 id="atlas-production-review">Story Atlas: From Story to Screen</h2>
+      <p>Story Atlas is a developing production-review layer, distinct from this player-facing Adventure Atlas. These professional perspectives help us identify requirements, not imply collaborators or endorsements.</p>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card"><h3>Editorial authority · Gale Anne Hurd</h3><p>On <a href="https://bsky.app/profile/galeannehurd.bsky.social/post/3n3l7p4gau22h">November 30, 2026 (December 1 UTC)</a>, the producer recalled Mandy Patinkin helping to review outtakes and revise scenes during <em>Alien Nation</em>. In her assessment, his input strengthened the film.</p><p><strong>Design requirement:</strong> retain alternate takes and performer feedback before people choose the final cut.</p></article>
+        <article className="route-card"><h3>Story continuity · Christopher Nolan</h3><p>In <a href="https://johnaugust.com/2024/scriptnotes-episode-622-the-one-with-christopher-nolan-transcript">Scriptnotes episode 622</a>, Nolan explains separating chronology from the presentation of a nonlinear film, and keeping the script updated as creative and practical changes arise in production.</p><p><strong>Design requirement:</strong> distinguish canonical event order, audience presentation order and the current production revision.</p></article>
+        <article className="route-card"><h3>Production handoffs · inkle</h3><p>The creators of <a href="https://www.inklestudios.com/ink/">Ink</a>, the scripting language used in our control story, announced <a href="https://bsky.app/profile/inkle.co/post/3mg3l4wm3vc25">Game Narrative Kaleidoscope</a> as a collection of practical game-writing and narrative-design perspectives.</p><p><strong>Design requirement:</strong> preserve source story logic and branch state in review without forcing writers into a different production tool.</p></article>
+        <article className="route-card"><h3>Player agency · Jon Weisnewski</h3><p>In a <a href="https://bsky.app/profile/sharkeatsman.bsky.social/post/3lcxzhleig22y">December 10, 2024, post</a>, the game designer reflected on games that provide space for players to tell their own stories instead of insisting on a single fixed account.</p><p><strong>Design requirement:</strong> preserve the consequences of each player’s choices without treating a different valid route as a mistake.</p></article>
+      </div>
+      <div className="route-cards route-cards-balanced atlas-review-steps">
+        <article className="route-card"><h3>Our control test</h3><p><a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> yielded 218 reachable path prefixes and 54 completed playthroughs; 88 visits changed the available choices based on earlier decisions. No crash or dead end was observed in that local test. This demonstrates an interactive story continuity check, not a completed film-production integration.</p></article>
+        <article className="route-card"><h3>Next production test</h3><p>Connect scene and shot identifiers, alternate takes and decision history in a synthetic production scene. Preserve a rejected take and an approved revision without losing performer input; keep editorial approval with people.</p></article>
+      </div>
+      <p>Independent commentary and development proposal. No affiliation, endorsement, or participation by the cited professionals or their organizations is implied.</p>
     </section>
     <section className="route-stops" aria-labelledby="atlas-commerce">
       <h2 id="atlas-commerce">Narrative-led commerce</h2>
       <p>Players discover an object or a place first and may then visit its merchant. Purchasing never changes access to clues or endings. External checkout stays with the merchant.</p>
-      <div className="route-cards route-cards-balanced">
+      <div className="route-cards atlas-commerce-grid">
         <article className="route-card"><h3>Existing discovery links</h3><p>The Rebel candle, FILTHY YUCK! comic, tavern accommodation and official concert information. No verified affiliate agreement or sales attribution.</p></article>
         <article className="route-card"><h3>Existing separate prototype</h3><p>The Yellow Door demonstrates optional artist-specific Shopify cart permalinks. Stock, pricing, merchant authorization and conversion remain outside the prototype.</p></article>
         <article className="route-card"><h3>Expansion opportunities</h3><p>Original Keeper’s ledger, cards, tabletop experiences, artist recordings and additional city routes. These are proposals, not launched integrations or revenue projections.</p></article>
       </div>
     </section>
-    <section className="route-stops"><h2>Expansion and validation</h2><p><Link href="/adventure/find-leah/">Find Leah — The Wild Web</Link> is an optional real-world nature and alternative-living discovery route, separate from fictional canon and without implied creator participation.</p><p>Extend the network with independently cleared stories and city modules. Keep entry and exit routes equivalent, preserve accessible alternatives, verify source records, and test the complete narrative path before release. Existing <a href="https://github.com/Loptr-Lab/training/blob/main/docs/NARRATIVE_CONTINUITY_INK.md">narrative continuity training</a> supplies the review method.</p><p><Link href="/adventure/#make-an-adventure">Build your own adventure</Link> · <Link href="/every-day/#fans">Explore existing pilots</Link></p></section>
+    <section className="route-stops" aria-labelledby="atlas-expansion">
+      <h2 id="atlas-expansion">Expansion and validation</h2>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card"><h3>Explore an existing pilot</h3><p><Link href="/adventure/find-leah/">Find Leah — The Wild Web</Link> is an optional real-world nature and alternative-living discovery route, separate from fictional canon and without implied creator participation.</p><p><Link href="/every-day/#fans">Explore existing pilots</Link></p></article>
+        <article className="route-card"><h3>Build and verify a new route</h3><p>Extend the network with independently cleared stories and city modules. Keep entry and exit routes equivalent, preserve accessible alternatives, verify source records, and test the complete narrative path before release. Existing <a href="https://github.com/Loptr-Lab/training/blob/main/docs/NARRATIVE_CONTINUITY_INK.md">narrative continuity training</a> supplies the review method.</p><p><Link href="/adventure/#make-an-adventure">Build your own adventure</Link></p></article>
+      </div>
+    </section>
     <SiteDirectoryFooter tagline="INDEPENDENT · SELF-PACED · ADVENTURE ATLAS" />
   </main>;
 }

@@ -93,6 +93,25 @@ async function run() {
       await page.locator(".atlas-page .route-stops details summary").click();
       assert.ok(await page.locator(".atlas-page .route-stops details").evaluate(el=>el.open));
       checks++;
+      // The radio house ad is an editorial feature, not a tiny caption.
+      assert.equal((await page.goto(origin + "/radio/", {waitUntil:"domcontentloaded"})).status(), 200);
+      if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+      const broadcast = await page.evaluate(() => {
+        const card = document.querySelector("#mayhem-on-air");
+        const title = card.querySelector("h2");
+        const subtitle = card.querySelector(".editorial-spotlight-subtitle");
+        const size = el => parseFloat(getComputedStyle(el).fontSize);
+        const leading = el => parseFloat(getComputedStyle(el).lineHeight) / size(el);
+        return {title:size(title), titleLeading:leading(title), subtitle:size(subtitle), subtitleLeading:leading(subtitle),
+          fits:[card,title,subtitle].every(el=>el.scrollWidth<=el.clientWidth+2),
+          overflow:document.documentElement.scrollWidth>innerWidth+1,
+          styles:document.querySelectorAll('link[rel="stylesheet"]').length};
+      });
+      const radioLabel = `Radio broadcast at ${width}px / ${zoom}% text`;
+      assert.ok(broadcast.title>=32*zoom/100 && broadcast.title<=48*zoom/100 && broadcast.titleLeading>=1.15,radioLabel+" title "+JSON.stringify(broadcast));
+      assert.ok(broadcast.subtitle>=24*zoom/100 && broadcast.subtitle<=30*zoom/100 && broadcast.subtitleLeading>=1.25,radioLabel+" subtitle "+JSON.stringify(broadcast));
+      assert.ok(broadcast.fits && !broadcast.overflow && broadcast.styles===1,radioLabel+" layout "+JSON.stringify(broadcast));
+      checks++;
       await page.close();
     }
     // The companion status and builder share a header; the optional artwork begins on the next row.

@@ -697,6 +697,13 @@
 .atlas-page .atlas-path-lanes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
 .atlas-page .route-cards.route-cards-balanced { grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
 .atlas-page .route-stops a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
+/* Lower Atlas sections: preserve shared gutters; place related prose and references in the same responsive grid. */
+.atlas-page .route-stops:is([aria-labelledby="atlas-production-review"],[aria-labelledby="atlas-commerce"]) > p { max-width:none; }
+.atlas-page .route-stops .editorial-spotlight > div > p { max-width:70ch; }
+.atlas-page .atlas-review-steps { margin-block-start:1rem; }
+.atlas-page .atlas-commerce-grid { grid-template-columns:minmax(0,1fr); }
+@media(min-width:82rem) { .atlas-page .atlas-commerce-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); } }
+@media(max-width:60rem) { .atlas-page .fy-hero .editorial-spot-art { justify-self:center; text-align:center; } }
 .atlas-page details summary { cursor: pointer; padding-block: .5em; }
 
 
@@ -714,6 +721,14 @@
 .editorial-media-figure > img { display:block; width:100%; max-width:100%; height:auto; }
 .editorial-media-figure .editorial-note { line-height:var(--reading-leading); margin:.65rem 0 0; }
 @media(max-width:700px){.editorial-spot-art{width:min(100%,13rem);justify-self:center;text-align:center}}
+/* Radio house ad: use the shared reading scale, not small campaign-button text. */
+#mayhem-on-air { max-width:none; margin-inline:0; }
+#mayhem-on-air h2 { font-size:var(--reading-title-size); line-height:var(--reading-title-leading); letter-spacing:-.025em; margin:.35em 0 .6em; overflow-wrap:anywhere; }
+.editorial-spotlight .editorial-spotlight-subtitle { font-size:var(--reading-section-size); line-height:var(--reading-section-leading); color:var(--text); margin:0 0 .65em; overflow-wrap:anywhere; }
+#mayhem-on-air .editorial-spot-art { width:min(100%,25rem,480px); }
+@media(max-width:56rem) { #mayhem-on-air .editorial-spot-art { justify-self:center; text-align:center; } }
+#mayhem-on-air .button { font-size:var(--reading-body-size); line-height:1.4; letter-spacing:normal; white-space:normal; max-width:100%; overflow-wrap:anywhere; text-align:center; min-height:3rem; }
+
 .editorial-video-load {
   position:absolute;
   inset:0;
