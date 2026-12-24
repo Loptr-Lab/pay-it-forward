@@ -90,6 +90,13 @@ export default function AdventureAtlas() {
       </ul>
       <p>This is dated creative provenance, not evidence of personal communication, artist influence, approval or collaboration. The sources do not establish a shared fictional universe or alter the current adventure’s choices and endings.</p>
     </section>
+    <section className="route-stops" aria-labelledby="atlas-production-review">
+      <h2 id="atlas-production-review">Production notes · Who gets to shape the edit?</h2>
+      <p>On <a href="https://bsky.app/profile/galeannehurd.bsky.social/post/3n3l7p4gau22h">November 30, 2026 (December 1 UTC), producer Gale Anne Hurd recalled</a> how Mandy Patinkin came into the editing room during <em>Alien Nation</em> to look at outtakes and discuss revisions. In her assessment, his contribution strengthened the finished film. The lesson for our developing production workflow: alternate takes are not just disposable footage, and a performer can contribute to an editorial decision.</p>
+      <p><strong>Our response: Story Atlas.</strong> We are testing a visual review layer that connects narrative choices, continuity, scene and shot identifiers, alternate takes and decision history. The aim is to let writers, performers, editors and other departments see the impact of a proposed change before a scene is locked, while leaving creative approval with people.</p>
+      <p>Our existing <a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> control story yielded 218 reachable path prefixes and 54 completed playthroughs in a local continuity test; 88 visits changed the available choices based on earlier decisions. No crash or dead end was observed in that test. This is evidence about an interactive story prototype, not a completed film-production integration. Next test: preserve a rejected take and an approved revision in a synthetic scene without losing the performer’s input.</p>
+      <p>Independent commentary and development proposal. No affiliation, endorsement or participation by Hurd, Patinkin or Valhalla Entertainment is implied.</p>
+    </section>
     <section className="route-stops" aria-labelledby="atlas-commerce">
       <h2 id="atlas-commerce">Narrative-led commerce</h2>
       <p>Players discover an object or a place first and may then visit its merchant. Purchasing never changes access to clues or endings. External checkout stays with the merchant.</p>
