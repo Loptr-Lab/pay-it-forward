@@ -81,7 +81,14 @@ export default function AdventureAtlas() {
       <h2 id="atlas-lineage">Design lineage · Battle the Beast</h2>
       <p><a href="https://github.com/ibloud/battle-the-beast">Battle the Beast</a> documents the earlier interactive story atlas and Ink prototype. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/story/battle-the-beast.ink">playable source</a> uses a fountain threshold, musical navigation, memory and returning to a junction. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/src/data.js">story atlas</a> identifies travel between realms as a narrative infrastructure. These are precedents for the secret-door and realm-transition design, not proof of a current franchise crossover.</p>
       <p>The historical fan project remains separate. Its <a href="https://github.com/ibloud/battle-the-beast/blob/main/docs/VEILED_DOMINION_LINEAGE.md">Veiled Dominion lineage record</a> permits transferring abstract design principles, not franchise characters, settings, dialogue or media. The present pilot uses original fictional clues and a new narrative transition. The exact historical secret-door scene has not been located in the inspected source.</p>
-      <p>Ren’s 2024 Secret Garden Party performance is a real event and a possible false lead in the fictional mystery. The creator’s contemporaneous social archive is a separate provenance question; the relevant posts have not yet been recovered or verified. No artist influence, approval or collaboration is inferred.</p>
+      <p>Ren’s 2024 Secret Garden Party performance is a real event and a possible false lead in the fictional mystery. Four contemporaneous public posts from I.B. Loud’s archive were recovered and their dates, text and linked-media descriptions verified on December 24, 2026. They document the creator’s developing story associations, not artist participation.</p>
+      <ul>
+        <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kwvbsjxujd2b">July 10, 2024</a>: letting go and freedom, reflected through a fictional character relationship.</li>
+        <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kyeahrzm662d">July 28, 2024</a>: Secret Garden, Battle the Beast and the original linked story.</li>
+        <li><a href="https://bsky.app/profile/ibloud.xyz/post/3kygp3djjql2y">July 29, 2024</a>: Secret Garden Party, friendship and a linked television scene.</li>
+        <li><a href="https://bsky.app/profile/ibloud.xyz/post/3l6sg25jvtt2r">October 18, 2024</a>: audience, objective, map and stage as a framework for production.</li>
+      </ul>
+      <p>This is dated creative provenance, not evidence of personal communication, artist influence, approval or collaboration. The sources do not establish a shared fictional universe or alter the current adventure’s choices and endings.</p>
     </section>
     <section className="route-stops" aria-labelledby="atlas-commerce">
       <h2 id="atlas-commerce">Narrative-led commerce</h2>
