@@ -697,6 +697,13 @@
 .atlas-page .atlas-path-lanes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
 .atlas-page .route-cards.route-cards-balanced { grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
 .atlas-page .route-stops a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
+/* Lower Atlas sections: preserve shared gutters; place related prose and references in the same responsive grid. */
+.atlas-page .route-stops:is([aria-labelledby="atlas-production-review"],[aria-labelledby="atlas-commerce"]) > p { max-width:none; }
+.atlas-page .route-stops .editorial-spotlight > div > p { max-width:70ch; }
+.atlas-page .atlas-review-steps { margin-block-start:1rem; }
+.atlas-page .atlas-commerce-grid { grid-template-columns:minmax(0,1fr); }
+@media(min-width:82rem) { .atlas-page .atlas-commerce-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); } }
+@media(max-width:60rem) { .atlas-page .fy-hero .editorial-spot-art { justify-self:center; text-align:center; } }
 .atlas-page details summary { cursor: pointer; padding-block: .5em; }
 
 
