@@ -714,6 +714,11 @@
 .editorial-media-figure > img { display:block; width:100%; max-width:100%; height:auto; }
 .editorial-media-figure .editorial-note { line-height:var(--reading-leading); margin:.65rem 0 0; }
 @media(max-width:700px){.editorial-spot-art{width:min(100%,13rem);justify-self:center;text-align:center}}
+/* Radio house ad: use the shared reading scale, not small campaign-button text. */
+#mayhem-on-air h2 { margin:.35em 0 .6em; }
+#mayhem-on-air .editorial-spot-art { width:min(100%,20rem); }
+#mayhem-on-air .button { font-size:var(--reading-body-size); line-height:1.4; letter-spacing:normal; white-space:normal; max-width:100%; overflow-wrap:anywhere; text-align:center; min-height:3rem; }
+
 .editorial-video-load {
   position:absolute;
   inset:0;
