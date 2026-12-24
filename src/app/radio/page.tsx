@@ -13,7 +13,7 @@ export default function RadioPage() {
         <div>
           <p className="eyebrow">COMMERCIAL BREAK · MAYHEM ON AIR</p>
           <h2 id="mayhem-on-air-title">Your future is on the air!</h2>
-          <p><strong>Urban Alien Adventures · Next episode preview</strong></p>
+          <p className="editorial-spotlight-subtitle"><strong>Urban Alien Adventures · Next episode preview</strong></p>
           <p>Phuck Godfellow interrupts your listening journey with a report from the Off-World Travel Bureau. His employee was sent to find Earth a new owner. She returned with a branching story and choices that refuse to reset. What could possibly go wrong?</p>
           <p><a className="button primary" href="https://loptrlab.com/mayhem/#episode-preview">Open the episode preview</a></p>
           <p className="editorial-note">Original fictional house ad. AI-assisted art and writing. Episode in development, not an actual broadcast schedule, paid placement or outside advertising network.</p>
