@@ -319,14 +319,16 @@
 .editorial-article,
 .editorial-index,
 .atlas-page .fy-hero,
-.atlas-page .route-stops {
+.atlas-page .route-stops,
+.survival-guide {
   font-size: var(--reading-body-size);
   line-height: var(--reading-leading);
   color: var(--text);
 }
 .editorial-article h1,
 .editorial-index h1,
-.atlas-page .fy-hero h1 {
+.atlas-page .fy-hero h1,
+.survival-guide > h2 {
   font-size: var(--reading-title-size);
   line-height: var(--reading-title-leading);
   letter-spacing: -.025em;
@@ -343,7 +345,8 @@
 }
 .editorial-article h3,
 .editorial-index h3,
-.atlas-page h3 {
+.atlas-page h3,
+.survival-guide h3 {
   font-size: 1.375rem;
   line-height: 1.4;
   letter-spacing: normal;
@@ -353,7 +356,8 @@
 .editorial-article li,
 .editorial-index p,
 .editorial-index li,
-.atlas-page :is(p, li, summary) {
+.atlas-page :is(p, li, summary),
+.survival-guide :is(p, li) {
   line-height: var(--reading-leading);
 }
 .editorial-article p:not([class]), .editorial-article li,
@@ -361,7 +365,8 @@
 .editorial-article li + li { margin-top: .65em; }
 .editorial-article .eyebrow,
 .editorial-index .eyebrow,
-.atlas-page .eyebrow { font-size: 1rem; letter-spacing: .08em; }
+.atlas-page .eyebrow,
+.survival-guide .eyebrow { font-size: 1rem; letter-spacing: .08em; }
 .editorial-article :is(p, li) a:not(.button),
 .editorial-index :is(p, li) a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
 .editorial-lede { font-size: 1.3rem; color: var(--text); line-height: 1.65; }
@@ -785,3 +790,11 @@
 .builder-with-spec .builder-output,.builder-with-spec .builder-output-head,.builder-with-spec .builder-template-description,.builder-with-spec .builder-select-trigger,.builder-with-spec .builder-select-trigger > * { min-width:0; max-width:100%; overflow-wrap:anywhere; white-space:normal; }
 .builder-with-spec .builder-prompt { min-width:0; max-width:100%; }
 .builder-with-spec .builder-output-head .button { white-space:normal; overflow-wrap:anywhere; min-height:44px; }
+
+/* Adventure School contingency reference: reuse the shared reading scale and card grid. */
+.survival-guide { padding-block: clamp(1.75rem, 4vw, 3.5rem); overflow-wrap: anywhere; }
+.survival-guide .route-cards.route-cards-balanced { grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr)); }
+.survival-guide .route-card { min-width:0; }
+.survival-guide .route-card > p:not(.eyebrow) { line-height:var(--reading-leading); }
+.survival-guide .editorial-callout { margin-block:1rem; }
+.survival-guide a { text-decoration:underline; text-underline-offset:.15em; }

@@ -56,6 +56,37 @@ export default function AdventurePage() {
       <article className="route-card"><h3>Access and a free exit</h3><p>Check transport, step-free access, written communication, rest, safe public meeting points and a way home. No diagnosis or explanation required.</p><Link className="text-link" href="/tour-resilience/">Access &amp; travel guidance ↗</Link><Link className="text-link" href="/tour-resilience/london/#wembley-transport-budget">Wembley transport ↗</Link></article>
       <article className="route-card"><h3>Support local creators</h3><p>Choose optional cafés, bookshops, galleries, community gardens and independent makers that fit your budget.</p><Link className="text-link" href="/route/">City guides ↗</Link><Link className="text-link" href="/adventure/find-leah/#wembley-nature">Community &amp; nature stops ↗</Link></article>
     </div></section>
+    <section className="route-stops survival-guide" id="surviving-earth" aria-labelledby="survival-guide-title">
+      <p className="eyebrow">MAYHEM ON AIR · ADVENTURE SCHOOL</p>
+      <h2 id="survival-guide-title">Phuck Godfellow’s Guide to Surviving Earth</h2>
+      <p className="editorial-callout">“You booked the adventure. Did you budget for the part where Earth changes the itinerary?”</p>
+      <p>Every good adventure needs a Plan B. Learn how to turn an unexpected problem into a meaningful decision, without making danger, expense or disability a condition of play.</p>
+      <div className="route-cards route-cards-balanced">
+        <article className="route-card">
+          <h3>From handbook to world</h3>
+          <p>Joshua Piven and David Borgenicht’s <em>The Worst-Case Scenario Survival Handbook</em> began in 1999. The creators describe how they researched unlikely action-movie predicaments with specialists, then expanded the format into travel books, licensed games, television and a touring interactive exhibition. A useful precedent for building a library of short, adaptable scenarios rather than a single release.</p>
+          <p><a href="https://www.worstcasescenario.com/the-worst-case-scenario-survival-handbook-original">Original book and official purchase options</a> · <a href="https://www.worstcasescenario.com/about-index">Franchise history</a> · <a href="https://www.chroniclebooks.com/products/the-worst-case-scenario-survival-handbook-1">Revised 2019 edition</a>.</p>
+        </article>
+        <article className="route-card">
+          <h3>Try a five-minute side quest</h3>
+          <p>Fictional scenario: a concert is cancelled. Your phone is nearly empty, the next ride is expensive and the replacement venue has not confirmed access. What matters more than finishing the itinerary?</p>
+          <p><strong>Choose:</strong> find a verified accessible alternative within budget, pause to reconnect with your travel party, or end the outing and return safely. Sketch how each choice changes the remaining route, costs and available options. Give every route a free exit.</p>
+          <p>No travel or purchase required. Do this at home, on paper or with a friend. Never stage a real emergency to test a story.</p>
+        </article>
+        <article className="route-card">
+          <h3>Test the story, not the traveler</h3>
+          <p>Adventure School: write one disrupted plan, two feasible alternatives and an ending that lets the player leave. Story Atlas: mark the affected stop, dependencies, access needs and recovery route. Compare the consequences without resetting decisions the player already made.</p>
+          <p><Link href="/adventure/atlas/#atlas-production-review">Story Atlas production review</Link> · <a href="https://loptrlab.com/training/">Loptr Lab training</a>.</p>
+        </article>
+        <article className="route-card">
+          <h3>Bring the lesson to GerryLand</h3>
+          <p>Use the Las Vegas adventure prototype to plan for cancellations, misplaced belongings, inaccessible routes and unexpected fees. Record estimated versus actual expenses and confirm venue and transport alternatives before real travel.</p>
+          <p><a href="https://mreazy.loptrlab.com/GERRYLAND-PLAY.html?v=4#route">Explore the independent GerryLand browser prototype</a> · <Link href="/tour-resilience/">Travel and access planning</Link>.</p>
+          <p>For real emergencies, follow local emergency services and current authoritative advice, including the <a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/inclusive-preparedness-resources.html">American Red Cross inclusive preparedness resources</a>.</p>
+        </article>
+      </div>
+      <p>Original fictional commentary and practice exercise, not emergency instruction or an adaptation of the handbook. All book rights remain with their owners; no affiliation, endorsement or licensed reuse is implied.</p>
+    </section>
     <section className="quest-intro compact-section" id="discover"><h2>Follow the artists</h2><p>Find the artist’s own music, current show sources and creative journey in the central artist directory rather than repeating the entire roster here.</p><div className="hero-actions"><Link className="button primary" href="/#tour">ALL ARTIST ADVENTURES ↗</Link><Link className="button secondary" href="/#artist-outlook-2027">2027 ARTIST OUTLOOK ↗</Link></div></section>
     <section className="route-stops" id="post-show"><p className="eyebrow">AFTER THE ADVENTURE · PASS IT FORWARD</p><h2 id="whats-your-story">What will you create together?</h2><p>Share a permitted discovery, teach someone a move, create an original zine or document useful playtest feedback. Keep personal stories private unless you choose otherwise.</p><div className="route-cards route-cards-balanced"><article className="route-card"><h3>Learn from the creators</h3><p>Explore <a href="https://soundcloud.com/bardotheunicorn/doomsday-holiday-bardo-remix">Bardo Novotny’s DOOMSDAY HOLIDAY remix</a> and <a href="https://bransonhoog.com/">Branson Hoog’s tattoo work</a>.</p><Link className="text-link" href="/every-day/#makers">Maker path ↗</Link></article><article className="route-card"><h3>Build with others</h3><p>Learn from collaborative handoffs, testing and creative production.</p><a className="text-link" href="https://loptrlab.com/mayhem/#participate">Gods of Mayhem ↗</a><details><summary>Production resources</summary><p><a href="https://50ways.loptrlab.com/docs/series-bible.html">50 Ways production notes</a> · <a href="https://ibloud.github.io/ecosystem/projects/50-ways/treatment.html">Creative treatment</a></p></details></article><article className="route-card"><h3>Keep connecting</h3><Link className="text-link" href="/every-day/#fan-opportunities">Fan opportunities ↗</Link><Link className="text-link" href="/tour-resilience/london/#find-your-party">Wembley · Find Your Party ↗</Link><Link className="text-link" href="/route/#post-show">Show activities &amp; city archive ↗</Link></article></div><p id="press"><span id="press-contact">Research and creator stories:</span> <Link href="/press/">Press &amp; media</Link> · <Link href="/field-notes/">Field Notes</Link> · <Link href="/field-notes/media-resources/">Editorial contacts</Link></p></section>
     <SiteDirectoryFooter tagline="INDEPENDENT · ACCESSIBLE · SELF-PACED" />

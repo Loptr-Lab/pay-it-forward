@@ -121,6 +121,25 @@ async function run() {
         await page.route("**/*", route => route.request().url().startsWith(origin) ? route.continue() : route.abort());
         assert.equal((await page.goto(origin + "/adventure/", {waitUntil:"domcontentloaded"})).status(),200);
         if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+        const guide=await page.locator("#surviving-earth").evaluate(section=>{
+          const heading=section.querySelector("h2");
+          const paragraphs=[...section.querySelectorAll(".route-card p")];
+          const cards=[...section.querySelectorAll(".route-card")];
+          const bounds=element=>element.getBoundingClientRect();
+          return { cards:cards.length, heading:parseFloat(getComputedStyle(heading).fontSize),
+            body:Math.min(...paragraphs.map(p=>parseFloat(getComputedStyle(p).fontSize))),
+            leading:Math.min(...paragraphs.map(p=>parseFloat(getComputedStyle(p).lineHeight)/parseFloat(getComputedStyle(p).fontSize))),
+            fits:[section,heading,...paragraphs,...cards].every(el=>el.scrollWidth<=el.clientWidth+2),
+            noPageOverflow:document.documentElement.scrollWidth<=innerWidth+1,
+            links:[...section.querySelectorAll("a")].every(a=>bounds(a).width>0&&bounds(a).height>0),
+            styles:document.querySelectorAll('link[rel="stylesheet"]').length };
+        });
+        const guideLabel=`Surviving Earth ${width}px / ${zoom}%`;
+        assert.ok(guide.cards===4&&guide.heading>=32*zoom/100&&guide.body>=20*zoom/100&&guide.leading>=1.69&&guide.fits&&guide.noPageOverflow&&guide.links&&guide.styles===1,guideLabel+" "+JSON.stringify(guide));
+        assert.equal(await page.locator('#surviving-earth a[href*="theswissbay"]').count(),0);
+        assert.equal(await page.locator('#surviving-earth a[href*="worstcasescenario.com/about-index"]').count(),1);
+        if (width===820&&zoom===100) await page.locator("#surviving-earth").screenshot({path:"layout-evidence/surviving-earth-tablet.png"});
+        console.log("PASS "+guideLabel);
         const poster=page.locator(".builder-spec img");
         await poster.scrollIntoViewIfNeeded();
         await page.waitForFunction(()=>document.querySelector(".builder-spec img").naturalWidth > 0);
