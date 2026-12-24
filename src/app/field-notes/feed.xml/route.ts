@@ -28,7 +28,7 @@ const entries = [
 {title:"The Catalog Is Not Dead",path:"/field-notes/catalog-is-not-dead/",description:"Catalog music, memory, direct support, and audience reactivation."},
 {title:"What an Artist Actually Buys From a Label",path:"/field-notes/label-services-and-creative-freedom/",description:"Artist economics, rights, administration, and creative autonomy."},
 {title:"The Nostalgia Cycle",path:"/field-notes/the-nostalgia-cycle/",description:"G-Eazy and Logic's reunion tour as a catalog-reactivation case discussion."},
-{title:"The Reaction Economy",path:"/field-notes/reaction-economy/",description:"Creator alliances, Content ID friction, and a proposed permission program for music discovery."},
+{title:"The Reaction Economy",path:"/field-notes/reaction-economy/",description:"Creator alliances, rights-aware discovery and a follow-up on Alex Winter’s The YouTube Effect: measuring meaningful audience participation."},
 {title:"From Plan B to Plan A",path:"/field-notes/from-plan-b-to-plan-a/",description:"Tour resilience, fan-led city discovery, venue voting, and opt-in demand."},
 {title:"After the Momentum",path:"/field-notes/after-the-momentum/",description:"Independent artist touring and audience infrastructure."},
 {title:"The Touring Gap",path:"/field-notes/touring-gap/",description:"Touring affordability and alternative audience-building approaches."},
