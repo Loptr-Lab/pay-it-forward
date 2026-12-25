@@ -5,6 +5,7 @@ const readingOrder = [
   { title: "From Reaction to Reflection", href: "/field-notes/reaction-economy/#from-reaction-to-reflection", note: "02 · Meaningful participation and the YouTube effect", article:"" },
   { title: "After The YouTube Effect", href: "/field-notes/reaction-economy/#after-the-youtube-effect", note: "03 · Real audience evidence", article:"" },
   { title: "The Gift That Keeps Playing", href: "/field-notes/the-gift-that-keeps-playing/", note: "04 · From Wembley to Brighton", article:"the-gift-that-keeps-playing" },
+  { title: "Hip Hop Lives Beyond the Feed", href: "/field-notes/hip-hop-lives-beyond-the-feed/", note: "05 · A 90-day Blacksky pilot", article:"hip-hop-lives-beyond-the-feed" },
 ];
 
 export default function ReactionSeries({current}: {current?: string}) {

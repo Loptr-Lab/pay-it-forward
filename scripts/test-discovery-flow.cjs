@@ -43,13 +43,16 @@ async function run(){
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
-   assert.equal(await page.locator('.reaction-series li').count(),4);
+   assert.equal(await page.locator('.reaction-series li').count(),5);
    assert.ok(await page.evaluate(()=>document.querySelector('#all-field-notes-title').getBoundingClientRect().top < document.querySelector('#featured-artist').getBoundingClientRect().top));
    await page.locator('.reaction-series').getByRole('link',{name:'The Reaction Economy',exact:true}).click();
    await page.waitForURL('**/field-notes/reaction-economy/');
    assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
    await page.locator('.reaction-series').getByRole('link',{name:'The Gift That Keeps Playing'}).click();
    await page.waitForURL('**/field-notes/the-gift-that-keeps-playing/');
+   assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   await page.locator('.reaction-series').getByRole('link',{name:'Hip Hop Lives Beyond the Feed'}).click();
+   await page.waitForURL('**/field-notes/hip-hop-lives-beyond-the-feed/');
    assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
