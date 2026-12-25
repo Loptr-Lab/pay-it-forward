@@ -70,6 +70,8 @@ async function run(){
    const pdf=await page.request.get(origin+'/downloads/from-the-village-90-day-creator-growth-plan.pdf');
    assert.equal(pdf.status(),200,'Sample plan download unavailable');
    assert.equal((await pdf.body()).subarray(0,4).toString(),'%PDF','Sample plan must be a PDF');
+   assert.equal(((await pdf.body()).toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length,13,'Operating plan must include both new handoff pages');
+
    for(const [path,magic] of [['/downloads/scru-face-jean-sample-press-kit.pdf','%PDF'],['/downloads/from-the-village-design-prompts.txt','FROM THE VILLAGE'],['/downloads/from-the-village-sales-targets.csv','Scenario (illustrative'],['/downloads/from-the-village-design-evolution-prompt.txt','FROM THE VILLAGE / DESIGN EVOLUTION']]){
      assert.ok(await page.locator('a[download][href="'+path+'"]').first().isVisible(),path);
      const asset=await page.request.get(origin+path);
