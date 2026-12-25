@@ -182,6 +182,37 @@ async function run() {
         await page.close();
       }
     }
+    // Learn a Cover uses the same reading roles, including instructional captions and lists.
+    for (const width of [320,390,820,1024,1440]) {
+      for (const zoom of [100,200]) {
+        const page = await browser.newPage({viewport:{width,height:1000}});
+        await page.route("**/*", route => route.request().url().startsWith(origin) && route.request().resourceType() !== "media" ? route.continue() : route.abort());
+        assert.equal((await page.goto(origin + "/music/learn-a-cover/", {waitUntil:"domcontentloaded"})).status(),200);
+        if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+        const cover = await page.evaluate(() => {
+          const root=document.querySelector(".music-cover-reading");
+          const sizes=selector=>[...root.querySelectorAll(selector)].map(el=>parseFloat(getComputedStyle(el).fontSize));
+          const body=[...root.querySelectorAll("p:not(.eyebrow),li,figcaption,blockquote")];
+          const controls=[...root.querySelectorAll(".button,.music-story-links a")];
+          const title=root.querySelector("h1");
+          const scale=el=>parseFloat(getComputedStyle(el).lineHeight)/parseFloat(getComputedStyle(el).fontSize);
+          return {title:parseFloat(getComputedStyle(title).fontSize),body:Math.min(...body.map(el=>parseFloat(getComputedStyle(el).fontSize))),
+            leading:Math.min(...body.map(scale)),subheading:Math.min(...sizes("h2")),controlSize:Math.min(...controls.map(el=>parseFloat(getComputedStyle(el).fontSize))),
+            minTarget:Math.min(...controls.map(el=>el.getBoundingClientRect().height)),overflow:document.documentElement.scrollWidth>innerWidth+1,
+            fits:[title,...body,...controls,...root.querySelectorAll("h2,h3,h4")].every(el=>el.scrollWidth<=el.clientWidth+2),
+            styles:document.querySelectorAll('link[rel="stylesheet"]').length,video:!!root.querySelector("video[controls]"),embed:!!root.querySelector("iframe[title]"),
+            jump:!!root.querySelector('a[href*="ren-tap-tap-revenge/lesson.html#mote-view"]')};
+        });
+        const label=`Learn a Cover ${width}px / ${zoom}%`;
+        assert.ok(cover.title>=32*zoom/100&&cover.title<=48*zoom/100&&cover.body>=20*zoom/100&&cover.leading>=1.69&&cover.subheading>=24*zoom/100&&cover.controlSize>=18*zoom/100&&cover.minTarget>=48&&cover.fits&&!cover.overflow&&cover.styles===1&&cover.video&&cover.embed&&cover.jump,label+" "+JSON.stringify(cover));
+        await page.getByRole("link",{name:/Try Falling Motes/}).focus();
+        assert.ok(await page.getByRole("link",{name:/Try Falling Motes/}).evaluate(el=>el.matches(":focus")));
+        if(width===820&&zoom===100) await page.locator("#rhythm-warmup").screenshot({path:"layout-evidence/learn-a-cover-tablet.png"});
+        console.log("PASS "+label+" "+JSON.stringify(cover));
+        checks++;
+        await page.close();
+      }
+    }
     console.log(`Passed ${checks} editorial typography checks.`);
   } finally { await browser.close(); }
 }
