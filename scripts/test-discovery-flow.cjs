@@ -79,7 +79,8 @@ async function run(){
      assert.ok((await asset.body()).toString().startsWith(path.endsWith('.csv')?'"'+magic:magic),path);
    }
    const proofPath='/images/from-the-village-concept-proof.jpg';
-   assert.ok(await page.locator('a[download][href="'+proofPath+'"]').isVisible());
+   assert.ok(await page.locator('section[aria-labelledby=compare-designs] a[download][href="'+proofPath+'"]').isVisible());
+   assert.ok(await page.locator('section[aria-labelledby=sample-download] a[download][href="'+proofPath+'"]').isVisible());
    const proof=await page.request.get(origin+proofPath); assert.equal(proof.status(),200);
    assert.equal((await proof.body()).subarray(0,2).toString('hex'),'ffd8');
    const evolution='/images/from-the-village-design-evolution.jpg';
