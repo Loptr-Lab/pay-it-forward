@@ -87,6 +87,10 @@ async function run(){
    const newProof=await page.request.get(origin+evolution);assert.equal(newProof.status(),200);
    assert.equal((await newProof.body()).subarray(0,2).toString('hex'),'ffd8');
    assert.equal(await page.locator('#design-evolution').count(),1);
+   assert.equal(await page.locator('#compare-designs').count(),1,'comparison leads the article');
+   assert.equal(await page.locator('section[aria-labelledby=compare-designs] figure img').count(),2);
+   assert.ok(await page.evaluate(()=>document.querySelector('#compare-designs').getBoundingClientRect().top < document.querySelector('#the-creator').getBoundingClientRect().top),'Visual comparison must precede analysis');
+
 
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
 
