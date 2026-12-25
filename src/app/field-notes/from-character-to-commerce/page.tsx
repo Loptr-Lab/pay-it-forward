@@ -23,7 +23,20 @@ export default function Page() {
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 038 · CREATIVE SERVICE ORIGINS · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>
       <h1 className="editorial-title-wide">FROM CHARACTER<br/><em>TO COMMERCE.</em></h1>
       <p className="editorial-lede-fluid">The Dallas XY experiment was our first AI-performer case study. The question was never simply whether we could make more merchandise. Could we turn a creative concept into a world people could enter, without making them buy their way in?</p>
-      <p>This is a retrospective on Loptr Lab’s independent work, not a Reactor Economy profile. Dallas XY is a separate artist concept; we do not represent the artist, claim ownership of their identity or designs, or assert that a collaboration was accepted. The founder describes this as her first test case for an all-AI performer; that describes our research focus, not an independently verified account of every aspect of the artist’s production.</p>
+      <p>This is a retrospective on Loptr Lab’s independent work, not a Reactor Economy profile. Dallas XY is an independent songwriter and music producer with a distinctive horror-themed on-screen persona. We do not represent the artist, claim ownership of his identity or designs, or assert that a collaboration was accepted. This was our first case study in an AI-assisted digital performer, not a claim that a machine rather than a human created every aspect of his work.</p>
+      <section className="editorial-card editorial-card-spaced" aria-labelledby="dallas-artist">
+        <h2 id="dallas-artist">The artist and the character that inspired the experiment</h2>
+        <div className="editorial-grid editorial-grid-cards">
+          <figure className="editorial-media-figure">
+            <Image src="https://ugc.production.linktr.ee/f09af0f9-660a-4bd2-920c-20ce5581f2e9_IMG-7195.jpeg?io=true&size=avatar-v3_0" alt="Dallas XY’s own public artist avatar: a dark knitted face covering and gold lettering on his teeth spelling Dallas XY." width={400} height={400} unoptimized />
+            <figcaption className="editorial-note">Dallas XY’s own public-facing profile image. <a href="https://linktr.ee/dallasxy">Artist’s official links</a>. Shown as editorial reference, not our character model.</figcaption>
+          </figure>
+          <figure className="editorial-media-figure">
+            <Image src="https://i.ytimg.com/vi/eBwec9gtuCI/hqdefault.jpg" alt="Pennywise in a dark suit and red tie, with white clown makeup, orange hair and a gold-toothed grin, in a red-lit room." width={480} height={360} unoptimized />
+            <figcaption className="editorial-note">Dallas XY’s official <a href="https://www.youtube.com/watch?v=eBwec9gtuCI">Pennywise — Back In Derry</a> music video thumbnail, verified from YouTube’s artist metadata. This is his interpretation of the character, not Loptr Lab artwork; all applicable rights remain with their owners.</figcaption>
+          </figure>
+        </div>
+      </section>
       <section className="editorial-card editorial-card-spaced" aria-labelledby="what-exists">
         <h2 id="what-exists">See the work that already exists</h2>
         <figure className="editorial-media-figure">
@@ -43,6 +56,12 @@ export default function Page() {
         <li><strong>October 15:</strong> the <a href="https://bsky.app/profile/ibloud.xyz/post/3mxwqcls5qc25">public AI-character reflection</a> explains the appeal of consistent fictional characters and safer production conditions. AI assistance is a creative method to evaluate, not a promise of safety or accessibility.</li>
       </ul>
       <h2 id="game-expands-the-concept">How gaming expands a concept</h2>
+      <figure className="editorial-media-figure">
+        <Image src="https://ceo.loptrlab.com/sewers-and-shadows-bot/story-art/derry-arrival.webp" alt="Approved black-and-white Sewers &amp; Shadows manga panel: Violet, wearing a theatrical ruffled costume inspired by Pennywise, carries a candle and journal on Derry’s rain-soaked street." width={1000} height={373} unoptimized />
+        <figcaption className="editorial-note">Our actual Sewers &amp; Shadows chapter illustration, not Dallas XY’s image. Violet is a distinct original character cosplaying Pennywise; the game is an unofficial non-commercial fan demonstration, not a licensed adaptation. <a href="https://github.com/ibloud/sewers-and-shadows-bot/blob/main/docs/PROVENANCE.md">Art and rights provenance</a>.</figcaption>
+      </figure>
+      <p><strong>Sewers &amp; Shadows: A Night in Derry</strong> extends the idea into a free branching investigation. Inspect the sticker, use the candle or journal as clues, and choose whether to play Float Chess or Float Cards against Pennywise or end the encounter without a match. The existing public demonstration is separate from the creator-service offer; no purchase, sign-in or physical sewer exploration is required.</p>
+      <p><a className="button secondary" href="https://ceo.loptrlab.com/sewers-and-shadows-bot/">PLAY THE FREE SEWERS &amp; SHADOWS DEMO</a></p>
       <p>An apparel piece can communicate a character’s identity; a game can give it a reason to exist. A sticker can be a clue, a candle an object of remembrance, a jacket an expression of character. The player can interact with their fictional equivalents for free. Physical merchandise remains optional. Our next useful experiment is to measure which interaction actually helps someone understand the story, not which one pressures them into a purchase.</p>
       <p>The wardrobe work is also a design problem in its own right: Tall fit, movement, material quality and a sample that can be tested by a real person. AI visualization can help us communicate a design earlier, but cannot replace the fitting, rights checks, human labor or manufacturing approvals.</p>
       <h2 id="homage-and-rights">Homage, parody and the cost of borrowing a character</h2>

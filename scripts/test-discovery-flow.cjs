@@ -97,8 +97,15 @@ async function run(){
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
 
    await visit('/field-notes/from-character-to-commerce/');
-   for(const id of ['what-exists','rollout','game-expands-the-concept','homage-and-rights','service-origin'])assert.equal(await page.locator('#'+id).count(),1,id);
-   assert.equal(await page.locator('article figure img').count(),2);
+   for(const id of ['dallas-artist','what-exists','rollout','game-expands-the-concept','homage-and-rights','service-origin'])assert.equal(await page.locator('#'+id).count(),1,id);
+   assert.equal(await page.locator('article figure img').count(),5);
+   for(const source of ['ugc.production.linktr.ee','i.ytimg.com/vi/eBwec9gtuCI','ceo.loptrlab.com/sewers-and-shadows-bot/story-art/derry-arrival.webp']){
+     const image=page.locator('article figure img[src*="'+source+'"]');
+     assert.equal(await image.count(),1,source);
+     assert.ok((await image.getAttribute('alt')).length>20,source+' must have descriptive alt text');
+     assert.ok(await image.isVisible(),source);
+   }
+   assert.ok(await page.getByRole('link',{name:'PLAY THE FREE SEWERS & SHADOWS DEMO'}).isVisible());
    assert.equal(await page.locator('.reaction-series').count(),0);
    assert.ok(await page.locator('article a[href="/field-notes/one-billion-mission/#reactor-service-fees"]').first().isVisible());
    await visit('/field-notes/one-billion-mission/');
