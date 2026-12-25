@@ -33,6 +33,21 @@ export default function ReactionEconomy() {
       <h2>What the Ren example invites us to investigate</h2>
       <p className="editorial-line-open">Ren's campaign has been a useful strategic reference in our prior Play It Forward discussions because it points toward the possibility of a release being carried by an ecosystem of independent creators and audience conversations, rather than relying only on official artist posts. The specific creators, timing, reach, conversion, and causal contribution of reaction coverage must be documented from public, dated evidence before we make performance claims.</p>
       <p className="editorial-line-open">The question for a case study is not just “how many reaction videos?” It is: which creator communities discovered the work, what did they add to the conversation, what did viewers do next, and what evidence can distinguish correlation from campaign impact?</p>
+      <section className="editorial-card editorial-card-spaced" aria-labelledby="christmas-recognition">
+        <p className="eyebrow">FOLLOW-UP · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>
+        <h2 id="christmas-recognition">When discovery becomes recognition</h2>
+        <p className="editorial-line-open">Ren's <a href="https://www.youtube.com/post/Ugkxe11FvCKTtL_kifzfOv4BOi1j5c-Hz67v">Christmas Day YouTube announcement</a> acknowledges his reaction community's contribution to spreading his music. He announced guest access for a qualifying reactor and one companion to one of his three upcoming Wembley shows. It is a tangible example of an independent artist recognizing the creators who have consistently introduced audiences to his work.</p>
+        <h3>What the announced offer requires</h3>
+        <ul className="editorial-line-loose">
+          <li>More than two years of reactions to Ren's music.</li>
+          <li>More than ten videos covering different songs.</li>
+          <li>Continued, consistent reaction coverage.</li>
+        </ul>
+        <p className="editorial-line-open">Eligible creators should use the contact published in the <a href="https://www.youtube.com/post/Ugkxe11FvCKTtL_kifzfOv4BOi1j5c-Hz67v">original announcement</a>, providing their channel, earliest relevant video and preferred show date. Confirm availability and access arrangements with the artist's team before arranging travel. The invitation does not establish travel, hotel, recording, monetization, licensing or additional backstage privileges.</p>
+        <h3>The next step for a sustainable creator alliance</h3>
+        <p className="editorial-line-open">Recognition should be tied to documented contribution, not follower count or positive reviews. For our broader proposed model, combine transparent eligibility, accessible experiences and a separate rights-and-permission route. Track creator-led discovery, audience engagement, claim resolution and voluntary attendance over time. A guest pass is meaningful recognition, but does not by itself resolve Content ID claims or compensate labor; commissioned work requires separate terms.</p>
+        <p className="editorial-note">The public announcement verifies the offer, not the number of recipients, ticket conversion or the effect of our earlier proposal. No Loptr Lab affiliation, guest pass or artist participation is asserted. The future releases mentioned in the post remain artist-announced plans.</p>
+      </section>
       <h2>NOT A TOY: build the network around the world</h2>
       <p className="editorial-line-open">NOT A TOY offers a different opportunity to explore this approach. FILTHY YUCK! is a concept-driven, cinematic project with visual, narrative, and interactive dimensions. Potential creator fits could include music reactors, pop and alternative reviewers, visual-analysis channels, album storytellers, and creators interested in interactive fiction or world-building—provided the fit is real and the creator independently wants to cover it.</p>
       <p className="editorial-line-open">Rather than imitate another artist's rollout or assume access to anyone's audience, the team could develop an opt-in roster of aligned creators and make the permission process clear. The artist's creative universe becomes a discovery doorway; each creator retains their own voice.</p>
