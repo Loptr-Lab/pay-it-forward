@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"From Character to Commerce: The Dallas XY Experiment","path":"/field-notes/from-character-to-commerce/","description":"An independent AI-performer study develops from music and merchandise to playable stories, rights-aware design and a repeatable creator service.","pubDate":"Fri, 25 Dec 2026 23:14:00 GMT","currentGuid":true},
 {"title":"Hip Hop Lives Beyond the Feed — A 90-Day Blacksky Pilot","path":"/field-notes/hip-hop-lives-beyond-the-feed/","description":"A source-linked, independent creator-growth proposal: a Blacksky rollout, peer benchmark and measurable outcome.","pubDate":"Fri, 25 Dec 2026 21:20:00 GMT","currentGuid":true},
 {"title":"The Gift That Keeps Playing — From Wembley to Brighton","path":"/field-notes/the-gift-that-keeps-playing/","description":"A proposed 2027 creator circle turns reactor recognition into Brighton music discovery, paid commissions, and resilient artist-controlled streaming.","pubDate":"Fri, 25 Dec 2026 12:30:00 GMT","currentGuid":true},
 {"title":"The Price of Color — Viva Las Vegas","path":"/field-notes/the-price-of-color/","description":"From Shirley cards and AI bias to an inclusive Super 8 creative tourism test, meaningful guest memories and a 15-minute decision-maker challenge.","pubDate":"Fri, 25 Dec 2026 12:09:00 GMT","currentGuid":true},
