@@ -79,7 +79,7 @@ jobs:
           assert 'PRESS · MEDIA · INTERVIEW INQUIRIES' not in Path('out/adventure/index.html').read_text()
           assert 'MAKE THE CITY PART OF IT' not in Path('out/adventure/index.html').read_text()
           adventure = Path('out/adventure/index.html').read_text()
-          assert adventure.index('id="existing-adventures"') < adventure.index('id="make-an-adventure"')
+          assert adventure.index('id="make-an-adventure"') < adventure.index('id="existing-adventures"') < adventure.index('id="find-leah"'), 'Builder must precede the supporting adventure directory and creator spotlight'
           radio = Path('out/radio/index.html').read_text()
           assert 'PLAY IT FORWARD · CONCERT DISCOVERY' not in radio
           assert 'id="radio-builder-title"' not in radio
