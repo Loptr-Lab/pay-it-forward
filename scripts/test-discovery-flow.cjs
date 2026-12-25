@@ -54,6 +54,11 @@ async function run(){
    await page.locator('.reaction-series').getByRole('link',{name:'Hip Hop Lives Beyond the Feed'}).click();
    await page.waitForURL('**/field-notes/hip-hop-lives-beyond-the-feed/');
    assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   const sample=page.locator('a[download][href="/downloads/from-the-village-90-day-creator-growth-plan.pdf"]').first();
+   assert.ok(await sample.isVisible(),'Sample plan download missing');
+   const pdf=await page.request.get(origin+'/downloads/from-the-village-90-day-creator-growth-plan.pdf');
+   assert.equal(pdf.status(),200,'Sample plan download unavailable');
+   assert.equal((await pdf.body()).subarray(0,4).toString(),'%PDF','Sample plan must be a PDF');
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
    assert.ok(await page.locator('#make-an-adventure input').count()>0);
