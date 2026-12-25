@@ -1,7 +1,6 @@
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
-import SiteMainNavigation from "../../components/SiteMainNavigation";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
@@ -11,7 +10,7 @@ const description="What the history of film color calibration teaches us about A
 export const metadata: Metadata=definePageMetadata({title:title+" | PLAY IT FORWARD",description,alternates:{canonical:SITE_ORIGIN+path},openGraph:{title,description,type:"article"}});
 
 export default function PriceOfColor(){return <main className="field-notes">
-  <SiteMainNavigation current="field-notes"/>
+  
   <article className="editorial-article editorial-article-spaced">
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]}/>
     <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 035 · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>

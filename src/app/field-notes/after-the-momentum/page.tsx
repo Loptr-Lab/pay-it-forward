@@ -17,9 +17,9 @@ const articleUrl = SITE_ORIGIN + "/field-notes/after-the-momentum/";
 
 export default function AfterTheMomentum() {
   return <main className="field-notes">
-    <header className="topbar">
-      <Link className="wordmark" href="/">PIF<span>✳</span></Link>
-      <nav aria-label="Main navigation"><Link href="/adventure/">Explore</Link><Link href="/tour-side-quests/">Tour side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field notes</Link></nav>
+    <header className="topbar page-pathways">
+      
+      <nav aria-label="Page pathways"><Link href="/adventure/">Explore</Link><Link href="/tour-side-quests/">Tour side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/field-notes/">Field notes</Link></nav>
     </header>
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"After the Momentum",href:"/field-notes/after-the-momentum/"}]} />

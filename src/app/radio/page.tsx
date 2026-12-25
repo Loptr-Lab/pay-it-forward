@@ -5,7 +5,7 @@ import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
 export default function RadioPage() {
   return <main className="experience-page radio-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/#tour">Artist adventures</Link><Link href="/#event">2027 outlook</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/#tour">Artist adventures</Link><Link href="/#event">2027 outlook</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Your Week on Air",href:"/radio/"}]}/>
     <article>
       <header className="radio-hero"><p className="eyebrow">PLAY IT FORWARD · MUSIC DISCOVERY</p><h1>YOUR WEEK<br/><em>ON AIR.</em></h1><p className="experience-lede">Choose a theme, discover a track and build a listening journey around music that matters to you.</p><div className="hero-actions"><Link className="button primary" href="/#tour">EXPLORE ALL SIX ARTISTS ↗</Link><a className="button secondary" href="https://ibloud.github.io/pixie-creator-os/digital-jockey.html">CREATOR RADIO TOOLS ↗</a></div></header>

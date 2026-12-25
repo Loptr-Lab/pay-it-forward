@@ -6,7 +6,7 @@ import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 const path="/playtest/";
 export const metadata: Metadata=definePageMetadata({title:"Wanna Play DUET? · GameXcel Community Playtest | PLAY IT FORWARD",description:"Learn to collaborate, play together and host a Mortis by Candlelight gathering. Discover our inaugural GameXcel playtest and Break This Build 2027.",alternates:{canonical:SITE_ORIGIN+path}});
 export default function Playtest(){return <main className="experience-page artist-adventure">
-<header className="experience-nav"><Link className="wordmark" href="/">PIF<span aria-hidden="true">✳</span></Link><nav aria-label="Main navigation"><Link href="/every-day/">Hello, Every Day</Link><Link href="/artists/token/">For Token</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
+<header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/every-day/">Hello, Every Day</Link><Link href="/artists/token/">For Token</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Community Playtest",href:path}]}/>
 <section className="pilot-feature" aria-labelledby="feature-title"><div className="pilot-copy"><p className="eyebrow">BREAK THIS BUILD 2027 · FIRST ENCOUNTER</p>
 <h1 id="feature-title">Wanna play <em>DUET?</em></h1>

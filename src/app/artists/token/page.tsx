@@ -6,7 +6,7 @@ import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 const path="/artists/token/";
 export const metadata: Metadata=definePageMetadata({title:"Mortis by Candlelight — For Token | PLAY IT FORWARD",description:"A personal dedication about a death doula, a student, faith, remembrance and beginning another chapter through DUET.",alternates:{canonical:SITE_ORIGIN+path}});
 export default function Token(){return <main className="experience-page artist-adventure">
-<header className="experience-nav"><Link className="wordmark" href="/">PIF<span aria-hidden="true">✳</span></Link><nav aria-label="Main navigation"><Link href="/#tour">Artists</Link><Link href="/field-notes/">Field Notes</Link><Link href="/every-day/">Hello, Every Day</Link></nav></header>
+<header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/#tour">Artists</Link><Link href="/field-notes/">Field Notes</Link><Link href="/every-day/">Hello, Every Day</Link></nav></header>
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Token",href:path}]}/>
 <section className="pilot-feature" aria-labelledby="feature-title"><div className="pilot-copy"><p className="eyebrow">PLAY IT FORWARD · A PERSONAL DEDICATION</p>
 <h1 id="feature-title">Mortis by Candlelight<br/><em>For Token.</em></h1>

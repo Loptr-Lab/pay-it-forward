@@ -1,3 +1,4 @@
+import ReactionSeries from "../../components/ReactionSeries";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -16,12 +17,13 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function ReactionEconomy() {
   return <main className="field-notes">
-    <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/adventure/">Explore</Link><Link href="/radio/">Radio</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
+    <header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Explore</Link><Link href="/radio/">Radio</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"The Reaction Economy",href:"/field-notes/reaction-economy/"}]}/>
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 007</p>
       <p className="editorial-kicker">MUSIC DISCOVERY · CREATOR ECONOMY · RIGHTS INFRASTRUCTURE</p>
       <h1 className="editorial-title-wide">THE REACTION<br/><em className="editorial-accent">ECONOMY.</em></h1>
+    <ReactionSeries current="reaction-economy" />
       <p className="editorial-lede-fluid">Why emerging artists should build creator alliances—and why labels should make permission easier, not harder.</p>
       <aside className="editorial-card editorial-card-surface editorial-card-spaced"><strong>EDITORIAL PROPOSAL · RIGHTS-AWARE DISCOVERY</strong><p className="editorial-muted editorial-line-relaxed">This is independent commentary and a proposed industry practice. It is not a report of a live whitelist, artist authorization, label policy, or campaign partnership. The Ren campaign is a case-study lead; performance claims require dated, independently verifiable evidence before publication.</p></aside>
       <h2>The second audience</h2>

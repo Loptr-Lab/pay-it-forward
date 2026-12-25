@@ -6,7 +6,7 @@ export const metadata = definePageMetadata({ alternates: { canonical: SITE_ORIGI
 
 export default function PrivacyPage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Site navigation"><Link href="/">Home</Link><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/">Home</Link><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link></nav></header>
     <article className="quest-intro">
       <p className="eyebrow">LEGAL · PRIVACY · TRANSPARENCY</p><h1>PRIVACY<br/><em>&amp; DATA.</em></h1>
       <p><strong>Last updated: December 23, 2026.</strong> PLAY IT FORWARD is an independent, experimental fan-adventure project. This page describes the site&apos;s current data practices; it is not legal advice or a compliance certification.</p>

@@ -2,7 +2,6 @@ import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import SiteMainNavigation from "../../components/SiteMainNavigation";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
@@ -22,7 +21,7 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function NiceJacketWheresMyCheck() {
   return <main className="field-notes">
-    <SiteMainNavigation current="field-notes" />
+    
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"Nice Jacket. Where’s My Check?",href:path}]} />
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 034 · <time dateTime="2026-12-23">DECEMBER 23, 2026</time></p>

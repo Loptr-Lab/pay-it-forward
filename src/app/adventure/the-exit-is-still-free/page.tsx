@@ -35,9 +35,9 @@ export default function PilotPage() {
 
   return <main className="experience-page fy-page exit-adventure" id="adventure-top">
     <a className="exit-skip" href="#play-story">Skip to story choices</a>
-    <header className="experience-nav exit-nav">
-      <Link href="/" className="wordmark" aria-label="Play It Forward home">PIF<span aria-hidden="true">✳</span></Link>
-      <nav aria-label="Adventure navigation">
+    <header className="experience-nav exit-nav page-pathways">
+      
+      <nav aria-label="Page pathways">
         <Link href="/every-day/#fans">Choose a story</Link>
         <Link href="/adventure/atlas/" target="_blank" rel="noopener noreferrer">Adventure Atlas <span className="exit-nav-note">(new tab)</span></Link>
         <a href="https://ibloud.github.io/sitemap/" target="_blank" rel="noopener noreferrer">World map <span className="exit-nav-note">(new tab)</span></a>

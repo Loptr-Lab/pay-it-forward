@@ -21,7 +21,7 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function Page() {
   return <main>
-    <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav><Link href="/field-notes/">Field Notes</Link><Link href="/adventure/">Explore</Link></nav></header>
+    <header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/field-notes/">Field Notes</Link><Link href="/adventure/">Explore</Link></nav></header>
     <article className="editorial-article">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"A Number I Lost, A Mission I Found",href:"/field-notes/one-billion-mission/"}]}/>
       <p className="eyebrow">FIELD NOTES 012 · CREATIVE INDEPENDENCE · THE JOURNEY</p>

@@ -17,7 +17,7 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function FromPlanBToPlanA() {
   return <main className="field-notes">
-    <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/adventure/">Explore</Link><Link href="/tour-resilience/">Plan B Tour</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
+    <header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Explore</Link><Link href="/tour-resilience/">Plan B Tour</Link><Link href="/field-notes/">Field Notes</Link></nav></header>
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"From Plan B to Plan A",href:"/field-notes/from-plan-b-to-plan-a/"}]}/>
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 006</p>

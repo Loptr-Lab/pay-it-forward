@@ -23,7 +23,7 @@ const lessons = [
 
 export default function DanceChallengePage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span aria-hidden="true">✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Build an adventure</Link><Link href="/culture/">Culture</Link><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Build an adventure</Link><Link href="/culture/">Culture</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Build Your Adventure",href:"/adventure/"},{label:"The Clock Can't Dance",href:"/adventure/the-clock-cant-dance/"}]} />
     <section className="experience-hero adventure-hero">
       <p className="eyebrow">PLAY IT FORWARD · VIOLET’S DANCE LAB</p>

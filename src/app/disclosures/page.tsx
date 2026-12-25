@@ -6,7 +6,7 @@ export const metadata = definePageMetadata({ alternates: { canonical: SITE_ORIGI
 
 export default function DisclosuresPage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Site navigation"><Link href="/">Home</Link><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/">Home</Link><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link></nav></header>
     <article className="quest-intro">
       <p className="eyebrow">PROJECT STATUS · INDEPENDENCE · AI TRANSPARENCY</p><h1>WHAT THIS<br/><em>IS &amp; ISN&apos;T.</em></h1>
       <p><strong>PLAY IT FORWARD</strong> is an independent, fan-led prototype and creative experiment. Artist participation, permissions, partnerships, tour details, and official integrations are not implied by the presence of an artist, song, or link.</p>

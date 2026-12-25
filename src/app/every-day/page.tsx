@@ -12,7 +12,7 @@ export const metadata = definePageMetadata({
 
 export default function EveryDayPage() {
   return <main className="experience-page every-day-page" id="main">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Play It Forward pathways"><Link href="/">Home</Link><Link href="/adventure/">Build an adventure</Link><Link href="/route/">Tour map</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/">Home</Link><Link href="/adventure/">Build an adventure</Link><Link href="/route/">Tour map</Link></nav></header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Every Day", href: "/every-day/" }]} />
     <section className="experience-hero">
       <p className="eyebrow">PLAY IT FORWARD · 2027 · COMMUNITY FIRST</p>

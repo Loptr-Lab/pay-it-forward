@@ -1,7 +1,6 @@
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Image from "next/image";
-import SiteMainNavigation from "../../components/SiteMainNavigation";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
@@ -13,7 +12,7 @@ export const metadata = definePageMetadata({
 
 export default function AdventureAtlas() {
   return <main className="experience-page fy-page atlas-page">
-    <SiteMainNavigation current="atlas" />
+    
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Build Your Adventure", href: "/adventure/" }, { label: "Adventure Atlas", href: "/adventure/atlas/" }]} />
     <section className="fy-hero editorial-spotlight"><div>
       <p className="eyebrow">PLAY IT FORWARD · STORY AND WORLD MAP</p>

@@ -5,7 +5,7 @@
   const loadDependency = createRequire(__filename);
   const { chromium } = loadDependency("playwright");
   const { mkdirSync } = await import("node:fs");
-  const browser = await chromium.launch({headless:true});
+  const browser = await chromium.launch({headless:true,executablePath:process.env.PIF_CHROMIUM_PATH});
   try {
     const page = await browser.newPage();
     await page.route("**/*", route => {

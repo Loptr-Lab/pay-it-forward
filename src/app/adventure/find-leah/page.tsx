@@ -26,7 +26,7 @@ const stops = [
 
 export default function FindLeahPage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#wembley-side-quest">Wembley route</Link><Link href="/adventure/atlas/">Adventure atlas</Link><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Build an adventure</Link><Link href="/tour-resilience/london/#wembley-side-quest">Wembley route</Link><Link href="/adventure/atlas/">Adventure atlas</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Build Your Adventure",href:"/adventure/"},{label:"Find Leah",href:"/adventure/find-leah/"}]} />
     <section className="experience-hero adventure-hero">
       <p className="eyebrow">PLAY IT FORWARD · THE WILD WEB</p>

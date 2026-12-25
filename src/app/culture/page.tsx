@@ -35,7 +35,7 @@ const platforms = [
 
 export default function CulturePage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/every-day/#fans">Ink adventures</Link><a href="#artist-inspiration">Artist inspiration</a><a href="#city-discovery">City discovery</a><a href="#communication-access">Communication access</a><Link href="/adventure/#make-an-adventure">Build an adventure</Link><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/every-day/#fans">Ink adventures</Link><a href="#artist-inspiration">Artist inspiration</a><a href="#city-discovery">City discovery</a><a href="#communication-access">Communication access</a><Link href="/adventure/#make-an-adventure">Build an adventure</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Cultural Rabbit Hole", href: "/culture/" }]} />
     <section className="experience-hero culture-spotlight-hero">
       <div className="culture-spotlight-copy">
