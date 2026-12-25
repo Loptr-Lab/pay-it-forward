@@ -43,6 +43,9 @@ export default function FindLeahPage() {
         <h3>An Active Journal For Land &amp; Body</h3>
         <p>Leah’s printable A4 journal offers original artwork and prompts for reflection, movement, seasonal observation and nature learning. Share observations with someone unable to go outdoors, or take a personal mission at your own pace.</p>
         <div className="hero-actions"><a className="button primary" href="https://ko-fi.com/s/9d5d7ff1bb">BUY LEAH’S JOURNAL — KO-FI ↗</a></div>
+        <h3 id="tea-terrain-teller">Tea Terrain Teller</h3>
+        <p>Explore Gilly’s Wild Web’s printable herbal tea fortune game and activity guide. Bring a playful question to your next tea ritual, or use the activity as inspiration for a quiet reflection at home. Check the creator’s listing for availability, format and price.</p>
+        <div className="hero-actions"><a className="button secondary" href="https://ko-fi.com/s/ec6ab82589">TEA TERRAIN TELLER — KO-FI ↗</a></div>
         <h3>Herbal Tea Foraging Guide &amp; Lunar Calendar</h3>
         <p>Discover her seasonal guide and plant lore. Follow her public profile for current eBay shop information; the exact listing URL has not been verified.</p>
         <div className="hero-actions"><a className="button secondary" href="https://www.instagram.com/gillys_wild_web/">INSTAGRAM · SHOP UPDATES ↗</a><a className="button secondary" href="https://www.threads.com/@gillys_wild_web">FOLLOW ON THREADS ↗</a></div>
