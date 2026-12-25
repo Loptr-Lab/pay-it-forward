@@ -1,0 +1,64 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Playwright is installed outside this project by CI. */
+const assert=require('node:assert/strict');
+const { readFileSync }=require('node:fs');
+const { chromium }=require('playwright');
+const origin=process.env.PIF_TEST_ORIGIN||'http://127.0.0.1:4173';
+const routes=[...readFileSync('out/sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]).pathname).concat('/tour-side-quests/');
+async function run(){
+ const browser=await chromium.launch({executablePath:process.env.PIF_CHROMIUM_PATH});
+ try {
+  let checks=0;
+  for(const [width,zoom] of [[320,100],[768,100],[1440,100],[320,200],[768,200],[1440,200]]){
+   const page=await browser.newPage({viewport:{width,height:960}});
+   await page.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+   const visit=async path=>{
+     const response=await page.goto(origin+path,{waitUntil:'domcontentloaded'}); assert.equal(response.status(),200,path);
+     await page.locator('.campaign-main-nav').waitFor();
+     if(zoom!==100)await page.addStyleTag({content:`html{font-size:${zoom}% !important}`});
+   };
+   for(const path of routes){
+     await visit(path);
+     const nav=page.getByRole('navigation',{name:'Main navigation',exact:true});
+     assert.equal(await nav.count(),1,path);
+     assert.equal(await nav.getByRole('link',{name:'Search',exact:true}).getAttribute('href'),'/field-notes/#site-search',path);
+     assert.equal(await page.locator('link[rel=stylesheet]').count(),1,path);
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`${path} ${width}/${zoom} page overflow`);
+   }
+   await visit('/');
+   assert.equal(await page.locator('.hero .button.primary').count(),1);
+   assert.ok(await page.evaluate(()=>document.querySelector('#tour').getBoundingClientRect().top < document.querySelector('#pilot').getBoundingClientRect().top));
+   const menu=page.getByRole('navigation',{name:'Main navigation'});
+   await menu.getByText('Music',{exact:true}).focus();
+   await menu.getByText('Music',{exact:true}).press('Enter');
+   assert.ok(await menu.getByRole('link',{name:'Learn a cover'}).isVisible());
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   await menu.getByText('Music',{exact:true}).press('Escape');
+   assert.equal(await menu.getByRole('link',{name:'Learn a cover'}).isVisible(),false);
+   await menu.getByRole('link',{name:'Search',exact:true}).click();
+   await page.waitForURL('**/field-notes/#site-search');
+   const input=page.getByRole('searchbox',{name:'Search the site'}); await input.fill('reactor Brighton');
+   const matches=page.locator('.site-search-results');
+   await matches.getByRole('link',{name:'The Gift That Keeps Playing — From Wembley to Brighton'}).waitFor();
+   assert.ok(await page.getByRole('status').count()>=1);
+   await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
+   await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
+   await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
+   assert.equal(await page.locator('.reaction-series li').count(),4);
+   assert.ok(await page.evaluate(()=>document.querySelector('#all-field-notes-title').getBoundingClientRect().top < document.querySelector('#featured-artist').getBoundingClientRect().top));
+   await page.locator('.reaction-series').getByRole('link',{name:'The Reaction Economy',exact:true}).click();
+   await page.waitForURL('**/field-notes/reaction-economy/');
+   assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   await page.locator('.reaction-series').getByRole('link',{name:'The Gift That Keeps Playing'}).click();
+   await page.waitForURL('**/field-notes/the-gift-that-keeps-playing/');
+   assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   await visit('/adventure/');
+   assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
+   assert.ok(await page.locator('#make-an-adventure input').count()>0);
+   console.log(`Navigation, search, series and builder passed ${width}px/${zoom}% (${routes.length} main-navigation checks)`);
+   checks+=routes.length;
+   await page.close();
+  }
+  console.log(`Discovery flow: ${checks} canonical/alias route and width checks; six functional journeys.`);
+ }finally{await browser.close();}
+}
+run().catch(e=>{console.error(e);process.exitCode=1;});

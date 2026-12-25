@@ -35,9 +35,9 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function LearnACoverPage() {
   return <main className="experience-page music-story-page learn-a-cover-page">
-    <header className="experience-nav">
-      <Link href="/" className="wordmark">PIF<span>✳</span></Link>
-      <nav aria-label="Visitor pathways">
+    <header className="experience-nav page-pathways">
+      
+      <nav aria-label="Page pathways">
         <Link href="/adventure/">Fan adventure</Link>
         <Link href="/#next-track">Music discovery</Link>
         <Link href="/route/">Tour map</Link>

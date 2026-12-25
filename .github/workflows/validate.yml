@@ -49,7 +49,7 @@ jobs:
               def handle_starttag(self, tag, attrs):
                   attrs = dict(attrs)
                   name = attrs.get('id')
-                  if name in ('event', 'community-playtest', 'pilot', 'next-track', 'artist-outlook-2027'):
+                  if name in ('tour', 'event', 'community-playtest', 'pilot', 'next-track', 'artist-outlook-2027'):
                       self.order.append(name)
                   if tag == 'section':
                       self.sections.append(name)
@@ -60,7 +60,7 @@ jobs:
                       self.sections.pop()
           layout = Layout()
           layout.feed(page)
-          assert layout.order == ['event', 'community-playtest', 'pilot', 'next-track', 'artist-outlook-2027'], f'Unexpected homepage order: {layout.order}'
+          assert layout.order == ['tour', 'event', 'community-playtest', 'pilot', 'next-track', 'artist-outlook-2027'], f'Unexpected homepage order: {layout.order}'
           assert len(layout.dance_sections) == 1 and 'event' in layout.dance_sections[0], f'Violet dance card must occur once inside 2027 outlook: {layout.dance_sections}'
           assert 'ARCHIVED · DECEMBER 4, 2026' not in page
           assert 'id="accessible-show"' in Path('out/tour-resilience/london/index.html').read_text()
@@ -126,6 +126,7 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-exit-layout.cjs
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-editorial-layout.cjs
           NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-site-reading-layout.cjs
+          NODE_PATH="$RUNNER_TEMP/pif-browser/node_modules" node scripts/test-discovery-flow.cjs
       - name: Preserve responsive layout evidence
         if: always()
         uses: actions/upload-artifact@v4

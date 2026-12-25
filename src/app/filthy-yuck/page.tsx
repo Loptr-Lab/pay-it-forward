@@ -22,7 +22,7 @@ export default function FilthyYuckPage() {
   }
 
   return <main className="experience-page fy-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Fan adventure</Link><Link href="/tour-side-quests/">Tour side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Fan adventure</Link><Link href="/tour-side-quests/">Tour side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Fan Adventure", href: "/adventure/" }, { label: "FILTHY YUCK! Story", href: "/filthy-yuck/" }]} />
     <section className="fy-hero">
       <p className="eyebrow">FILTHY YUCK! · INTERACTIVE COMIC SIDE QUEST</p>

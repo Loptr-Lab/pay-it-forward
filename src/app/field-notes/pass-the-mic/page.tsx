@@ -19,9 +19,9 @@ export const metadata: Metadata = definePageMetadata({
 export default function PassTheMic() {
   return (
     <main className="field-notes">
-      <header className="topbar">
-        <Link className="wordmark" href="/">PIF<span aria-hidden="true">✳</span></Link>
-        <nav aria-label="Main navigation">
+      <header className="topbar page-pathways">
+        
+        <nav aria-label="Page pathways">
           <Link href="/field-notes/">Field Notes</Link>
           <Link href="/artists/token/">Mortis by Candlelight</Link>
         </nav>

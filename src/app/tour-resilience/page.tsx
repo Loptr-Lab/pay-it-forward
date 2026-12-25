@@ -30,7 +30,7 @@ const steps = [
 
 export default function TourResiliencePage() {
   return <main className="experience-page">
-    <header className="experience-nav"><Link href="/" className="wordmark">PIF<span>✳</span></Link><nav aria-label="Visitor pathways"><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link><Link href="/tour-side-quests/">Side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><Link href="/adventure/">Fan adventure</Link><Link href="/route/">Tour map</Link><Link href="/tour-side-quests/">Side quests</Link><Link href="/every-day/#makers">Production</Link><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Tour Map", href: "/route/" }, { label: "Plan B Tour", href: "/tour-resilience/" }]} />
     <section className="experience-hero">
       <p className="eyebrow">PLAY IT FORWARD · TOUR OPERATIONS + FAN EXPERIENCE</p>

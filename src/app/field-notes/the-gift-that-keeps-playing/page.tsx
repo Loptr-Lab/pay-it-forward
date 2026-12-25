@@ -1,8 +1,8 @@
+import ReactionSeries from "../../components/ReactionSeries";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import SiteMainNavigation from "../../components/SiteMainNavigation";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
@@ -12,11 +12,12 @@ const description="A proposed 2027 creator circle turns reactor recognition into
 export const metadata: Metadata=definePageMetadata({title:title+" | PLAY IT FORWARD", description, alternates:{canonical:SITE_ORIGIN+path},openGraph:{title,description,type:"article"}});
 
 export default function TheGiftThatKeepsPlaying(){return <main className="field-notes">
-  <SiteMainNavigation current="field-notes"/>
+  
   <article className="editorial-article editorial-article-spaced">
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]}/>
     <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 036 · REACTION ECONOMY SERIES · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>
     <h1 className="editorial-title-wide">THE GIFT THAT<br/><em>KEEPS PLAYING.</em></h1>
+    <ReactionSeries current="the-gift-that-keeps-playing" />
     <p className="editorial-lede-fluid">From Wembley to Brighton: thank the people who helped build the audience, then give them a meaningful reason to keep discovering independent music together.</p>
     <h2 id="the-gift">The Christmas present is a beginning, not an ending.</h2>
     <p>On Christmas Day, Ren <a href="https://www.youtube.com/post/Ugkxe11FvCKTtL_kifzfOv4BOi1j5c-Hz67v">publicly thanked his YouTube reaction community</a> and offered a qualifying reactor and a guest access to one of his three upcoming Wembley shows. The criteria are sustained coverage for more than two years, more than ten different-song reaction videos, and continued activity. The announcement asks qualifying creators to provide their channel, earliest relevant video and preferred show date to the contact listed there. It also indicates two further State of the Arts tracks early in 2027, then a planned Slaughterhouse opening release aimed at the end of January. Dates are aspirations, not guarantees.</p>

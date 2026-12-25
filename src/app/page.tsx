@@ -1,5 +1,4 @@
 import Link from "next/link";
-import SiteMainNavigation from "./components/SiteMainNavigation";
 import Image from "next/image";
 import { BandcampFridayEvent, ArtistOutlook } from "./components/BandcampFridayHero";
 import SiteDirectoryFooter from "./components/SiteDirectoryFooter";
@@ -9,8 +8,8 @@ const trailerPath = `${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/play-i
 
 export default function Home() {
   return (
-    <main>
-      <SiteMainNavigation homePage />
+    <main className="fan-home">
+      
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-noise" aria-hidden="true" />
@@ -18,13 +17,10 @@ export default function Home() {
           <p className="eyebrow">A MUSIC-LED FAN ADVENTURE</p>
           <h1 id="hero-title">PLAY IT<br /><em>FORWARD.</em></h1>
           <p className="hero-copy">Music is a map. The city is a playground. Help independent artists make a living doing what they love without sacrificing their creative freedom.</p>
-          <div className="hero-actions">
+          <div className="hero-actions fan-hero-actions">
             <Link className="button primary" href="/every-day/#fans">PLAY A STORY <span aria-hidden="true">↗</span></Link>
-            <Link className="button secondary" href="/tour-resilience/london/#wembley-ticket-access">EXPLORE WEMBLEY <span aria-hidden="true">↗</span></Link>
-            <Link className="button secondary" href="/music/devour/">LISTEN &amp; DISCOVER</Link>
-            <Link className="button secondary" href="/music/learn-a-cover/">LEARN A COVER</Link>
-            <Link className="button secondary" href="/playtest/">WANNA PLAY DUET? ↗</Link>
-            <Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT <span aria-hidden="true">↗</span></Link>
+            <Link className="text-link" href="/adventure/#make-an-adventure">Build an adventure <span aria-hidden="true">↗</span></Link>
+            <Link className="text-link" href="#tour">Discover independent artists <span aria-hidden="true">↓</span></Link>
           </div>
           <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
         </div>
@@ -41,7 +37,7 @@ export default function Home() {
       </section>
 
 
-      <section className="pilot-feature" id="15-for-5" aria-labelledby="revolution-title">
+      <section className="pilot-feature fan-campaign-feature" id="15-for-5" aria-labelledby="revolution-title">
         <div className="pilot-copy">
           <p className="eyebrow">PLAY IT FORWARD · A NEW YEAR&apos;S INVITATION</p>
           <h2 id="revolution-title">ARE YOU READY<br /><em>FOR 2027?</em></h2>
@@ -59,6 +55,86 @@ export default function Home() {
           <figcaption>Choose something that feels like you. No sign-up, purchase or obligation to share.</figcaption>
         </figure>
       </section>
+
+      <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
+        <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
+        <h2 id="artist-pathways-title">FOLLOW THE<br/><em>ARTISTS.</em></h2>
+        <p className="artist-pathways-intro">Nine artist journeys, one independent discovery experience. Follow the music, revisit the milestones and choose a story, listening route or existing fan adventure. Not every artist has a standalone game or confirmed tour date.</p>
+        <div className="route-cards campaign-artist-grid" id="artist-adventure-grid">
+          <article className="route-card artist-pathway-card" id="artist-path-ren"><h3>Ren</h3><p>Road to Wembley, the third-show challenge, accessibility and the free Wolf’s Gambit adventure.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/tour-resilience/london/">ROAD TO WEMBLEY ↗</Link><Link className="text-link" href="/press/#ren">Press &amp; media ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-skinner-brothers"><h3>The Skinner Brothers</h3><p>Follow Sick Sick Soul, the grassroots catalog and the original music-led discovery pilot.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/every-day/#pilots">SICK SICK SOUL PILOT ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Independent artist research ↗</Link><Link className="text-link" href="/field-notes/the-audience-makes-the-difference/">Community &amp; autism fundraising ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-not-a-toy"><h3>NOT A TOY</h3><p>FILTHY YUCK!, interactive adventures, remaining US dates and the Moonbloom archive.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/artists/not-a-toy/#press">Interviews &amp; reviews ↗</Link><Link className="text-link" href="/artists/not-a-toy/#toy-factoury">The Toy Factoury ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-voila"><h3>VOILÀ</h3><p>Music meets magic: DEVOUR, the shared tour history and the duo’s next chapter.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/#voila">VOILÀ OUTLOOK ↗</Link><Link className="text-link" href="/music/devour/">DEVOUR collaboration ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-chris-webby"><h3>Chris Webby / Inpatient</h3><p>Explore Asylum, the independent listening routes and the distinction between the music and our original game.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/adventure/atlas/#ren-path">MUSIC &amp; STORY NETWORK ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Webby’s World &amp; artist research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-token"><h3>Token</h3><p>Mortis by Candlelight — a personal dedication about remembrance, mentorship and carrying knowledge forward.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT ↗</Link><Link className="text-link" href="/field-notes/keeping-a-promise/">Keeping a Promise ↗</Link><Link className="text-link" href="/press/#token">Soundtrack &amp; media research ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-lily-fangz"><h3>Lily Fangz</h3><p>Wordsmith, independent catalog and HALFWAYHOUSE with Ren and Chris Webby. Follow the language from puzzle to verse.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/lily-fangz/">THE WORDSMITH ↗</Link><a className="text-link" href="https://lilyfangz.bandcamp.com/music">Bandcamp ↗</a></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-santa-salut"><h3>Santa Salut</h3><p>Multilingual hip-hop, equality and cross-cultural cypher collaboration.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/santa-salut/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/press/#art-with-purpose">Art with Purpose ↗</Link></div></article>
+          <article className="route-card artist-pathway-card" id="artist-path-sofia-isella"><h3>SOFIA ISELLA</h3><p>Poetry, dark alternative pop and questions of autonomy and social conditioning.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/sofia-isella/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/press/#art-with-purpose">Art with Purpose ↗</Link></div></article>
+        </div>
+      </section>
+
+      <section className="section discovery" id="discover">
+        <p className="eyebrow">THE NEXT TRACK IS OUT THERE</p>
+        <h2>PASS IT ON.</h2>
+        <p>Listen beyond your usual rotation. Discover independent artists. Share a sound that moved you. Buying music is always optional; discovery is the adventure.</p>
+        <div className="discovery-prompt">
+          <span>YOUR FIRST QUEST</span>
+          <strong>Find a song from an artist you have never heard before.</strong>
+          <p>What surprised you? What will you remember?</p>
+          <a href="https://bandcamp.com/" target="_blank" rel="noreferrer" className="bandcamp-brand-link"><span className="bandcamp-mark" aria-hidden="true">bc</span><span className="bandcamp-wordmark">Bandcamp</span><span className="bandcamp-link-label">EXPLORE MUSIC ↗</span></a>
+        </div>
+      </section>
+
+      <BandcampFridayEvent />
+
+      <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
+        <div className="pilot-copy">
+          <p className="eyebrow">BREAK THIS BUILD 2027 · INAUGURAL PLAYTEST</p>
+          <h2 id="playtest-feature-title">WANNA PLAY <em>DUET?</em></h2>
+          <p className="pilot-lede">Learn to collaborate. Play together. Make a new connection.</p>
+          <p>Discover why there are 50 Ways to Leave Another. Join the journey from our first externally facilitated playtest to community gatherings where players learn from one another.</p>
+          <div className="pilot-actions"><Link className="button primary" href="/playtest/">EXPLORE THE PLAYTEST &amp; HOST A GATHERING ↗</Link><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT · FOR TOKEN ↗</Link></div>
+        </div>
+        <article className="route-card">
+          <p className="eyebrow">FOUNDING STUDIO · GAMEXCEL</p>
+          <h3>GameXcel.gg</h3>
+          <p>GameXcel offered Loptr Lab its first complimentary studio playtest and results report. DUET is our chosen first game. Help us learn how real players collaborate and where we can improve accessibility.</p>
+          <div className="hero-actions"><Link className="button primary" href="/playtest/">MEET GAMEXCEL &amp; LEARN MORE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
+          <p>Formal playtest dates and registration are not yet announced.</p>
+        </article>
+      </section>
+
+      <section className="pilot-feature wembley-feature" id="pilot" aria-labelledby="pilot-title">
+        <figure className="wembley-feature-art">
+          <img src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} alt="Original illustrated Road to Wembley fan adventure storyboard" loading="lazy" />
+          <figcaption>Play It Forward · Original fan-adventure concept artwork</figcaption>
+        </figure>
+        <div className="pilot-copy">
+          <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ACCESS</p>
+          <h2 id="pilot-title">REN DOES<br/><em>OVO WEMBLEY.</em></h2>
+          <p className="pilot-lede">The first date sold out. A second has been added. Ren has dared his audience to make them book a third.</p>
+          <p><a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">“Dare you guys to make us book a third.”</a> Ren has also described a planned disability-access-only show, ideally free or at venue cost. Neither additional performance has a confirmed date. Our response: help show unmet demand and improve ticket access without putting pressure on the artist.</p>
+          <div className="pilot-album-detail"><strong>27 MARCH 2027 · SOLD OUT</strong><span>24 April 2027 · second show · reported sold out</span><a className="text-link" href="https://renmakesmerch.com/pages/live-shows">Official status &amp; authorized ticket updates ↗</a></div>
+          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link><Link className="button secondary" href="/press/#ren">PRESS &amp; MEDIA ↗</Link></div>
+          <p className="disclaimer">Independent audience initiative. No ticket availability, third date or disability-access-only show booking confirmed. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
+        </div>
+      </section>
+
+      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
+        <div className="music-feature-copy">
+          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
+          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
+          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then explore both artists&apos; catalogs and the shared 2026 tour.</p>
+          <div className="hero-actions"><Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link></div>
+        </div>
+        <div className="music-feature-art">
+          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
+            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
+          </a>
+        </div>
+      </section>
+
+      <ArtistOutlook />
 
       <section className="pilot-feature" id="your-first-15" aria-labelledby="first-fifteen-title">
         <div className="pilot-copy">
@@ -128,86 +204,6 @@ export default function Home() {
             <summary>What it would mean to give Storm her due</summary>
             <p>Halle Berry&apos;s Storm is a reminder that putting a Black woman on screen is not the same as giving her a say in the story. Director Matthew Vaughn <a href="https://www.youtube.com/watch?v=Y03YwrUyI3A">recalled</a> seeing a draft of <cite>X-Men: The Last Stand</cite> that gave Storm an opening scene he was told would be dropped after Berry signed. <a href="https://x.com/halleberry/status/1842631728877429190">Berry publicly thanked him for speaking up.</a> That is Vaughn&apos;s account, not an independently established finding. Our hope for <a href="https://thewaltdisneycompany.com/news/deadpool-and-wolverine-kevin-feige/">Kevin Feige and Marvel Studios</a>: if they invite Berry back, start by asking what she wants for Storm, and give her a meaningful creative role if she wants one. A cameo alone isn&apos;t the repair.</p>
           </details>
-        </div>
-      </section>
-
-      <BandcampFridayEvent />
-
-      <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
-        <div className="pilot-copy">
-          <p className="eyebrow">BREAK THIS BUILD 2027 · INAUGURAL PLAYTEST</p>
-          <h2 id="playtest-feature-title">WANNA PLAY <em>DUET?</em></h2>
-          <p className="pilot-lede">Learn to collaborate. Play together. Make a new connection.</p>
-          <p>Discover why there are 50 Ways to Leave Another. Join the journey from our first externally facilitated playtest to community gatherings where players learn from one another.</p>
-          <div className="pilot-actions"><Link className="button primary" href="/playtest/">EXPLORE THE PLAYTEST &amp; HOST A GATHERING ↗</Link><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT · FOR TOKEN ↗</Link></div>
-        </div>
-        <article className="route-card">
-          <p className="eyebrow">FOUNDING STUDIO · GAMEXCEL</p>
-          <h3>GameXcel.gg</h3>
-          <p>GameXcel offered Loptr Lab its first complimentary studio playtest and results report. DUET is our chosen first game. Help us learn how real players collaborate and where we can improve accessibility.</p>
-          <div className="hero-actions"><Link className="button primary" href="/playtest/">MEET GAMEXCEL &amp; LEARN MORE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
-          <p>Formal playtest dates and registration are not yet announced.</p>
-        </article>
-      </section>
-
-      <section className="pilot-feature wembley-feature" id="pilot" aria-labelledby="pilot-title">
-        <figure className="wembley-feature-art">
-          <img src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/wolfs-gambit/road-to-wembley.webp`} alt="Original illustrated Road to Wembley fan adventure storyboard" loading="lazy" />
-          <figcaption>Play It Forward · Original fan-adventure concept artwork</figcaption>
-        </figure>
-        <div className="pilot-copy">
-          <p className="eyebrow">FEATURED PILOT · LIVE MUSIC × FAN ACCESS</p>
-          <h2 id="pilot-title">REN DOES<br/><em>OVO WEMBLEY.</em></h2>
-          <p className="pilot-lede">The first date sold out. A second has been added. Ren has dared his audience to make them book a third.</p>
-          <p><a href="https://www.flavourmag.co.uk/ren-second-ovo-arena-wembley-show-24-april-2027/">“Dare you guys to make us book a third.”</a> Ren has also described a planned disability-access-only show, ideally free or at venue cost. Neither additional performance has a confirmed date. Our response: help show unmet demand and improve ticket access without putting pressure on the artist.</p>
-          <div className="pilot-album-detail"><strong>27 MARCH 2027 · SOLD OUT</strong><span>24 April 2027 · second show · reported sold out</span><a className="text-link" href="https://renmakesmerch.com/pages/live-shows">Official status &amp; authorized ticket updates ↗</a></div>
-          <div className="pilot-actions"><Link className="button primary" href="/tour-resilience/london/#wembley-ticket-access">WEMBLEY · TICKETS &amp; ACCESS ↗</Link><Link className="button secondary" href="/tour-resilience/london/#accessible-show">ACCESSIBLE SHOW OUTLOOK ↗</Link><Link className="button secondary" href="/tour-resilience/london/#road-to-wembley">PLAY THE ROAD TO WEMBLEY ↗</Link><Link className="button secondary" href="/press/#ren">PRESS &amp; MEDIA ↗</Link></div>
-          <p className="disclaimer">Independent audience initiative. No ticket availability, third date or disability-access-only show booking confirmed. Artist wellbeing, venue capacity, production feasibility and artist consent come first.</p>
-        </div>
-      </section>
-
-      <section className="music-feature-home" id="next-track" aria-labelledby="music-feature-title">
-        <div className="music-feature-copy">
-          <p className="eyebrow">FEATURED COLLABORATION · MUSIC STORY</p>
-          <h2 id="music-feature-title">VOILÀ × NOT A TOY<br/><em>DEVOUR.</em></h2>
-          <p>A theatrical lyric film inspired by sirens, mythology, and the pull of the deep. Start with the collaboration, then explore both artists&apos; catalogs and the shared 2026 tour.</p>
-          <div className="hero-actions"><Link className="button primary" href="/music/devour/">WATCH · EXPLORE · LISTEN ↗</Link><Link className="button secondary" href="/radio/">MAKE YOUR WEEKLY RADIO SHOW ↗</Link></div>
-        </div>
-        <div className="music-feature-art">
-          <a href="https://youtu.be/QS9RtfARHBc" target="_blank" rel="noreferrer" aria-label="Watch the Devour lyric film on YouTube">
-            <img src="https://img.youtube.com/vi/QS9RtfARHBc/hqdefault.jpg" alt="Devour theatrical lyric film thumbnail" loading="lazy"/>
-          </a>
-        </div>
-      </section>
-
-      <ArtistOutlook />
-
-      <section className="section artist-pathways" id="tour" aria-labelledby="artist-pathways-title">
-        <p className="eyebrow">ARTIST ADVENTURES · 2026 → 2027</p>
-        <h2 id="artist-pathways-title">FOLLOW THE<br/><em>ARTISTS.</em></h2>
-        <p className="artist-pathways-intro">Nine artist journeys, one independent discovery experience. Follow the music, revisit the milestones and choose a story, listening route or existing fan adventure. Not every artist has a standalone game or confirmed tour date.</p>
-        <div className="route-cards campaign-artist-grid" id="artist-adventure-grid">
-          <article className="route-card artist-pathway-card" id="artist-path-ren"><h3>Ren</h3><p>Road to Wembley, the third-show challenge, accessibility and the free Wolf’s Gambit adventure.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/tour-resilience/london/">ROAD TO WEMBLEY ↗</Link><Link className="text-link" href="/press/#ren">Press &amp; media ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-skinner-brothers"><h3>The Skinner Brothers</h3><p>Follow Sick Sick Soul, the grassroots catalog and the original music-led discovery pilot.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/every-day/#pilots">SICK SICK SOUL PILOT ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Independent artist research ↗</Link><Link className="text-link" href="/field-notes/the-audience-makes-the-difference/">Community &amp; autism fundraising ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-not-a-toy"><h3>NOT A TOY</h3><p>FILTHY YUCK!, interactive adventures, remaining US dates and the Moonbloom archive.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/artists/not-a-toy/#press">Interviews &amp; reviews ↗</Link><Link className="text-link" href="/artists/not-a-toy/#toy-factoury">The Toy Factoury ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-voila"><h3>VOILÀ</h3><p>Music meets magic: DEVOUR, the shared tour history and the duo’s next chapter.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/not-a-toy/#voila">VOILÀ OUTLOOK ↗</Link><Link className="text-link" href="/music/devour/">DEVOUR collaboration ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-chris-webby"><h3>Chris Webby / Inpatient</h3><p>Explore Asylum, the independent listening routes and the distinction between the music and our original game.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/adventure/atlas/#ren-path">MUSIC &amp; STORY NETWORK ↗</Link><Link className="text-link" href="/field-notes/the-art-of-staying-independent/">Webby’s World &amp; artist research ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-token"><h3>Token</h3><p>Mortis by Candlelight — a personal dedication about remembrance, mentorship and carrying knowledge forward.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/token/">MORTIS BY CANDLELIGHT ↗</Link><Link className="text-link" href="/field-notes/keeping-a-promise/">Keeping a Promise ↗</Link><Link className="text-link" href="/press/#token">Soundtrack &amp; media research ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-lily-fangz"><h3>Lily Fangz</h3><p>Wordsmith, independent catalog and HALFWAYHOUSE with Ren and Chris Webby. Follow the language from puzzle to verse.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/lily-fangz/">THE WORDSMITH ↗</Link><a className="text-link" href="https://lilyfangz.bandcamp.com/music">Bandcamp ↗</a></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-santa-salut"><h3>Santa Salut</h3><p>Multilingual hip-hop, equality and cross-cultural cypher collaboration.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/santa-salut/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/press/#art-with-purpose">Art with Purpose ↗</Link></div></article>
-          <article className="route-card artist-pathway-card" id="artist-path-sofia-isella"><h3>SOFIA ISELLA</h3><p>Poetry, dark alternative pop and questions of autonomy and social conditioning.</p><div className="artist-pathway-actions"><Link className="button secondary" href="/artists/sofia-isella/">ARTIST ADVENTURE ↗</Link><Link className="text-link" href="/press/#art-with-purpose">Art with Purpose ↗</Link></div></article>
-        </div>
-      </section>
-
-      <section className="section discovery" id="discover">
-        <p className="eyebrow">THE NEXT TRACK IS OUT THERE</p>
-        <h2>PASS IT ON.</h2>
-        <p>Listen beyond your usual rotation. Discover independent artists. Share a sound that moved you. Buying music is always optional; discovery is the adventure.</p>
-        <div className="discovery-prompt">
-          <span>YOUR FIRST QUEST</span>
-          <strong>Find a song from an artist you have never heard before.</strong>
-          <p>What surprised you? What will you remember?</p>
-          <a href="https://bandcamp.com/" target="_blank" rel="noreferrer" className="bandcamp-brand-link"><span className="bandcamp-mark" aria-hidden="true">bc</span><span className="bandcamp-wordmark">Bandcamp</span><span className="bandcamp-link-label">EXPLORE MUSIC ↗</span></a>
         </div>
       </section>
 

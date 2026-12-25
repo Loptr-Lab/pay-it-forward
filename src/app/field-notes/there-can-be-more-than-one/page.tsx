@@ -8,7 +8,7 @@ const path = "/field-notes/there-can-be-more-than-one/";
 export const metadata: Metadata = definePageMetadata({ title: "There Can Be More Than One | PLAY IT FORWARD", description: "Two initiatives, one shared name: what music fundraising reveals about competition, cooperation and the cost of putting people first.", alternates: { canonical: SITE_ORIGIN+path } });
 
 export default function ThereCanBeMoreThanOne(){return <main className="field-notes">
-<header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>
+<header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>
 <article className="editorial-article editorial-article-spaced">
 <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"There Can Be More Than One",href:path}]}/>
 <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 017 · 28 NOVEMBER 2026</p>

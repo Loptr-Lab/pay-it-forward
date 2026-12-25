@@ -2,6 +2,7 @@ import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import "./globals.css";
 import PixieHelper from "./components/PixieHelper";
+import SiteMainNavigation from "./components/SiteMainNavigation";
 
 export const metadata: Metadata = definePageMetadata({
   metadataBase: new URL(SITE_ORIGIN + "/"),
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body>
+        <SiteMainNavigation />
         {children}
         <PixieHelper />
       </body>

@@ -13,7 +13,7 @@ export const metadata: Metadata = definePageMetadata({
 
 export default function WhoDefinesVictory() {
   return <main className="field-notes">
-    <header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>
+    <header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/field-notes/">Field Notes</Link><Link href="/music/devour/">DEVOUR</Link><Link href="/route/">Tour Map</Link></nav></header>
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:"Who Defines Victory?",href:path}]}/>
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 018 · 1 DECEMBER 2026</p>

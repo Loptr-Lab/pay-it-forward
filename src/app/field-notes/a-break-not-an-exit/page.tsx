@@ -7,7 +7,7 @@ const description = "Quieter concert spaces, relaxed venue partnerships and a tr
 const canonical = SITE_ORIGIN + "/field-notes/a-break-not-an-exit/";
 export const metadata: Metadata = definePageMetadata({ title: title + " | PLAY IT FORWARD", description, alternates: { canonical }, openGraph: { title, description, url: canonical, type: "article", publishedTime: "2026-12-15" } });
 export default function Page() { return <main className="field-notes">
-<header className="topbar"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Main navigation"><Link href="/field-notes/">Field Notes</Link><Link href="/tour-resilience/">Tour resilience</Link></nav></header>
+<header className="topbar page-pathways"><nav aria-label="Page pathways"><Link href="/field-notes/">Field Notes</Link><Link href="/tour-resilience/">Tour resilience</Link></nav></header>
 <article className="editorial-article editorial-article-spaced">
 <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 025 · ACCESSIBLE VENUES</p>
 <h1>{title}</h1><p>Dominique Devereaux / I. B. Loud · <time dateTime="2026-12-15">December 15, 2026</time></p>

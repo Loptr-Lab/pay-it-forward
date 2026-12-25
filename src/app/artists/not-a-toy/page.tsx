@@ -11,7 +11,7 @@ export const metadata: Metadata = definePageMetadata({title:"NOT A TOY · 2026 t
 
 export default function ArtistAdventure() {
   return <main className="experience-page artist-adventure">
-    <header className="experience-nav"><Link className="wordmark" href="/">PIF<span>✳</span></Link><nav aria-label="Artist adventure"><a href="#outlook">2026 → 2027</a><a href="#remaining-dates">Dates</a><a href="#archive">Archive</a><a href="#radio-builder-title">Concert music</a><a href="#adventures">Adventures</a><a href="#voila">VOILÀ</a><a href="#press">Press</a><Link href="/">Home</Link></nav></header>
+    <header className="experience-nav page-pathways"><nav aria-label="Page pathways"><a href="#outlook">2026 → 2027</a><a href="#remaining-dates">Dates</a><a href="#archive">Archive</a><a href="#radio-builder-title">Concert music</a><a href="#adventures">Adventures</a><a href="#voila">VOILÀ</a><a href="#press">Press</a><Link href="/">Home</Link></nav></header>
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"NOT A TOY",href:"/artists/not-a-toy/"}]}/>
     <section className="pilot-feature" aria-labelledby="artist-title">
       <div className="pilot-visual"><img className="pilot-band" src="https://i.scdn.co/image/ab6761610000e5eb357c40c391323d2f7b2c9cf2" alt="NOT A TOY band portrait" /><img className="pilot-album" src="https://api.arktide.com/api/v1/public/credits/art/AcWs0NtS5WAce5fezvcfqGbI89H7sxcprqYHidDH-iLYohSSR4GPitcpHEf9rEfGX-5jvV4p3zF_Fovtk2jO-oMo6m-N3SCTgs5birR6JlpT" alt="FILTHY YUCK! album cover" /></div>
