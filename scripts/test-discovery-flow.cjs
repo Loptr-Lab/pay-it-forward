@@ -43,7 +43,7 @@ async function run(){
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
-   assert.equal(await page.locator('.reaction-series li').count(),4);
+   assert.equal(await page.locator('.reaction-series li').count(),5);
    assert.ok(await page.evaluate(()=>document.querySelector('#all-field-notes-title').getBoundingClientRect().top < document.querySelector('#featured-artist').getBoundingClientRect().top));
    await page.locator('.reaction-series').getByRole('link',{name:'The Reaction Economy',exact:true}).click();
    await page.waitForURL('**/field-notes/reaction-economy/');
@@ -51,6 +51,26 @@ async function run(){
    await page.locator('.reaction-series').getByRole('link',{name:'The Gift That Keeps Playing'}).click();
    await page.waitForURL('**/field-notes/the-gift-that-keeps-playing/');
    assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   await page.locator('.reaction-series').getByRole('link',{name:'Hip Hop Lives Beyond the Feed'}).click();
+   await page.waitForURL('**/field-notes/hip-hop-lives-beyond-the-feed/');
+   assert.equal(await page.locator('.reaction-series a[aria-current=page]').count(),1);
+   const sample=page.locator('a[download][href="/downloads/from-the-village-90-day-creator-growth-plan.pdf"]').first();
+   assert.ok(await sample.isVisible(),'Sample plan download missing');
+   const pdf=await page.request.get(origin+'/downloads/from-the-village-90-day-creator-growth-plan.pdf');
+   assert.equal(pdf.status(),200,'Sample plan download unavailable');
+   assert.equal((await pdf.body()).subarray(0,4).toString(),'%PDF','Sample plan must be a PDF');
+   for(const [path,magic] of [['/downloads/scru-face-jean-sample-press-kit.pdf','%PDF'],['/downloads/from-the-village-design-prompts.txt','FROM THE VILLAGE'],['/downloads/from-the-village-sales-targets.csv','Scenario (illustrative']]){
+     assert.ok(await page.locator('a[download][href="'+path+'"]').first().isVisible(),path);
+     const asset=await page.request.get(origin+path);
+     assert.equal(asset.status(),200,path);
+     assert.ok((await asset.body()).toString().startsWith(path.endsWith('.csv')?'"'+magic:magic),path);
+   }
+   const proofPath='/images/from-the-village-concept-proof.jpg';
+   assert.ok(await page.locator('a[download][href="'+proofPath+'"]').isVisible());
+   const proof=await page.request.get(origin+proofPath); assert.equal(proof.status(),200);
+   assert.equal((await proof.body()).subarray(0,2).toString('hex'),'ffd8');
+   for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
+
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
    assert.ok(await page.locator('#make-an-adventure input').count()>0);
