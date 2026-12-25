@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import KarizmaOfficialVideo from "../../components/KarizmaOfficialVideo";
@@ -40,4 +41,5 @@ export default function IndependentArtists(){return <main className="field-notes
 <aside className="editorial-callout editorial-callout-spaced"><strong>THE LITTLE THINGS</strong><p>A shared track, a recommendation, a production snippet or a welcoming moderator can make discovery feel natural. The aim is reciprocal opportunity, not ownership of another artist’s audience.</p></aside>
 <p className="editorial-note">Editorial evidence note · 27 November 2026; expanded 23 December 2026 with official Gloom Rooms and Gloomy Culture sources: this case discussion draws on founder observations, supplied artist-announcement summaries and linked public research leads. It is not an interview, verified demographic report, endorsement or claim of artist participation. Source links are provided for readers; unconfirmed claims remain attributed. No private analytics or API integration is required.</p>
 <div className="editorial-actions"><Link className="button primary" href="/music/devour/">SEE THE DEVOUR EXAMPLE ↗</Link><Link className="button secondary" href="/field-notes/">RETURN TO FIELD NOTES ↗</Link><Link className="button secondary" href="/#event">BANDCAMP FRIDAY ↗</Link><Link className="button secondary" href="/every-day/">HELLO, EVERY DAY ↗</Link></div>
-</article><SiteDirectoryFooter/></main>}
+</article><RelatedFieldNotes current="the-art-of-staying-independent"/>
+    <SiteDirectoryFooter/></main>}

@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -75,6 +76,7 @@ export default function Page() {
       <p><Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link> · <Link href="/adventure/the-exit-is-still-free/">Playable adventure</Link> · <Link href="/adventure/atlas/">Adventure Atlas</Link> · <Link href="/adventure/">Build your own adventure</Link></p>
       <p>Related field notes: <Link href="/field-notes/from-prompt-to-proof/">From Prompt to Proof</Link>, <Link href="/field-notes/who-defines-victory/">Who Defines Victory?</Link>, <Link href="/field-notes/when-the-pass-is-the-clue/">When the Pass Is the Clue</Link>, and <Link href="/field-notes/the-art-of-staying-independent/">The Art of Staying Independent</Link>. Historical design precedents: <a href="https://github.com/ibloud/battle-the-beast/blob/main/docs/VEILED_DOMINION_LINEAGE.md">Battle the Beast lineage</a> and <a href="https://github.com/Loptr-Lab/training/blob/main/docs/NARRATIVE_CONTINUITY_INK.md">Narrative Continuity Under Code Change</a>.</p>
     </article>
+    <RelatedFieldNotes current="build-the-experience-before-you-market"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

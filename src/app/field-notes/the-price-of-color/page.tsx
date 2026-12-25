@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -78,5 +79,6 @@ export default function PriceOfColor(){return <main className="field-notes">
     <p>Independent development proposal; no affiliation with Kodak, Supreme, Airbnb, Wynn, MGM, Everyguest, GameXcel beyond the stated DUET offer, G-Eazy or EZMNY. No sponsorship, production or booking is confirmed. Creative direction: Dominique Devereaux / Loptr Lab; research and editorial organization AI-assisted.</p>
     <p>Related Field Notes: <Link href="/field-notes/nice-jacket-wheres-my-check/">Nice Jacket. Where’s My Check?</Link> · <Link href="/field-notes/build-the-experience-before-you-market/">Build the Experience Before You Market</Link> · <Link href="/field-notes/when-the-pass-is-the-clue/">When the Pass Is the Clue</Link>.</p>
   </article>
-  <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
+  <RelatedFieldNotes current="the-price-of-color"/>
+    <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
 </main>}

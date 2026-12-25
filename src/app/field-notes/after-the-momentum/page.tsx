@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -61,6 +62,7 @@ export default function AfterTheMomentum() {
         <Link className="button primary" href="/tour-side-quests/">TRY A FAN ADVENTURE ↗</Link>
       </div>
     </article>
+    <RelatedFieldNotes current="after-the-momentum"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES" />
   </main>;
 }

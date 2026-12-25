@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -33,4 +34,5 @@ export default function Page(){return <main className="field-notes">
 <h2>Build in public</h2><p>We invite independent venue operators, event-cinema distributors, local musicians, accessibility specialists and production partners to review the model. The objective is not to persuade Ren to tour. It is to demonstrate a resilient option he or any independent artist could choose. The project remains independent of his decision.</p>
 <p><strong>One performance can reach many communities, but access must be licensed, accessible and resilient. The exit is still free.</strong></p>
 <h2>Sources and review links</h2><ul><li><a href="https://www.ovoarena.co.uk/events/detail/ren">Official Wembley event listing</a></li><li><a href="https://www.law.cornell.edu/uscode/text/17/101">17 USC § 101</a> · <a href="https://www.law.cornell.edu/uscode/text/17/106">17 USC § 106</a></li><li><a href="https://luminaryartscenter.com/rental-information/">Luminary Arts Center rental information</a> · <a href="https://trafalgar-releasing.com/">Trafalgar Releasing</a></li><li><Link href="/field-notes/who-pays-when-the-software-fails/">Field Notes 021: ticketing accountability</Link> · <Link href="/field-notes/from-plan-b-to-plan-a/">Field Notes 006: demand discovery</Link></li><li><Link href="/tour-resilience/#minneapolis-pilot">Plan B: Minneapolis pilot</Link> · <Link href="/tour-resilience/london/#road-to-wembley">Road to Wembley</Link> · <Link href="/adventure/the-exit-is-still-free/">Free adventure</Link></li></ul><p><em>Independent research proposal for review, not legal advice. No exhibition rights, blackout waiver, venue, sponsorship, distribution partner or artist commitment has been secured.</em></p>
-</article><SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/></main>;}
+</article><RelatedFieldNotes current="when-the-audience-becomes-the-infrastructure"/>
+    <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/></main>;}

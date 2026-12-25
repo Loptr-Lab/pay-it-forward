@@ -17,7 +17,7 @@ export default function TheGiftThatKeepsPlaying(){return <main className="field-
     <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]}/>
     <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 036 · REACTION ECONOMY SERIES · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>
     <h1 className="editorial-title-wide">THE GIFT THAT<br/><em>KEEPS PLAYING.</em></h1>
-    <ReactionSeries current="the-gift-that-keeps-playing" />
+
     <p className="editorial-lede-fluid">From Wembley to Brighton: thank the people who helped build the audience, then give them a meaningful reason to keep discovering independent music together.</p>
     <h2 id="the-gift">The Christmas present is a beginning, not an ending.</h2>
     <p>On Christmas Day, Ren <a href="https://www.youtube.com/post/Ugkxe11FvCKTtL_kifzfOv4BOi1j5c-Hz67v">publicly thanked his YouTube reaction community</a> and offered a qualifying reactor and a guest access to one of his three upcoming Wembley shows. The criteria are sustained coverage for more than two years, more than ten different-song reaction videos, and continued activity. The announcement asks qualifying creators to provide their channel, earliest relevant video and preferred show date to the contact listed there. It also indicates two further State of the Arts tracks early in 2027, then a planned Slaughterhouse opening release aimed at the end of January. Dates are aspirations, not guarantees.</p>
@@ -87,6 +87,7 @@ export default function TheGiftThatKeepsPlaying(){return <main className="field-
     <p>Today the present is a concert invitation. Tomorrow it could be a doorway to a local music economy where talented people can find each other and keep control of the work they create. A gift should open a door, not put someone on the payroll without pay.</p>
     <p>Independent editorial proposal by Dominique Devereaux / Loptr Lab; AI-assisted research and organization. No sponsorship, contract, artist agreement, active Streamplace integration, or affiliation with the fan guide is claimed. The ATmosphere interface and resilience exercise are proposed for review, not functioning features.</p>
     <div className="editorial-actions"><Link className="button primary" href="/field-notes/reaction-economy/">READ THE REACTION ECONOMY ↗</Link><Link className="button secondary" href="/field-notes/your-pds-your-terms/">YOUR PDS, YOUR TERMS ↗</Link><Link className="text-link" href="/field-notes/">ALL FIELD NOTES ↗</Link></div>
-  </article>
+  <ReactionSeries current="the-gift-that-keeps-playing" />
+    </article>
   <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
 </main>}

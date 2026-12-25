@@ -23,7 +23,7 @@ export default function ReactionEconomy() {
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 007</p>
       <p className="editorial-kicker">MUSIC DISCOVERY · CREATOR ECONOMY · RIGHTS INFRASTRUCTURE</p>
       <h1 className="editorial-title-wide">THE REACTION<br/><em className="editorial-accent">ECONOMY.</em></h1>
-    <ReactionSeries current="reaction-economy" />
+
       <p className="editorial-lede-fluid">Why emerging artists should build creator alliances—and why labels should make permission easier, not harder.</p>
       <aside className="editorial-card editorial-card-surface editorial-card-spaced"><strong>EDITORIAL PROPOSAL · RIGHTS-AWARE DISCOVERY</strong><p className="editorial-muted editorial-line-relaxed">This is independent commentary and a proposed industry practice. It is not a report of a live whitelist, artist authorization, label policy, or campaign partnership. The Ren campaign is a case-study lead; performance claims require dated, independently verifiable evidence before publication.</p></aside>
       <h2>The second audience</h2>
@@ -182,6 +182,7 @@ export default function ReactionEconomy() {
       <p className="editorial-note editorial-line-relaxed">This is an industry proposal and research agenda, not legal advice. Fair use and other copyright exceptions are fact-specific and are not guaranteed by allowlisting. Public creator coverage, chart data, campaign timing, and audience outcomes must be sourced individually before being used to support claims about Ren, Token, or NOT A TOY.</p>
       <div className="editorial-actions"><Link className="button secondary" href="/field-notes/">MORE FIELD NOTES ↗</Link><Link className="button primary" href="/every-day/#pilots">EXPLORE CREATOR PILOTS ↗</Link><a className="button secondary" href={"https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(articleUrl)} target="_blank" rel="noreferrer">SHARE ON LINKEDIN ↗</a></div>
       <section className="editorial-panel editorial-panel-followup"><p className="eyebrow">LINKEDIN LAUNCH DRAFT</p><h2>THE CREATORS WHO INTRODUCE YOUR MUSIC SHOULDN'T HAVE TO FIGHT YOUR COPYRIGHT SYSTEM.</h2><p className="editorial-line-open">Reaction creators, reviewers, and cultural commentators can introduce emerging artists to audiences that trust their taste. But automated copyright claims can add uncertainty and friction to that work.</p><p className="editorial-line-open">YouTube already provides eligible rights holders with channel allowlisting. What if labels and distributors turned that existing tool into a transparent, opt-in Creator Discovery & Permission Program—with clear permissions, a human claim-resolution path, and no requirement for positive coverage?</p><p className="editorial-line-open">Our new Play It Forward Field Note explores the reaction economy, the opportunity for concept-driven projects like NOT A TOY, and why artist development should include creator alliances—not just official posts.</p><p><strong>The Reaction Economy: Creator Alliances and Music Discovery</strong><br/>{articleUrl}</p><p>#MusicIndustry #ArtistDevelopment #MusicDiscovery #ContentCreators #IndependentMusic</p></section>
+    <ReactionSeries current="reaction-economy" />
     </article>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;

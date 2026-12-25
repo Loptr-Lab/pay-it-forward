@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -45,6 +46,7 @@ export default function TheFlipSideOfMtv() {
       <p className="editorial-note">Independent appreciation and design study · December 23, 2026. No endorsement or partnership with MTV, Paramount, Viacom, the archive creator or featured performers is claimed. The sites remain their creator&apos;s work; their terms and accessibility apply. Play It Forward hosts neither archive, copies no videos or annotations, and has no data-sharing integration.</p>
       <div className="editorial-actions"><Link className="button primary" href="/field-notes/from-the-floppy-disk-to-the-feed/">FROM THE FLOPPY DISK TO THE FEED ↗</Link><Link className="button secondary" href="/culture/">CULTURAL RABBIT HOLE ↗</Link><Link className="button secondary" href="/field-notes/">RETURN TO FIELD NOTES ↗</Link></div>
     </article>
+    <RelatedFieldNotes current="the-flip-side-of-mtv"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -62,6 +63,7 @@ export default function NiceJacketWheresMyCheck() {
       <p>If a commercial relationship later exists, disclose it prominently, preserve the original test record and agree in writing which uses are authorized. See the <a href="https://www.ftc.gov/node/60343">FTC&apos;s disclosure guidance</a>. This is a practical exercise in distinguishing public evidence from a pitch, and a pitch from paid engagement. It does not report a partnership or a measured campaign outcome.</p>
       <p>Related Field Notes: <Link href="/field-notes/pass-the-mic/">Pass the Mic</Link> · <Link href="/field-notes/from-prompt-to-proof/">From Prompt to Proof</Link> · <Link href="/field-notes/build-the-experience-before-you-market/">Build the Experience Before You Market the Product</Link>.</p>
     </article>
+    <RelatedFieldNotes current="nice-jacket-wheres-my-check"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES" />
   </main>;
 }

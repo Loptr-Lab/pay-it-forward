@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -61,6 +62,7 @@ export default function FromPlanBToPlanA() {
       <p className="editorial-note">Editorial note: Token / Never Too Different may serve as an illustrative case discussion, but this article does not imply contact, endorsement, affiliation, access to private data, or an active campaign. Any artist example requires their authorization before use as a live pilot.</p>
       <div className="editorial-actions"><a className="button primary" href="/tour-resilience/">EXPLORE PLAN B TOUR ↗</a><Link className="button secondary" href="/adventure/">BUILD AN ADVENTURE ↗</Link></div>
     </article>
+    <RelatedFieldNotes current="from-plan-b-to-plan-a"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

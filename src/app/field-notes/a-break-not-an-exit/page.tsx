@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -42,4 +43,5 @@ export default function Page() { return <main className="field-notes">
 <ul><li><a href="https://www.popscoop.org/2026/12/11/ren-adds-second-wembley-arena-show-following-rapid-sell-out/">Pop Scoop: reported Breathe Space provision</a></li><li><a href="https://www.southbankcentre.co.uk/whats-on/relaxed-sessions-with-shelf/">Southbank Centre: published adaptations</a></li><li><a href="https://arts.britishcouncil.org/node/337">British Council: Battersea Arts Centre and Touretteshero</a></li></ul>
 <p><em>Independent educational commentary, not medical, legal or financial advice. Adaptations, partnerships and budgets are proposals, not confirmed arrangements. No affiliation with Ren, Breathe, the venue or cited organizations is claimed.</em></p>
 <Link href="/tour-resilience/london/#wembley-ticket-access">Wembley access and show updates ↗</Link>
-</article><SiteDirectoryFooter tagline="ACCESS · DIGNITY · ARTIST INDEPENDENCE"/></main>; }
+</article><RelatedFieldNotes current="a-break-not-an-exit"/>
+    <SiteDirectoryFooter tagline="ACCESS · DIGNITY · ARTIST INDEPENDENCE"/></main>; }

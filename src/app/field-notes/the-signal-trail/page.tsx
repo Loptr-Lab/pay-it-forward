@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -62,6 +63,7 @@ export default function SignalTrail() {
       <p className="editorial-note">Official links and optional provider-hosted players are listening references, not soundtrack clearance. No footage is copied or rebroadcast, no new artist appearance is required, and no financial returns are promised. This is independent fiction and public-source production research. Dominique Devereaux / IBLoud IVXX created the story; AI assisted with organization and implementation.</p>
       <div className="editorial-actions"><Link className="button secondary" href="/field-notes/the-nostalgia-cycle/">THE NOSTALGIA CYCLE ↗</Link><Link className="button secondary" href="/field-notes/">ALL FIELD NOTES ↗</Link></div>
     </article>
+    <RelatedFieldNotes current="the-signal-trail"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

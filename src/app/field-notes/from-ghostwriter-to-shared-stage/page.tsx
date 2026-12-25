@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -78,6 +79,7 @@ export default function Page() {
       <aside className="editorial-callout"><strong>One performance. More ways to belong.</strong><p>Make the concert accessible before making it spectacular. The story and the free exit remain available without a ticket or a relationship with any particular artist.</p><Link href="/tour-resilience/#artist-health-access">Return to artist health and access ↗</Link></aside>
       <p><em>Research proposal, not legal advice, a booked event, a claim of Songcode readiness or an assessment of Ren's willingness or health. The original track's commercial rights and its playback remain unverified.</em></p>
     </article>
+    <RelatedFieldNotes current="from-ghostwriter-to-shared-stage"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

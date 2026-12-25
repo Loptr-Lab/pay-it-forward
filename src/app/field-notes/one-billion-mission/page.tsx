@@ -1,3 +1,4 @@
+import ReactionSeries from "../../components/ReactionSeries";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -85,6 +86,7 @@ export default function Page() {
         <strong>Continue the journey</strong>
         <p>Explore the <Link href="/field-notes/">Play It Forward Field Notes</Link> and the wider <a href="https://atmosphere.loptrlab.com/">Loptr Lab Atmosphere</a> work on creative ownership, open infrastructure, and independent publishing.</p>
       </aside>
+    <ReactionSeries current="one-billion-mission" />
     </article>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;

@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -61,7 +62,8 @@ export default function MapOfGossip() {
         </ol>
         <p><small>Editorial direction: Dominique Devereaux / Loptr Lab. Research and drafting assisted by Dix (OpenAI). No artist participation or endorsement is implied.</small></p>
       </article>
-      <SiteDirectoryFooter tagline="FOLLOW THE SIGNAL · PLAY IT FORWARD" />
+      <RelatedFieldNotes current="map-of-gossip"/>
+    <SiteDirectoryFooter tagline="FOLLOW THE SIGNAL · PLAY IT FORWARD" />
     </main>
   );
 }

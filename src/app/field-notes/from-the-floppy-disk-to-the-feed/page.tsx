@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -151,6 +152,7 @@ export default function FloppyDiskToFeed() {
         <Link className="button secondary" href="/radio/">YOUR WEEK ON AIR ↗</Link>
       </div>
     </article>
+    <RelatedFieldNotes current="from-the-floppy-disk-to-the-feed"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

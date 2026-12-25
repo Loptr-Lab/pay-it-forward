@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -70,6 +71,7 @@ export default function Page() {
       <p className="editorial-note">Independent analysis. Public artist accounts are prompts for structural questions, not a claim that different artists had identical experiences or that this publication has insider knowledge.</p>
       <div className="editorial-actions"><Link className="button secondary" href="/field-notes/">ALL FIELD NOTES ↗</Link><Link className="button primary" href="/field-notes/label-services-and-creative-freedom/">RELATED: WHAT AN ARTIST ACTUALLY BUYS FROM A LABEL ↗</Link></div>
     </article>
+    <RelatedFieldNotes current="war-of-art"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }
