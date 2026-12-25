@@ -48,7 +48,7 @@ export default function AdventurePage() {
         <article className="route-card"><h3>Violet’s Dance Lab</h3><p>Discover Lindy Hop and make the rhythm yours.</p><Link className="button secondary" href="/adventure/the-clock-cant-dance/">THE CLOCK CAN’T DANCE ↗</Link><p>Follow the separate Purple Path from Minneapolis to Broadway, or explore music and movement at home.</p><Link className="button secondary" href="/adventure/purple-path/">FOLLOW THE PURPLE PATH ↗</Link></article>
         <article className="route-card" id="filthy-yuck"><h3>FILTHY YUCK!</h3><p>Discover the interactive music-led story and its wider creative connections.</p><Link className="button secondary" href="/filthy-yuck/">PLAY THE STORY ↗</Link><Link className="text-link" href="/adventure/atlas/">Adventure Atlas ↗</Link></article>
       </div>
-      <p><Link href="/adventure/find-leah/">Find Leah — The Wild Web</Link> · <Link href="/every-day/#fans">Ink adventures</Link> · <Link href="/culture/">Cultural Rabbit Hole</Link> · <Link href="/radio/">Build a soundtrack</Link></p>
+      <p><Link href="/adventure/find-leah/">Find Leah — The Wild Web</Link> · <Link href="/every-day/#fans">Ink adventures</Link> · <Link href="/culture/">Cultural Rabbit Hole</Link> · <Link href="/radio/">Build a soundtrack</Link> · <Link href="/field-notes/the-price-of-color/#decision-test">Viva Las Vegas: 15-minute creative tourism test</Link></p>
     </section>
     <AdventureBuilder />
     <section className="route-stops" id="quests"><p className="eyebrow">MAKE YOUR PLAN WORK</p><h2>Before you go</h2><div className="route-cards route-cards-balanced">
