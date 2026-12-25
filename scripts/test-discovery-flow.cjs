@@ -71,6 +71,13 @@ async function run(){
    assert.equal((await proof.body()).subarray(0,2).toString('hex'),'ffd8');
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
 
+   await visit('/field-notes/one-billion-mission/');
+   assert.equal(await page.locator('#reactor-service-fees').count(),1);
+   assert.ok(await page.locator('a[href="/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"]').isVisible());
+   await visit('/field-notes/reaction-economy/');
+   assert.equal(await page.locator('#reactor-dossiers').count(),1);
+   await visit('/field-notes/hip-hop-lives-beyond-the-feed/');
+   assert.equal(await page.locator('#speaker-opportunities').count(),1);
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
    assert.ok(await page.locator('#make-an-adventure input').count()>0);
