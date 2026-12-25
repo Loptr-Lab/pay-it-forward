@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -84,6 +85,7 @@ export default function WhoDefinesVictory() {
         <p className="editorial-note">Independent project. No relationship, endorsement, studio affiliation or funding commitment from the AI Film Career Accelerator or AI Filmmakers Directory is implied.</p>
       </section>
     </article>
+    <RelatedFieldNotes current="who-defines-victory"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

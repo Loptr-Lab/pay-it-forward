@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -31,4 +32,5 @@ export default function Page(){return <main className="field-notes"><header clas
 <ul><li>Can the promoter publish a plain-language access and audience-safety explainer without disclosing sensitive security plans?</li><li>Who can resolve booking failures and who can choose a different provider?</li><li>Can fans take a break and return, with companions and accessible routes?</li><li>Can sponsors support access without extracting sensitive data?</li><li>How will audience feedback change the next event?</li></ul>
 <p>Recognize Ren’s stated effort to include people without making him responsible for repairing every supplier, providing crisis care or performing another date. The opportunity is not a return to the box-office queue: it is more audience agency, workable artist choices and accountable infrastructure.</p>
 <p><em>Independent educational commentary, not medical or legal advice. No affiliation, confirmed partnership, historical record claim or event-specific safety failure is asserted. Third-show speculation is not a confirmed booking.</em></p><Link href="/field-notes/a-break-not-an-exit/">Previous: A Break, Not an Exit ↗</Link>
-</article><SiteDirectoryFooter tagline="PARTICIPATION · SAFETY · ACCOUNTABILITY"/></main>;}
+</article><RelatedFieldNotes current="when-the-artist-opens-the-door"/>
+    <SiteDirectoryFooter tagline="PARTICIPATION · SAFETY · ACCOUNTABILITY"/></main>;}

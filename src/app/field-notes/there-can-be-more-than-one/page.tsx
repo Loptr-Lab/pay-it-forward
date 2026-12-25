@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -41,4 +42,5 @@ export default function ThereCanBeMoreThanOne(){return <main className="field-no
 <aside className="editorial-callout editorial-callout-spaced"><strong>THERE CAN BE MORE THAN ONE.</strong><p>In a world of billions of people, two organizations can arrive at a similar idea independently. Similarity is not proof of copying, and success does not have to mean somebody else failed. We do not need to own the mission to advance it.</p></aside>
 <p className="editorial-note">Evidence note · 28 November 2026. This editorial uses the founder-supplied text of the nonprofit&apos;s About page and linked historical and social-economy research. The analysis is an interpretation of incentives, not a quantitative comparison of company and nonprofit advertising or a legal finding about names or trademarks. No formal cooperation or outreach has occurred.</p>
 <div className="editorial-actions"><Link className="button primary" href="/field-notes/">RETURN TO FIELD NOTES ↗</Link><Link className="button secondary" href="/field-notes/the-art-of-staying-independent/">THE ART OF STAYING INDEPENDENT ↗</Link></div>
-</article><SiteDirectoryFooter/></main>}
+</article><RelatedFieldNotes current="there-can-be-more-than-one"/>
+    <SiteDirectoryFooter/></main>}

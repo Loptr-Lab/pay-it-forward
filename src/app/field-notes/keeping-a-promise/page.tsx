@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -21,4 +22,5 @@ export default function KeepingAPromise(){return <main className="field-notes"><
 <aside className="editorial-callout editorial-callout-spaced"><strong>Current status: creative intent.</strong><p>No licensing request, quote, grant, artist participation or endorsement is represented as confirmed by this diary. The dedication does not depend on the outcome.</p></aside>
 <h2>Break This Build 2027</h2><p>Our development process should show that music is a production expense and artists deserve the same professional respect we expect for our own work. GameXcel’s complimentary Founding Studio playtest offer gives us an opportunity to test DUET with real players. The <Link href="/playtest/">community playtest and host invitation</Link> explains how we can learn to collaborate and play together. The playtest is separate from this proposed music placement.</p>
 <p><Link href="/artists/token/">Read Mortis by Candlelight — For Token</Link> · <a href="https://www.nevertoodifferent.com/">Support Token directly</a> · <a href="https://duet.loptrlab.com/break/">Explore Break This Build</a></p>
-</article><SiteDirectoryFooter tagline="CREATIVE RESPONSIBILITY · ARTIST AGENCY"/></main>}
+</article><RelatedFieldNotes current="keeping-a-promise"/>
+    <SiteDirectoryFooter tagline="CREATIVE RESPONSIBILITY · ARTIST AGENCY"/></main>}

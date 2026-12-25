@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -80,6 +81,7 @@ export default function Page() {
         <li><a href="https://www.legislation.gov.uk/ukpga/1982/29/section/13">Supply of Goods and Services Act 1982, section 13</a></li>
       </ul>
     </article>
+    <RelatedFieldNotes current="who-pays-when-the-software-fails"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

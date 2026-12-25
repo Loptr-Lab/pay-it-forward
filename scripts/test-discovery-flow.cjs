@@ -23,6 +23,17 @@ async function run(){
      assert.equal(await nav.getByRole('link',{name:'Search',exact:true}).getAttribute('href'),'/field-notes/#site-search',path);
      assert.equal(await page.locator('link[rel=stylesheet]').count(),1,path);
      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`${path} ${width}/${zoom} page overflow`);
+     const articles=path.startsWith('/field-notes/')&&path.split('/').filter(Boolean).length===2&&path!=='/field-notes/media-resources/';
+     const series=['/field-notes/reaction-economy/','/field-notes/the-gift-that-keeps-playing/','/field-notes/hip-hop-lives-beyond-the-feed/','/field-notes/one-billion-mission/'].includes(path);
+     if(articles&&!series){
+       const related=page.locator('#related-field-notes');
+       assert.equal(await related.count(),1,path+' missing related footer');
+       const links=await related.locator('li a').evaluateAll(els=>els.map(e=>e.getAttribute('href')));
+       assert.equal(links.length,3,path+' recommendation count');
+       assert.equal(new Set(links).size,3,path+' duplicate recommendations');
+       assert.ok(links.every(link=>link!==path&&routes.includes(link)),path+' invalid or self recommendation');
+     }
+
    }
    await visit('/');
    assert.equal(await page.locator('.hero .button.primary').count(),1);
@@ -43,7 +54,7 @@ async function run(){
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
-   assert.equal(await page.locator('.reaction-series li').count(),5);
+   assert.equal(await page.locator('.reaction-series li').count(),6);
    assert.ok(await page.evaluate(()=>document.querySelector('#all-field-notes-title').getBoundingClientRect().top < document.querySelector('#featured-artist').getBoundingClientRect().top));
    await page.locator('.reaction-series').getByRole('link',{name:'The Reaction Economy',exact:true}).click();
    await page.waitForURL('**/field-notes/reaction-economy/');
@@ -59,17 +70,45 @@ async function run(){
    const pdf=await page.request.get(origin+'/downloads/from-the-village-90-day-creator-growth-plan.pdf');
    assert.equal(pdf.status(),200,'Sample plan download unavailable');
    assert.equal((await pdf.body()).subarray(0,4).toString(),'%PDF','Sample plan must be a PDF');
-   for(const [path,magic] of [['/downloads/scru-face-jean-sample-press-kit.pdf','%PDF'],['/downloads/from-the-village-design-prompts.txt','FROM THE VILLAGE'],['/downloads/from-the-village-sales-targets.csv','Scenario (illustrative']]){
+   assert.equal(((await pdf.body()).toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length,13,'Operating plan must include both new handoff pages');
+
+   for(const [path,magic] of [['/downloads/scru-face-jean-sample-press-kit.pdf','%PDF'],['/downloads/from-the-village-design-prompts.txt','FROM THE VILLAGE'],['/downloads/from-the-village-sales-targets.csv','Scenario (illustrative'],['/downloads/from-the-village-design-evolution-prompt.txt','FROM THE VILLAGE / DESIGN EVOLUTION']]){
      assert.ok(await page.locator('a[download][href="'+path+'"]').first().isVisible(),path);
      const asset=await page.request.get(origin+path);
      assert.equal(asset.status(),200,path);
      assert.ok((await asset.body()).toString().startsWith(path.endsWith('.csv')?'"'+magic:magic),path);
    }
    const proofPath='/images/from-the-village-concept-proof.jpg';
-   assert.ok(await page.locator('a[download][href="'+proofPath+'"]').isVisible());
+   assert.ok(await page.locator('section[aria-labelledby=compare-designs] a[download][href="'+proofPath+'"]').isVisible());
+   assert.ok(await page.locator('section[aria-labelledby=sample-download] a[download][href="'+proofPath+'"]').isVisible());
    const proof=await page.request.get(origin+proofPath); assert.equal(proof.status(),200);
    assert.equal((await proof.body()).subarray(0,2).toString('hex'),'ffd8');
+   const evolution='/images/from-the-village-design-evolution.jpg';
+   assert.ok(await page.locator('a[download][href="'+evolution+'"]').first().isVisible());
+   const newProof=await page.request.get(origin+evolution);assert.equal(newProof.status(),200);
+   assert.equal((await newProof.body()).subarray(0,2).toString('hex'),'ffd8');
+   assert.equal(await page.locator('#design-evolution').count(),1);
+   assert.equal(await page.locator('#compare-designs').count(),1,'comparison leads the article');
+   assert.equal(await page.locator('section[aria-labelledby=compare-designs] figure img').count(),2);
+   assert.ok(await page.evaluate(()=>document.querySelector('#compare-designs').getBoundingClientRect().top < document.querySelector('#the-creator').getBoundingClientRect().top),'Visual comparison must precede analysis');
+
+
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
+
+   await visit('/field-notes/one-billion-mission/');
+   assert.equal(await page.locator('#reactor-service-fees').count(),1);
+   assert.ok(await page.locator('a[href="/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"]').isVisible());
+   await visit('/field-notes/reaction-economy/');
+   assert.equal(await page.locator('#reactor-dossiers').count(),1);
+   await visit('/field-notes/hip-hop-lives-beyond-the-feed/');
+   assert.equal(await page.locator('#speaker-opportunities').count(),1);
+   for(const path of ['/field-notes/reaction-economy/','/field-notes/the-gift-that-keeps-playing/','/field-notes/hip-hop-lives-beyond-the-feed/','/field-notes/one-billion-mission/']){
+     await visit(path);
+     assert.equal(await page.locator('article > .reaction-series').count(),1,path);
+     assert.equal(await page.locator('article > .reaction-series li').count(),6,path);
+     assert.equal(await page.locator('article > .reaction-series a[aria-current=page]').count(),1,path);
+     assert.ok(await page.evaluate(()=>document.querySelector('article > .reaction-series')===document.querySelector('article').lastElementChild),path+' series links must appear at article end');
+   }
 
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));

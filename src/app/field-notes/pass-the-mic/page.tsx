@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -58,7 +59,8 @@ export default function PassTheMic() {
         <p>Count how many opt-in learners finish a sample, how many people are paid for separately agreed work, and whether a buyer books a second job. Record time and costs alongside income. If no buyer funds the first job, leave the exercise open and report that the paid step is still unproven. Likes and views do not count as income.</p>
         <p><small>Creative direction: Dominique Devereaux / Loptr Lab. The temporary music and motion graphics were made with OpenAI assistant support, not Suno. No artist or label participation or endorsement is claimed.</small></p>
       </article>
-      <SiteDirectoryFooter tagline="START WHERE YOU ARE · PLAY IT FORWARD" />
+      <RelatedFieldNotes current="pass-the-mic"/>
+    <SiteDirectoryFooter tagline="START WHERE YOU ARE · PLAY IT FORWARD" />
     </main>
   );
 }

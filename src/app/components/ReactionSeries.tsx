@@ -6,6 +6,7 @@ const readingOrder = [
   { title: "After The YouTube Effect", href: "/field-notes/reaction-economy/#after-the-youtube-effect", note: "03 · Real audience evidence", article:"" },
   { title: "The Gift That Keeps Playing", href: "/field-notes/the-gift-that-keeps-playing/", note: "04 · From Wembley to Brighton", article:"the-gift-that-keeps-playing" },
   { title: "Hip Hop Lives Beyond the Feed", href: "/field-notes/hip-hop-lives-beyond-the-feed/", note: "05 · A 90-day Blacksky pilot", article:"hip-hop-lives-beyond-the-feed" },
+  { title: "A Number I Lost, A Mission I Found", href: "/field-notes/one-billion-mission/#reactor-service-fees", note: "06 · The creator service model", article:"one-billion-mission" },
 ];
 
 export default function ReactionSeries({current}: {current?: string}) {

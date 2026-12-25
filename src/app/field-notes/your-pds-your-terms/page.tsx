@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 /* eslint react/no-unescaped-entities: off */
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
@@ -86,6 +87,7 @@ export default function Page() {
         <p>This is an independent research and implementation project. No hosting company or software vendor paid for, reviewed, approved or sponsored this entry. Our provider comparisons and deployment notes are subject to change as we test the process.</p>
       </aside>
     </article>
+    <RelatedFieldNotes current="your-pds-your-terms"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

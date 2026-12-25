@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -43,6 +44,7 @@ export default function Page() {
       <p><Link href="/field-notes/who-pays-when-the-software-fails/">Field Notes 021: Who Pays When the Software Fails?</Link> · <Link href="/field-notes/when-the-audience-becomes-the-infrastructure/">Field Notes 022: When the Audience Becomes the Infrastructure</Link> · <Link href="/tour-resilience/#audience-voice">Plan B: audience advocacy</Link></p>
       <p><em>Independent audience advocacy. No affiliation, endorsement, artist commitment or finding of legal wrongdoing is implied.</em></p>
     </article>
+    <RelatedFieldNotes current="who-speaks-for-the-audience"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

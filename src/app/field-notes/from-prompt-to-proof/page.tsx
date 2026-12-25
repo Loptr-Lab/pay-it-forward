@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -84,6 +85,7 @@ export default function Page() {
       <p>The ad listing documents its visible headline and attribution. Creator’s Toolbox is a directory listing. The OiiOii blog is first-party product guidance. Repurpose.io’s claims above come from its own product page. None of these sources independently establish output quality, ongoing free access, commercial-use permissions, or suitability for our workflow. Those remain questions for a small, reviewed test. The ad appeared during a video according to my viewing experience; that exact placement could not be recovered later.</p>
       <p className="editorial-muted">Independent field note. No endorsement, partnership, or affiliation with OiiOii, HOGI. AI HK LIMITED, Sinointeractive Digital Marketing Co., Ltd., Repurpose.io, or the creators whose work may be shared through Play It Forward is implied. This article is not mental-health care or a substitute for qualified human support.</p>
     </article>
+    <RelatedFieldNotes current="from-prompt-to-proof"/>
     <SiteDirectoryFooter tagline="INDEPENDENT · FAN-LED · ACCESSIBLE · FIELD NOTES"/>
   </main>;
 }

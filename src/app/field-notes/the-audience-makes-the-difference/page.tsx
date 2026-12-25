@@ -1,3 +1,4 @@
+import RelatedFieldNotes from "../../components/RelatedFieldNotes";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -58,4 +59,5 @@ export default function AudienceMakesDifference(){return <main className="field-
 <aside className="editorial-callout editorial-callout-spaced"><strong>ONE BILLION PEOPLE GETTING PAID TO PLAY</strong><p>Our accessibility-first interpretation of <Link href="/field-notes/one-billion-mission/">The Futur’s mission</Link>: share what you know to help others grow, ask for one focused action and measure the response, be honorable. A person who simply enjoys the music is already a full member of the community.</p></aside>
 <p className="editorial-note">Editorial proposal, December 17, 2026. Rates and the calculator are illustrative, not financial results, legal advice, confirmed events or approved agreements. No artist, charity, venue or additional partner endorsement is implied. The featured charity and artist sources are independent public reporting; private analytics, final fundraising accounts and causal attribution were not obtained.</p>
 <div className="editorial-actions"><Link className="button primary" href="/every-day/#fan-opportunities">CHOOSE YOUR PATH ↗</Link><Link className="button secondary" href="/field-notes/">RETURN TO FIELD NOTES ↗</Link></div>
-</article><SiteDirectoryFooter/></main>}
+</article><RelatedFieldNotes current="the-audience-makes-the-difference"/>
+    <SiteDirectoryFooter/></main>}
