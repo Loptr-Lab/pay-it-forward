@@ -51,6 +51,7 @@ async function run(){
    const matches=page.locator('.site-search-results');
    await matches.getByRole('link',{name:'The Gift That Keeps Playing — From Wembley to Brighton'}).waitFor();
    assert.ok(await page.getByRole('status').count()>=1);
+   await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -95,6 +96,11 @@ async function run(){
 
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
 
+   await visit('/field-notes/from-character-to-commerce/');
+   for(const id of ['what-exists','rollout','game-expands-the-concept','homage-and-rights','service-origin'])assert.equal(await page.locator('#'+id).count(),1,id);
+   assert.equal(await page.locator('article figure img').count(),2);
+   assert.equal(await page.locator('.reaction-series').count(),0);
+   assert.ok(await page.locator('article a[href="/field-notes/one-billion-mission/#reactor-service-fees"]').first().isVisible());
    await visit('/field-notes/one-billion-mission/');
    assert.equal(await page.locator('#reactor-service-fees').count(),1);
    assert.ok(await page.locator('a[href="/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"]').isVisible());
