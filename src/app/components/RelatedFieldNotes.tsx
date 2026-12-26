@@ -4,7 +4,8 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
-  "a-break-not-an-exit":["when-the-artist-opens-the-door","who-speaks-for-the-audience","when-the-audience-becomes-the-infrastructure"],
+  "access-across-borders":["a-break-not-an-exit","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
+  "a-break-not-an-exit":["access-across-borders","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
   "after-the-momentum":["touring-gap","catalog-is-not-dead","the-art-of-staying-independent"],
   "atproto-music-discovery":["your-pds-your-terms","fan-relationship","hip-hop-lives-beyond-the-feed"],
   "build-the-experience-before-you-market":["from-prompt-to-proof","from-plan-b-to-plan-a","the-audience-makes-the-difference"],
