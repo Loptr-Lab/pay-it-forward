@@ -56,6 +56,7 @@ async function run(){
    await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
    await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
    await input.fill('creative judgment'); await matches.getByRole('link',{name:'Taste Is Knowing When to Stop',exact:true}).waitFor();
+   await input.fill('Mayhem On Air action plan'); await matches.getByRole('link',{name:"Mayhem On Air: Where’s the Action Plan?",exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -174,6 +175,19 @@ async function run(){
      assert.ok(await opener.isVisible());
    }
    assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 043 onward reading at end');
+   await visit('/field-notes/mayhem-on-air-action-plan/');
+   const mayhemArtwork=page.locator('header figure img[src="/images/mayhem-on-air-action-plan.webp"]');
+   assert.equal(await mayhemArtwork.count(),1,'one original Mayhem concept');
+   assert.ok(await mayhemArtwork.isVisible());
+   assert.ok((await mayhemArtwork.getAttribute('alt')).includes('Where’s the action plan?'));
+   await mayhemArtwork.scrollIntoViewIfNeeded();
+   await mayhemArtwork.evaluate(img=>img.decode());
+   assert.ok(await page.getByRole('link',{name:'EXPLORE 15 FOR 5 ↗'}).isVisible());
+   assert.ok(await page.getByRole('link',{name:'OPEN THE COMMUNITY HOST KIT ↗'}).isVisible());
+   assert.equal(await page.locator('a[href="/#15-for-5"]').count()>0,true);
+   assert.equal(await page.locator('a[href="https://duet.loptrlab.com/break/community-host-kit.html"]').count(),1);
+   assert.ok(await page.getByText('Captain Clout is a fictional caricature',{exact:false}).isVisible());
+   assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 044 onward reading at end');
    await visit('/field-notes/who-gets-to-steer/');
    for(const id of ['what-works','why-fate','bridge-systems','historical-references','accessibility','rights-and-commercial']) assert.equal(await page.locator('#'+id).count(),1,id);
    const bridgeImage=page.locator('article figure img[src="https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp"]');

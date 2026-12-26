@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "mayhem-on-air-action-plan":["nice-jacket-wheres-my-check","pass-the-mic","taste-is-knowing-when-to-stop"],
   "taste-is-knowing-when-to-stop":["from-prompt-to-proof","who-defines-victory","from-ghostwriter-to-shared-stage"],
   "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
   "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","the-science-of-wonder"],
@@ -25,7 +26,7 @@ const routes: Record<string,string[]> = {
   "keeping-a-promise":["from-ghostwriter-to-shared-stage","label-services-and-creative-freedom","who-defines-victory"],
   "label-services-and-creative-freedom":["the-art-of-staying-independent","one-billion-mission","war-of-art"],
   "map-of-gossip":["reaction-economy","the-flip-side-of-mtv","the-signal-trail"],
-  "nice-jacket-wheres-my-check":["from-character-to-commerce","one-billion-mission","hip-hop-lives-beyond-the-feed"],
+  "nice-jacket-wheres-my-check":["from-character-to-commerce","one-billion-mission","mayhem-on-air-action-plan"],
   "pass-the-mic":["from-the-floppy-disk-to-the-feed","one-billion-mission","from-prompt-to-proof"],
   "the-art-of-staying-independent":["label-services-and-creative-freedom","one-billion-mission","the-gift-that-keeps-playing"],
   "the-audience-makes-the-difference":["there-can-be-more-than-one","a-break-not-an-exit","what-we-do-with-influence"],
