@@ -4,7 +4,8 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
-  "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","from-prompt-to-proof"],
+  "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
+  "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","the-science-of-wonder"],
   "what-we-do-with-influence":["one-billion-mission","the-audience-makes-the-difference","when-the-artist-opens-the-door"],
   "access-across-borders":["a-break-not-an-exit","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
   "a-break-not-an-exit":["access-across-borders","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
