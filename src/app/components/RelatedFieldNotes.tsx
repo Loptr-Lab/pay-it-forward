@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","from-prompt-to-proof"],
   "what-we-do-with-influence":["one-billion-mission","the-audience-makes-the-difference","when-the-artist-opens-the-door"],
   "access-across-borders":["a-break-not-an-exit","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
   "a-break-not-an-exit":["access-across-borders","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
@@ -36,7 +37,7 @@ const routes: Record<string,string[]> = {
   "when-the-artist-opens-the-door":["a-break-not-an-exit","who-pays-when-the-software-fails","who-speaks-for-the-audience"],
   "when-the-audience-becomes-the-infrastructure":["from-plan-b-to-plan-a","who-speaks-for-the-audience","from-ghostwriter-to-shared-stage"],
   "when-the-pass-is-the-clue":["fan-participation","day-date-vinyl","the-signal-trail"],
-  "who-defines-victory":["keeping-a-promise","from-prompt-to-proof","war-of-art"],
+  "who-defines-victory":["who-gets-to-steer","keeping-a-promise","from-prompt-to-proof"],
   "who-pays-when-the-software-fails":["who-speaks-for-the-audience","when-the-artist-opens-the-door","when-the-audience-becomes-the-infrastructure"],
   "who-speaks-for-the-audience":["who-pays-when-the-software-fails","when-the-audience-becomes-the-infrastructure","a-break-not-an-exit"],
   "your-pds-your-terms":["atproto-music-discovery","fan-relationship","the-gift-that-keeps-playing"],
