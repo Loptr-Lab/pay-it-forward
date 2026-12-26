@@ -89,6 +89,10 @@ for (const route of ["/", flipPath]) {
 for (const route of ["/", "/culture/", "/field-notes/"]) assert(htmlByRoute.get(route).includes(flipPath), "Field note not discoverable from " + route);
 assert(!/<iframe\b/i.test(flip), "Archive exploration must not silently load third-party embeds");
 const feed = read("out/field-notes/feed.xml");
+const mayhemPath = "/field-notes/mayhem-on-air-action-plan/";
+assert(htmlByRoute.has(mayhemPath), "Mayhem satire field note missing");
+assert(htmlByRoute.get("/field-notes/").includes(mayhemPath), "Mayhem satire field note missing from index");
+assert(feed.includes('<guid isPermaLink="true">' + base + mayhemPath + '</guid>'), "Mayhem current-domain RSS GUID missing");
 const fatePath = "/field-notes/who-gets-to-steer/";
 assert(htmlByRoute.has(fatePath), "Open rules field note missing");
 assert(htmlByRoute.get("/field-notes/").includes(fatePath), "Open rules field note missing from index");
