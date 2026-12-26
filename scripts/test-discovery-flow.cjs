@@ -52,6 +52,7 @@ async function run(){
    await matches.getByRole('link',{name:'The Gift That Keeps Playing — From Wembley to Brighton'}).waitFor();
    assert.ok(await page.getByRole('status').count()>=1);
    await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();
+   await input.fill('Croatia Ninth Key'); await matches.getByRole('link',{name:'Access Across Borders: Croatia to Ninth Key',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -126,6 +127,19 @@ async function run(){
    await visit('/adventure/');
    assert.ok(await page.evaluate(()=>document.querySelector('#make-an-adventure').getBoundingClientRect().top < document.querySelector('#existing-adventures').getBoundingClientRect().top && document.querySelector('#existing-adventures').getBoundingClientRect().top < document.querySelector('#find-leah').getBoundingClientRect().top));
    assert.ok(await page.locator('#make-an-adventure input').count()>0);
+   await page.getByRole('link',{name:'Croatia to Ninth Key · international access guide'}).click();
+   await page.waitForURL('**/field-notes/access-across-borders/');
+   assert.ok(await page.locator('#ninth-key').isVisible());
+   await page.getByRole('link',{name:'BUILD YOUR TRAVEL PLAN'}).click();
+   await page.waitForURL(url=>url.pathname==='/adventure/'&&url.searchParams.get('template')==='international-concert'&&url.searchParams.get('artist')==='Ninth Key'&&url.hash==='#make-an-adventure');
+   if(zoom!==100)await page.addStyleTag({content:`html{font-size:${zoom}% !important}`});
+   const prompt=page.getByRole('textbox',{name:'Generated adventure prompt'});
+   await page.waitForFunction(()=>document.querySelector('textarea[aria-label="Generated adventure prompt"]').value.includes('International travel checklist'));
+   assert.ok((await prompt.inputValue()).includes('Ninth Key'));
+   assert.ok((await prompt.inputValue()).includes('Zagreb, Croatia to Brooklyn, NY'));
+   assert.ok((await prompt.inputValue()).includes('confirmed / needs verification / Plan B'));
+   assert.ok(await page.getByRole('link',{name:'Read the Croatia to Ninth Key example'}).isVisible());
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
    console.log(`Navigation, search, series and builder passed ${width}px/${zoom}% (${routes.length} main-navigation checks)`);
    checks+=routes.length;
    await page.close();
