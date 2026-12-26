@@ -78,6 +78,12 @@ export default function Page() {
         <p><Link href="/field-notes/hip-hop-lives-beyond-the-feed/#sample-download">Download the independent Scru case sample, EPK and scenario data</Link> · <Link href="/field-notes/reaction-economy/#reactor-dossiers">Explore the January reactor dossier series</Link>.</p>
       </section>
 
+      <section className="editorial-card editorial-card-spaced" aria-labelledby="community-impact-case">
+        <p className="eyebrow">COMMUNITY IMPACT · INDEPENDENT CASE STUDY</p>
+        <h2 id="community-impact-case">What we do with influence</h2>
+        <p>Colin Kaepernick and Know Your Rights Camp show how cultural visibility can become practical education, community support and creative agency. This is a separate community-impact example, not part of the Reactor Economy series or a Loptr Lab partnership. <Link href="/field-notes/what-we-do-with-influence/">Read the Atlanta recollection and community-impact case study.</Link></p>
+      </section>
+
       <h2>And the number?</h2>
       <p>Maybe the email will turn up. Maybe someone at The Futur can find the record. I would love to recover the number—not as a credential, but as a breadcrumb connecting an old commitment to the work happening now.</p>
       <p>In the meantime, the mission is no longer just something I signed up to hear about. It has become a design constraint for what we're building: creative independence should be practical, accessible, and supported by infrastructure that respects the person doing the work.</p>
