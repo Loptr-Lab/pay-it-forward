@@ -127,6 +127,15 @@ async function run(){
    assert.ok((await page.locator('article figure img').getAttribute('alt')).length>20);
    assert.equal(await page.locator('article a[href="https://bsky.app/profile/ibloud.xyz/post/3mukcyprxec2k"]').count(),1);
    assert.equal(await page.locator('.reaction-series').count(),0);
+   await visit('/field-notes/the-science-of-wonder/');
+   for(const id of ['music-to-science','women-in-science','symbol-and-evidence','play-the-question','connect-the-evidence','evergreen-creative-work','startalk-question']) assert.equal(await page.locator('#'+id).count(),1,id);
+   const specimen=page.locator('article figure img[src*="Adenium_obesum_-_Marie_Selby_Botanical_Gardens"]');
+   assert.equal(await specimen.count(),1,'CC0 botanical specimen used once');
+   assert.ok((await specimen.getAttribute('alt')).length>20);
+   assert.ok(await page.getByRole('link',{name:'TRY THE FREE 15-MINUTE CHALLENGE'}).isVisible());
+   assert.equal(await page.locator('article > #related-field-notes').count(),1);
+   assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 042 onward reading at end');
+   assert.equal(await page.locator('.reaction-series').count(),0);
    await visit('/field-notes/who-gets-to-steer/');
    for(const id of ['what-works','why-fate','bridge-systems','historical-references','accessibility','rights-and-commercial']) assert.equal(await page.locator('#'+id).count(),1,id);
    const bridgeImage=page.locator('article figure img[src="https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp"]');
