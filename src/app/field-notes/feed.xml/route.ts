@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"Taste Is Knowing When to Stop","path":"/field-notes/taste-is-knowing-when-to-stop/","description":"Ben Affleck’s AI filmmaking discussion, Dogma, Prince, music-led references and a human-led workflow for creative judgment, consent and attribution.","pubDate":"Sat, 26 Dec 2026 20:16:00 GMT","currentGuid":true},
 {"title":"The Science of Wonder: When the Scully Effect Meets YouTube","path":"/field-notes/the-science-of-wonder/","description":"From music-led stories and the desert rose to women in science, evidence-based learning, creative ownership and a proposed playable science challenge.","pubDate":"Sat, 26 Dec 2026 15:19:00 GMT","currentGuid":true},
 {"title":"Who Gets to Steer? Choosing an Open Rules Foundation","path":"/field-notes/who-gets-to-steer/","description":"Why Loptr Lab is evaluating Fate Condensed, preserving Ink branches, and testing the airship bridge as a story about survival, freedom and accessible participation.","pubDate":"Sat, 26 Dec 2026 14:15:00 GMT","currentGuid":true},
 {"title":"What We Do With Influence: Colin Kaepernick and Know Your Rights Camp","path":"/field-notes/what-we-do-with-influence/","description":"An Atlanta memory, Know Your Rights Camp, youth education and creative agency: turning cultural influence into community infrastructure.","pubDate":"Sat, 26 Dec 2026 09:45:00 GMT","currentGuid":true},

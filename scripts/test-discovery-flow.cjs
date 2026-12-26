@@ -55,6 +55,7 @@ async function run(){
    await input.fill('Croatia Ninth Key'); await matches.getByRole('link',{name:'Access Across Borders: Croatia to Ninth Key',exact:true}).waitFor();
    await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
    await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
+   await input.fill('creative judgment'); await matches.getByRole('link',{name:'Taste Is Knowing When to Stop',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -150,6 +151,29 @@ async function run(){
    assert.equal(await page.locator('article > #related-field-notes').count(),1);
    assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 042 onward reading at end');
    assert.equal(await page.locator('.reaction-series').count(),0);
+   await visit('/field-notes/taste-is-knowing-when-to-stop/');
+   const phuck=page.locator('header figure img[src="/images/phuck-buddy-christ-homage.webp"]');
+   assert.equal(await phuck.count(),1,'one original Phuck concept');
+   assert.ok(await phuck.isVisible());
+   assert.ok((await phuck.getAttribute('alt')).length>20);
+   await phuck.scrollIntoViewIfNeeded();
+   await phuck.evaluate(img=>img.decode());
+   assert.ok(await page.locator('a[href="https://jayandsilentbob.com/collections/buddy-christ"]').isVisible());
+   assert.ok(await page.locator('a[href="https://www.youtube.com/shorts/kPShlCGysM4"]').isVisible());
+   for(const [id,title,src] of [['affleck-interview','Ben Affleck on How AI Will Change Movies','https://www.youtube-nocookie.com/embed/ILLlsADWyK0?start=1955'],['smith-prince-interview','In Memory of Prince with Kevin Smith','https://www.youtube-nocookie.com/embed/kW5oQigsZbw']]){
+     const figure=page.locator('#'+id);
+     const opener=figure.getByRole('button',{name:'Load '+title,exact:true});
+     assert.ok(await opener.isVisible());
+     assert.equal(await figure.locator('iframe').count(),0);
+     await opener.focus(); await opener.press('Enter');
+     assert.equal(await figure.locator('iframe').getAttribute('src'),src);
+     assert.equal(await figure.locator('iframe').getAttribute('title'),title);
+     assert.ok(!(await figure.locator('iframe').getAttribute('allow')).includes('autoplay'));
+     await figure.getByRole('button',{name:'Close external video'}).click();
+     assert.equal(await figure.locator('iframe').count(),0);
+     assert.ok(await opener.isVisible());
+   }
+   assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 043 onward reading at end');
    await visit('/field-notes/who-gets-to-steer/');
    for(const id of ['what-works','why-fate','bridge-systems','historical-references','accessibility','rights-and-commercial']) assert.equal(await page.locator('#'+id).count(),1,id);
    const bridgeImage=page.locator('article figure img[src="https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp"]');
