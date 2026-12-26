@@ -5,6 +5,7 @@ const base = SITE_ORIGIN;
 // /tour-side-quests/ is intentionally omitted: its existing canonical points to /route/.
 export default function sitemap(): MetadataRoute.Sitemap {
  return [
+ {url:base+"/field-notes/what-we-do-with-influence/",lastModified:new Date("2026-12-26"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/access-across-borders/",lastModified:new Date("2026-12-26"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/from-character-to-commerce/",lastModified:new Date("2026-12-25"),changeFrequency:"monthly",priority:.7},
  {url:base+"/field-notes/hip-hop-lives-beyond-the-feed/",lastModified:new Date("2026-12-25"),changeFrequency:"monthly",priority:.7},

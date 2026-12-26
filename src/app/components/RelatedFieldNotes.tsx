@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "what-we-do-with-influence":["one-billion-mission","the-audience-makes-the-difference","when-the-artist-opens-the-door"],
   "access-across-borders":["a-break-not-an-exit","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
   "a-break-not-an-exit":["access-across-borders","when-the-artist-opens-the-door","who-speaks-for-the-audience"],
   "after-the-momentum":["touring-gap","catalog-is-not-dead","the-art-of-staying-independent"],
@@ -24,7 +25,7 @@ const routes: Record<string,string[]> = {
   "nice-jacket-wheres-my-check":["from-character-to-commerce","one-billion-mission","hip-hop-lives-beyond-the-feed"],
   "pass-the-mic":["from-the-floppy-disk-to-the-feed","one-billion-mission","from-prompt-to-proof"],
   "the-art-of-staying-independent":["label-services-and-creative-freedom","one-billion-mission","the-gift-that-keeps-playing"],
-  "the-audience-makes-the-difference":["there-can-be-more-than-one","a-break-not-an-exit","the-gift-that-keeps-playing"],
+  "the-audience-makes-the-difference":["there-can-be-more-than-one","a-break-not-an-exit","what-we-do-with-influence"],
   "the-flip-side-of-mtv":["from-the-floppy-disk-to-the-feed","map-of-gossip","atproto-music-discovery"],
   "the-nostalgia-cycle":["catalog-is-not-dead","the-signal-trail","day-date-vinyl"],
   "the-price-of-color":["nice-jacket-wheres-my-check","the-signal-trail","build-the-experience-before-you-market"],

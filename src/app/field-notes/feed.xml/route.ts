@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"What We Do With Influence: Colin Kaepernick and Know Your Rights Camp","path":"/field-notes/what-we-do-with-influence/","description":"An Atlanta memory, Know Your Rights Camp, youth education and creative agency: turning cultural influence into community infrastructure.","pubDate":"Sat, 26 Dec 2026 09:45:00 GMT","currentGuid":true},
 {"title":"Access Across Borders: Croatia to Ninth Key","path":"/field-notes/access-across-borders/","description":"Accessible international concert travel with verified artist, venue, airport and passenger-rights resources, a transparent budget and a safe return.","pubDate":"Sat, 26 Dec 2026 08:00:00 GMT","currentGuid":true},
 {"title":"From Character to Commerce: The Dallas XY Experiment","path":"/field-notes/from-character-to-commerce/","description":"An independent AI-performer study develops from music and merchandise to playable stories, rights-aware design and a repeatable creator service.","pubDate":"Fri, 25 Dec 2026 23:14:00 GMT","currentGuid":true},
 {"title":"Hip Hop Lives Beyond the Feed — A 90-Day Blacksky Pilot","path":"/field-notes/hip-hop-lives-beyond-the-feed/","description":"A source-linked, independent creator-growth proposal: a Blacksky rollout, peer benchmark and measurable outcome.","pubDate":"Fri, 25 Dec 2026 21:20:00 GMT","currentGuid":true},

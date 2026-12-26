@@ -53,6 +53,7 @@ async function run(){
    assert.ok(await page.getByRole('status').count()>=1);
    await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();
    await input.fill('Croatia Ninth Key'); await matches.getByRole('link',{name:'Access Across Borders: Croatia to Ninth Key',exact:true}).waitFor();
+   await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -109,7 +110,14 @@ async function run(){
    assert.ok(await page.getByRole('link',{name:'PLAY THE FREE SEWERS & SHADOWS DEMO'}).isVisible());
    assert.equal(await page.locator('.reaction-series').count(),0);
    assert.ok(await page.locator('article a[href="/field-notes/one-billion-mission/#reactor-service-fees"]').first().isVisible());
+   await visit('/field-notes/what-we-do-with-influence/');
+   assert.equal(await page.locator('article figure img').count(),1);
+   assert.ok((await page.locator('article figure img').getAttribute('alt')).length>20);
+   assert.equal(await page.locator('article a[href="https://bsky.app/profile/ibloud.xyz/post/3mukcyprxec2k"]').count(),1);
+   assert.equal(await page.locator('.reaction-series').count(),0);
    await visit('/field-notes/one-billion-mission/');
+   assert.ok(await page.locator('#community-impact-case').isVisible());
+   assert.ok(await page.locator('#community-impact-case ~ *').count()>0);
    assert.equal(await page.locator('#reactor-service-fees').count(),1);
    assert.ok(await page.locator('a[href="/field-notes/hip-hop-lives-beyond-the-feed/#sample-download"]').isVisible());
    await visit('/field-notes/reaction-economy/');
