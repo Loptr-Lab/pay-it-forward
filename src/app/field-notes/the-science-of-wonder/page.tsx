@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import RelatedFieldNotes from "../../components/RelatedFieldNotes";
+import ScullyEffectVideo from "../../components/ScullyEffectVideo";
 import SiteDirectoryFooter from "../../components/SiteDirectoryFooter";
 
 const title = "The Science of Wonder: When the Scully Effect Meets YouTube";
@@ -49,6 +50,7 @@ export default function Page() {
       <p>A later <a href="https://bsky.app/profile/ibloud.xyz/post/3mmyif5bvf22m">May 29 reflection</a> considers dreams, ancestral intuition and spiritual symbolism. We preserve those personal and cultural meanings without treating intuition, an aura, or a dream as evidence for a physical mechanism.</p>
 
       <h2 id="women-in-science">The Scully Effect asks who gets to be a scientist</h2>
+      <ScullyEffectVideo />
       <p>Dana Scully of <em>The X-Files</em> is a familiar example of a fictional woman who investigates extraordinary claims by demanding evidence. The <a href="https://geenadavisinstitute.org/wp-content/uploads/2024/01/x-files-scully-effect-report-geena-davis-institute.pdf">Geena Davis Institute’s 2018 Scully Effect study</a> used a weighted, opt-in US survey of 2,021 women age 25 and older. Of respondents familiar with Scully, 63% credited her with greater confidence in succeeding in a male-dominated profession. Among medium/heavy viewers, 24% reported having worked in STEM compared with 16% of non/light viewers. These are self-reports and associations, not proof that watching the show caused a career decision.</p>
       <div className="editorial-grid editorial-grid-cards">
         <section className="editorial-card"><h3>Representation</h3><p>Brewer and Ley’s <a href="https://udspace.udel.edu/handle/19716/37393">randomized experiment with 311 university students</a> found that one of Emily Graslie’s <em>The Brain Scoop</em> YouTube videos improved perceptions of scientists and awareness of gender bias. It did not demonstrate an increase in science interest or establish a career outcome.</p></section>
