@@ -89,6 +89,10 @@ for (const route of ["/", flipPath]) {
 for (const route of ["/", "/culture/", "/field-notes/"]) assert(htmlByRoute.get(route).includes(flipPath), "Field note not discoverable from " + route);
 assert(!/<iframe\b/i.test(flip), "Archive exploration must not silently load third-party embeds");
 const feed = read("out/field-notes/feed.xml");
+const fatePath = "/field-notes/who-gets-to-steer/";
+assert(htmlByRoute.has(fatePath), "Open rules field note missing");
+assert(htmlByRoute.get("/field-notes/").includes(fatePath), "Open rules field note missing from index");
+assert(feed.includes("<guid isPermaLink=\"true\">" + base + fatePath + "</guid>"), "Open rules current-domain RSS GUID missing");
 assert(feed.includes(base + flipPath), "MTV field note missing from RSS");
 for (const m of feed.matchAll(/<link>([^<]+)<\/link>/g)) assert(m[1].startsWith(base + "/"), "Old RSS link: " + m[1]);
 assert(feed.includes('href="' + base + '/field-notes/feed.xml"'), "Wrong RSS self link");

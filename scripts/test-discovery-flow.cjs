@@ -54,6 +54,7 @@ async function run(){
    await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();
    await input.fill('Croatia Ninth Key'); await matches.getByRole('link',{name:'Access Across Borders: Croatia to Ninth Key',exact:true}).waitFor();
    await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
+   await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -125,6 +126,14 @@ async function run(){
 
    assert.ok((await page.locator('article figure img').getAttribute('alt')).length>20);
    assert.equal(await page.locator('article a[href="https://bsky.app/profile/ibloud.xyz/post/3mukcyprxec2k"]').count(),1);
+   assert.equal(await page.locator('.reaction-series').count(),0);
+   await visit('/field-notes/who-gets-to-steer/');
+   for(const id of ['what-works','why-fate','bridge-systems','historical-references','accessibility','rights-and-commercial']) assert.equal(await page.locator('#'+id).count(),1,id);
+   const bridgeImage=page.locator('article figure img[src="https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp"]');
+   assert.equal(await bridgeImage.count(),1,'Existing art reused once');
+   assert.ok((await bridgeImage.getAttribute('alt')).length>20);
+   assert.ok(await page.getByRole('link',{name:'TRY THE FREE BROWSER STORY'}).isVisible());
+   assert.ok(await page.locator('article a[href="https://faterpg.com/official-licensing-fate/cc"]').isVisible());
    assert.equal(await page.locator('.reaction-series').count(),0);
    await visit('/field-notes/one-billion-mission/');
    assert.ok(await page.locator('#community-impact-case').isVisible());
