@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "taste-is-knowing-when-to-stop":["from-prompt-to-proof","who-defines-victory","from-ghostwriter-to-shared-stage"],
   "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
   "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","the-science-of-wonder"],
   "what-we-do-with-influence":["one-billion-mission","the-audience-makes-the-difference","when-the-artist-opens-the-door"],
@@ -19,7 +20,7 @@ const routes: Record<string,string[]> = {
   "from-ghostwriter-to-shared-stage":["keeping-a-promise","pass-the-mic","when-the-audience-becomes-the-infrastructure"],
   "from-plan-b-to-plan-a":["touring-gap","build-the-experience-before-you-market","when-the-audience-becomes-the-infrastructure"],
   "from-character-to-commerce":["one-billion-mission","nice-jacket-wheres-my-check","build-the-experience-before-you-market"],
-  "from-prompt-to-proof":["build-the-experience-before-you-market","pass-the-mic","one-billion-mission"],
+  "from-prompt-to-proof":["taste-is-knowing-when-to-stop","pass-the-mic","one-billion-mission"],
   "from-the-floppy-disk-to-the-feed":["the-flip-side-of-mtv","catalog-is-not-dead","hip-hop-lives-beyond-the-feed"],
   "keeping-a-promise":["from-ghostwriter-to-shared-stage","label-services-and-creative-freedom","who-defines-victory"],
   "label-services-and-creative-freedom":["the-art-of-staying-independent","one-billion-mission","war-of-art"],
