@@ -23,7 +23,7 @@ export default function Page() {
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]} />
       <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 040 · COMMUNITY IMPACT · <time dateTime="2026-12-26">DECEMBER 26, 2026</time></p>
-      <header className="editorial-spotlight">
+      <header className="editorial-spotlight editorial-portrait-spotlight">
         <div>
           <h1 className="editorial-title-wide">WHAT WE DO<br/><em>WITH INFLUENCE.</em></h1>
           <p className="editorial-lede-fluid">Colin Kaepernick and Know Your Rights Camp demonstrate what can happen when cultural influence is put to work for communities, rather than used only to grow an audience.</p>
@@ -31,7 +31,7 @@ export default function Page() {
           <a className="button primary" href="https://www.knowyourrightscamp.org/">EXPLORE KNOW YOUR RIGHTS CAMP</a>
         </div>
         <figure className="editorial-spot-art">
-          <Image src={photo} alt="A warm embrace at an Atlanta café, as documented in Dominique’s original post." width={3000} height={4000} unoptimized />
+          <Image src={photo} alt="Two people stand side by side, smiling at each other inside an Atlanta café." width={3000} height={4000} unoptimized />
           <figcaption className="editorial-note">Atlanta, March 31, 2019. <a href={post}>Original photo post and all three images</a>, shared by I. B. Loud IVXX on September 2, 2026. Source-hosted, unaltered editorial reference; no endorsement or affiliation implied.</figcaption>
         </figure>
       </header>

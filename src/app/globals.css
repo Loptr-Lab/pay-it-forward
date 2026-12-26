@@ -750,6 +750,21 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 .editorial-spotlight > * { min-width:0; }
 .editorial-spot-art { margin:0; width:min(100%,17rem); justify-self:end; text-align:right; }
 .editorial-spot-art img { display:block; width:100%; height:auto; }
+/* Portrait-led feature: keep the photo beside the introduction at tablet
+   widths; wrap naturally when enlarged text or a narrow screen needs room. */
+.editorial-portrait-spotlight {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+}
+.editorial-portrait-spotlight > div { flex:999 1 20rem; min-width:0; }
+.editorial-portrait-spotlight > .editorial-spot-art {
+  flex:1 1 14rem;
+  max-width:min(100%,17rem);
+  text-align:left;
+}
+
 .editorial-media-figure { margin:0; min-width:0; }
 .editorial-media-figure > img { display:block; width:100%; max-width:100%; height:auto; }
 .editorial-media-figure .editorial-note { line-height:var(--reading-leading); margin:.65rem 0 0; }

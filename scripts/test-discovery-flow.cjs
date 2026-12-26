@@ -112,6 +112,17 @@ async function run(){
    assert.ok(await page.locator('article a[href="/field-notes/one-billion-mission/#reactor-service-fees"]').first().isVisible());
    await visit('/field-notes/what-we-do-with-influence/');
    assert.equal(await page.locator('article figure img').count(),1);
+   const portrait=await page.locator('.editorial-portrait-spotlight').evaluate(el=>{
+     const text=el.querySelector(':scope > div').getBoundingClientRect();
+     const photo=el.querySelector(':scope > figure').getBoundingClientRect();
+     return {textTop:text.top,textEnd:text.right,textBottom:text.bottom,photoTop:photo.top,photoLeft:photo.left};
+   });
+   if(zoom===100&&width>=768){
+     assert.ok(Math.abs(portrait.photoTop-portrait.textTop)<3 && portrait.photoLeft>=portrait.textEnd, 'Portrait must sit upper right at tablet and desktop widths');
+   }else{
+     assert.ok(portrait.photoTop>=portrait.textBottom-2,'Portrait must reflow below text at narrow/enlarged widths');
+   }
+
    assert.ok((await page.locator('article figure img').getAttribute('alt')).length>20);
    assert.equal(await page.locator('article a[href="https://bsky.app/profile/ibloud.xyz/post/3mukcyprxec2k"]').count(),1);
    assert.equal(await page.locator('.reaction-series').count(),0);
