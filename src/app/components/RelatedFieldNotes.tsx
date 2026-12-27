@@ -4,7 +4,8 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
-  "mayhem-on-air-action-plan":["nice-jacket-wheres-my-check","pass-the-mic","taste-is-knowing-when-to-stop"],
+  "no-crown-in-the-contract":["from-the-floppy-disk-to-the-feed","pass-the-mic","mayhem-on-air-action-plan"],
+  "mayhem-on-air-action-plan":["no-crown-in-the-contract","pass-the-mic","taste-is-knowing-when-to-stop"],
   "taste-is-knowing-when-to-stop":["from-prompt-to-proof","who-defines-victory","from-ghostwriter-to-shared-stage"],
   "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
   "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","the-science-of-wonder"],
