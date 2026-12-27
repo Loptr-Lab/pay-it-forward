@@ -57,6 +57,7 @@ async function run(){
    await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
    await input.fill('creative judgment'); await matches.getByRole('link',{name:'Taste Is Knowing When to Stop',exact:true}).waitFor();
    await input.fill('Mayhem On Air action plan'); await matches.getByRole('link',{name:"Mayhem On Air: Where’s the Action Plan?",exact:true}).waitFor();
+   await input.fill('No Crown in the Contract'); await matches.getByRole('link',{name:'No Crown in the Contract',exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
    await page.getByRole('button',{name:'Clear search'}).click(); assert.equal(await input.inputValue(),'');
@@ -188,6 +189,13 @@ async function run(){
    assert.equal(await page.locator('a[href="https://duet.loptrlab.com/break/community-host-kit.html"]').count(),1);
    assert.ok(await page.getByText('Captain Clout is a fictional caricature',{exact:false}).isVisible());
    assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 044 onward reading at end');
+   await visit('/field-notes/no-crown-in-the-contract/');
+   assert.equal(await page.locator('article .editorial-verse').count(),5,'sixteen original bars and hook');
+   assert.equal(await page.locator('article audio').count(),0,'draft must not present unfinished audition as public audio');
+   assert.ok(await page.getByText('sample-led audio is not yet ready for public release',{exact:false}).isVisible());
+   assert.ok(await page.locator('a[href="https://www.loc.gov/item/99391604/"]').isVisible());
+   assert.ok(await page.locator('a[href="https://github.com/sfzinstruments/virtuosity_drums"]').isVisible());
+   assert.ok(await page.evaluate(()=>document.querySelector('article > #related-field-notes')===document.querySelector('article').lastElementChild),'Field Note 045 onward reading at end');
    await visit('/field-notes/who-gets-to-steer/');
    for(const id of ['what-works','why-fate','bridge-systems','historical-references','accessibility','rights-and-commercial']) assert.equal(await page.locator('#'+id).count(),1,id);
    const bridgeImage=page.locator('article figure img[src="https://loptrlab.com/assets/50-ways/nebuchadnezzar-bridge.webp"]');
