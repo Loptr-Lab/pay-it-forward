@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "a-name-is-not-a-monopoly":["there-can-be-more-than-one","your-pds-your-terms","who-gets-to-steer"],
   "mayhem-on-air-action-plan":["nice-jacket-wheres-my-check","pass-the-mic","taste-is-knowing-when-to-stop"],
   "taste-is-knowing-when-to-stop":["from-prompt-to-proof","who-defines-victory","from-ghostwriter-to-shared-stage"],
   "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
@@ -34,7 +35,7 @@ const routes: Record<string,string[]> = {
   "the-nostalgia-cycle":["catalog-is-not-dead","the-signal-trail","day-date-vinyl"],
   "the-price-of-color":["nice-jacket-wheres-my-check","the-signal-trail","build-the-experience-before-you-market"],
   "the-signal-trail":["the-nostalgia-cycle","when-the-pass-is-the-clue","the-price-of-color"],
-  "there-can-be-more-than-one":["the-audience-makes-the-difference","war-of-art","the-art-of-staying-independent"],
+  "there-can-be-more-than-one":["a-name-is-not-a-monopoly","war-of-art","the-art-of-staying-independent"],
   "touring-gap":["after-the-momentum","from-plan-b-to-plan-a","a-break-not-an-exit"],
   "war-of-art":["one-billion-mission","label-services-and-creative-freedom","there-can-be-more-than-one"],
   "when-the-artist-opens-the-door":["a-break-not-an-exit","who-pays-when-the-software-fails","who-speaks-for-the-audience"],

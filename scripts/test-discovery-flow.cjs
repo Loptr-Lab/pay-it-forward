@@ -56,6 +56,7 @@ async function run(){
    await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
    await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
    await input.fill('creative judgment'); await matches.getByRole('link',{name:'Taste Is Knowing When to Stop',exact:true}).waitFor();
+   await input.fill('Sophia Stewart'); await matches.getByRole('link',{name:'There Can Be More Than One: A Name Is Not a Monopoly',exact:true}).waitFor();
    await input.fill('Mayhem On Air action plan'); await matches.getByRole('link',{name:"Mayhem On Air: Where’s the Action Plan?",exact:true}).waitFor();
    await input.fill('Wembley'); assert.ok(await matches.getByRole('link',{name:'Road to Wembley',exact:true}).isVisible());
    await input.fill('zzzznoresults'); assert.ok(await page.getByText('No results. Try another word, or browse the complete Field Notes collection below.').isVisible());
