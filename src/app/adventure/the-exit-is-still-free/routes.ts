@@ -1,5 +1,5 @@
 export const portals: Record<string,string> = {
- portal_derry:"https://ibloud.github.io/sewers-and-shadows-bot/#chapter",
+ portal_derry:"https://ceo.loptrlab.com/sewers-and-shadows-bot/#chapter",
  portal_yellow:"https://ibloud.github.io/inpatient-corridors-review/interactive/yellow-door/docs/#game",
  portal_ren_path:"https://ibloud.github.io/ren-rhapsody/journey.html#ren-path",
  portal_mortis:"https://www.daddyslittlemortis.com/",
