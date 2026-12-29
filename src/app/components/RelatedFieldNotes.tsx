@@ -4,8 +4,9 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "liberty-and-justice-for-all":["mayhem-on-air-action-plan","hip-hop-lives-beyond-the-feed","who-defines-victory"],
   "a-name-is-not-a-monopoly":["there-can-be-more-than-one","your-pds-your-terms","who-gets-to-steer"],
-  "mayhem-on-air-action-plan":["nice-jacket-wheres-my-check","pass-the-mic","taste-is-knowing-when-to-stop"],
+  "mayhem-on-air-action-plan":["liberty-and-justice-for-all","pass-the-mic","taste-is-knowing-when-to-stop"],
   "taste-is-knowing-when-to-stop":["from-prompt-to-proof","who-defines-victory","from-ghostwriter-to-shared-stage"],
   "the-science-of-wonder":["who-gets-to-steer","reaction-economy","atproto-music-discovery"],
   "who-gets-to-steer":["who-defines-victory","build-the-experience-before-you-market","the-science-of-wonder"],

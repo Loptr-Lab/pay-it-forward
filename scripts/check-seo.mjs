@@ -89,6 +89,11 @@ for (const route of ["/", flipPath]) {
 for (const route of ["/", "/culture/", "/field-notes/"]) assert(htmlByRoute.get(route).includes(flipPath), "Field note not discoverable from " + route);
 assert(!/<iframe\b/i.test(flip), "Archive exploration must not silently load third-party embeds");
 const feed = read("out/field-notes/feed.xml");
+const libertyPath = "/field-notes/liberty-and-justice-for-all/";
+assert(htmlByRoute.has(libertyPath), "Veterans and accessible-play editorial missing");
+assert(htmlByRoute.get("/field-notes/").includes(libertyPath), "Veterans editorial missing from Field Notes index");
+assert(htmlByRoute.get("/field-notes/mayhem-on-air-action-plan/").includes(libertyPath), "Veterans editorial missing from related reading");
+assert(feed.includes(base + libertyPath), "Veterans editorial missing from RSS");
 const namePath = "/field-notes/a-name-is-not-a-monopoly/";
 assert(htmlByRoute.has(namePath), "Name rights field note missing");
 assert(htmlByRoute.get("/field-notes/").includes(namePath), "Name rights field note missing from index");
