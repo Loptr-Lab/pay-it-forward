@@ -22,7 +22,7 @@ export default function Home() {
             <Link className="text-link" href="/adventure/#make-an-adventure">Build an adventure <span aria-hidden="true">↗</span></Link>
             <Link className="text-link" href="#tour">Discover independent artists <span aria-hidden="true">↓</span></Link>
           </div>
-          <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link></p>
+          <p className="hero-note">For fans, DIY artists, managers and promoters · <Link href="/field-notes/one-billion-mission/">Why we do this ↗</Link> · <Link href="/creator-readiness/">Creator Readiness 2027 · free gift kit ↗</Link></p>
         </div>
         <aside className="hero-sidecar" aria-label="Play It Forward trailer">
           <figure className="hero-trailer" id="trailer">

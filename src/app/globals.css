@@ -889,3 +889,27 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 .reaction-series a[aria-current="page"]::after { content:" · Current article"; font-weight:400; color:var(--text); }
 .editorial-index #all-field-notes-title { margin-top:2rem; }
 .editorial-index .editorial-grid .button { overflow-wrap:anywhere; white-space:normal; text-align:start; }
+
+/* Creator Readiness: live-text process diagram, no separate stylesheet. */
+.creator-readiness .creator-gift-path {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .75rem;
+}
+.creator-readiness .creator-gift-path li {
+  margin: 0;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.creator-readiness .creator-gift-path strong,
+.creator-readiness .creator-gift-path span { display: block; }
+.creator-readiness .creator-gift-path strong { margin-bottom: .35rem; }
+.creator-readiness .button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.creator-readiness .route-cards > * { min-width: 0; overflow-wrap: anywhere; }
+
+.creator-readiness .route-cards.route-cards-balanced { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
