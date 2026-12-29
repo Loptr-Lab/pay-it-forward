@@ -47,7 +47,7 @@ export const posts=[
 
 // Existing public routes and important entry points; field-note entries above supply their own titles and tags.
 export const siteDestinations = [
-  {title:"Creator Readiness 2027",href:"/creator-readiness/",tag:"Gift-first · creative services",desc:"Free editable introduction kit, manual or AI-assisted workflows, recipient choice and optional scoped implementation."},
+  {title:"Creator Readiness 2027",href:"/creator-readiness/",tag:"Gift-first · creative services",desc:"Free editable introduction kit, recipient choice, optional 14-minute self-serve Spark and separately scoped implementation."},
   {title:"Play It Forward",href:"/",tag:"Home · music-led fan adventure",desc:"Explore independent music, stories, creators and community."},
   {title:"15 for 5 · Welcome to the Revolution",href:"/#15-for-5",tag:"2027 campaign",desc:"Fifteen seconds to choose and five minutes to take action."},
   {title:"Artist journeys",href:"/#tour",tag:"Music · artist discovery",desc:"Explore nine artists, their music, official sources and adventures."},
