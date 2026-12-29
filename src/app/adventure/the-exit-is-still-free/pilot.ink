@@ -89,7 +89,7 @@ A yellow rectangle interrupts the wall. Music drifts through one opening; in ano
 * [Open Ren’s listening windows.] -> listening_windows
 * [Follow Ren’s separate musical perspective.] -> ren_crutch
 * [Play the original Yellow Door.] -> portal_yellow
-* [Enter A Night in Derry.] -> portal_derry
+* [Open the unofficial Derry demo.] -> portal_derry
 * [Follow the music to Sick Sick Soul.] -> sick_soul
 * [Observe the Sick Boi film references.] -> sick_boi
 * [Inspect the reflection of Derry.] -> derry_threshold
@@ -99,8 +99,8 @@ A yellow rectangle interrupts the wall. Music drifts through one opening; in ano
 
 === derry_threshold ===
 A Night in Derry · An optional review
-A red reflection flickers beneath the arch. Violet notices an arrow beneath it; the balloon-shaped reflection carries no arrow at all. The clue seems familiar, but that is not proof. PIXIE identifies A Night in Derry as a separate fan-made review chapter where a player follows evidence and can decline both games. Violet keeps the key and can enter the independent playable chapter; no score or inventory passes between worlds.
-* [Play A Night in Derry.] -> portal_derry
+A red reflection flickers beneath the arch. Violet notices an arrow beneath it; the balloon-shaped reflection carries no arrow at all. The clue seems familiar, but that is not proof. PIXIE identifies A Night in Derry as a separate fan-made review chapter where a player follows evidence and can decline both games. Violet keeps the key and can open the separate unofficial chapter demo; no score or inventory passes between worlds.
+* [Open the unofficial Derry demo.] -> portal_derry
 * [Return to the Yellow Door.] -> yellow_door
 * [Return to the garden.] -> garden
 * [Continue toward Wembley.] -> wembley_junction
@@ -222,7 +222,7 @@ PIXIE closes the ledger at your request. You decide not to pursue the mystery fu
 
 === portal_derry ===
 A Night in Derry
-Enter the independent playable chapter with Float Chess and Float Cards.
+Open the independent unofficial chapter demo with optional Float Chess and Float Cards. Its separate fan-demo rights notice applies.
 * [Return to the Yellow Door.] -> yellow_door
 
 === portal_yellow ===
