@@ -87,10 +87,11 @@ export default function Home() {
 
       <BandcampFridayEvent />
 
+      {/* Owner-approved original Phuck artwork, resized WebP for this compact house banner; full-size illustration retained on Mayhem On Air. */}
       <aside className="pif-house-ad" id="house-ad-community-play" aria-label="Loptr Lab house ad">
         <a className="pif-house-ad-link" href="https://break.loptrlab.com/#community-play">
           <span className="pif-house-ad-art" aria-hidden="true">
-            <Image src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/house-ads/phuck-anti-corporate.png`} width={1672} height={941} alt="" loading="lazy" />
+            <Image src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/house-ads/phuck-anti-corporate.webp`} width={384} height={216} alt="" loading="lazy" />
           </span>
           <span className="pif-house-ad-copy">
             <span className="pif-house-ad-label">HOUSE AD · FREE LOPTR LAB EXPERIENCE · PHUCK ART (AI-ASSISTED)</span>
