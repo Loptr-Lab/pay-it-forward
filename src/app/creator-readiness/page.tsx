@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { definePageMetadata, SITE_ORIGIN } from "@/lib/site-metadata";
 import Breadcrumbs from "../components/Breadcrumbs";
+import CreatorSpark from "../components/CreatorSpark";
 import SiteDirectoryFooter from "../components/SiteDirectoryFooter";
 
 export const metadata: Metadata = definePageMetadata({
   title: "Creator Readiness 2027 · Give Something Useful | PLAY IT FORWARD",
-  description: "A free, reusable introduction kit for independent creatives. Build friendly interest through useful work, with recipient control and optional, separately scoped professional services.",
+  description: "A free, reusable introduction kit for independent creatives. Build friendly interest through useful work, or create your own working brief with an optional, self-serve 14-minute Spark.",
   alternates: { canonical: SITE_ORIGIN + "/creator-readiness/" },
   openGraph: { type: "website" },
 });
@@ -16,12 +17,13 @@ export default function CreatorReadiness() {
     <main className="field-notes">
       <article className="editorial-article editorial-article-spaced creator-readiness">
         <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Creator Readiness 2027",href:"/creator-readiness/"}]} />
-        <header>
+        <header id="readiness-overview">
           <p className="eyebrow">PLAY IT FORWARD · CREATOR READINESS 2027</p>
           <h1>Give something useful.<br/><em>Let the work introduce you.</em></h1>
           <p className="editorial-lede-fluid">Make an easy introduction package another creative can actually use. Help them take a step toward their own goals, create friendly interest in what you do, and leave them free to pass the idea forward.</p>
-          <p>No signup, sales funnel, purchase, reply or endorsement required. Make the gift useful even if the recipient never buys anything from you.</p>
+          <p>No signup, sales funnel, purchase, reply or endorsement required. Make the gift useful even if the recipient never buys anything from you. You are not enrolled in anything by default.</p>
           <p><a className="button primary" href="/downloads/creator-readiness-gift-kit.md" download>GET THE FREE EDITABLE GIFT KIT ↓</a></p>
+          <p>Found us independently and want to work out your own next step? <a href="#self-serve-spark">Try the optional 14-minute self-serve Spark.</a></p>
         </header>
         <section aria-labelledby="gift-path-title">
           <h2 id="gift-path-title">A gift, not a gate</h2>
@@ -65,11 +67,12 @@ export default function CreatorReadiness() {
           <p>Use the kit’s before-and-after checklist: count completed readiness items, track the time and out-of-pocket cost of producing one useful package, and check whether the recipient can use or adapt it independently. If the recipient volunteers feedback, record what helped them; no feedback is required.</p>
           <p>For optional paid pilots, agree beforehand on the baseline, actual costs, qualified inquiries or consent-based audience actions, and a review date. Report limitations and what did not work. Followers, clicks and projections are not proof of income or sustainable demand.</p>
         </section>
+        <CreatorSpark />
         <section aria-labelledby="next-tier-title" id="service-path">
           <h2 id="next-tier-title">If the creator wants more help</h2>
           <p>Each stage stands on its own. A gift is complete without an upgrade, and a creator can stop at any point.</p>
           <ol>
-            <li><strong>Free gift and readiness introduction.</strong> Use this kit yourself or pass it forward. An optional free fifteen-minute spark identifies one useful result or next step without unpaid custom production.</li>
+            <li><strong>Free gift and readiness introduction.</strong> Use this kit yourself or pass it forward. An optional free fifteen-minute Spark identifies one useful result or next step without unpaid custom production; the <a href="#self-serve-spark">14-minute self-serve walkthrough</a> lets you prepare that brief yourself.</li>
             <li><strong>Separately scoped implementation.</strong> A strategy brief or guided pilot may help when there is an agreed objective, capacity and documented value. Read the <Link href="/field-notes/one-billion-mission/#reactor-service-fees">existing proposed creator-service model</Link> for the illustrative fees and cost assumptions. These are not active prices or a checkout; agree a written quote, scope, rights, labor and additional expenses first.</li>
             <li><strong>Your own operating and community destination.</strong> When ready, a creator may choose a separately scoped build connecting their own catalog, community, archive, direct relationships and publishing choices. Cost, maintenance, portability, permissions and hosting are a new decision, not automatically included in a pilot. <a href="https://webbys.world/">Webby’s World</a> is an independent example of a direct artist community destination; <Link href="/adventure/atlas/#webbys-world">find its existing entry in the Atlas</Link>. We did not build the site, and no affiliation or endorsement is implied.</li>
           </ol>
