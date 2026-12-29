@@ -17,7 +17,7 @@ export default function CreatorReadiness() {
     <main className="field-notes">
       <article className="editorial-article editorial-article-spaced creator-readiness">
         <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Creator Readiness 2027",href:"/creator-readiness/"}]} />
-        <header>
+        <header id="readiness-overview">
           <p className="eyebrow">PLAY IT FORWARD · CREATOR READINESS 2027</p>
           <h1>Give something useful.<br/><em>Let the work introduce you.</em></h1>
           <p className="editorial-lede-fluid">Make an easy introduction package another creative can actually use. Help them take a step toward their own goals, create friendly interest in what you do, and leave them free to pass the idea forward.</p>

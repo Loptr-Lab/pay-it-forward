@@ -105,6 +105,16 @@ async function run(){
    assert.equal(await spark.locator('details').getAttribute('open'),null);
    await walkthrough.click();
    assert.equal(await spark.getByLabel('Describe one thing you already have (optional)').inputValue(),'');
+   await spark.getByLabel('Describe one thing you already have (optional)').fill('STOP-CLEAR-CHECK');
+   await spark.getByRole('button',{name:'Stop and clear walkthrough'}).focus();
+   await page.keyboard.press('Enter');
+   assert.equal(await spark.locator('details').getAttribute('open'),null);
+   assert.ok(await walkthrough.evaluate(el=>document.activeElement===el));
+   assert.equal(await spark.getByRole('link',{name:'Return to Creator Readiness overview and free gift kit'}).getAttribute('href'),'#readiness-overview');
+   assert.equal(await spark.getByRole('link',{name:'Skip to optional service pathways'}).getAttribute('href'),'#service-path');
+   await walkthrough.press('Enter');
+   assert.equal(await spark.getByLabel('Describe one thing you already have (optional)').inputValue(),'');
+
 
    await visit('/field-notes/#site-search');
    await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();

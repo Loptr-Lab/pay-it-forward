@@ -28,6 +28,7 @@ export default function CreatorSpark() {
   const [showBrief, setShowBrief] = useState(false);
   const [status, setStatus] = useState("");
   const outputRef = useRef<HTMLTextAreaElement>(null);
+  const walkthroughRef = useRef<HTMLDetailsElement>(null);
   const count = checked.filter(Boolean).length;
 
   const brief = [
@@ -88,7 +89,8 @@ export default function CreatorSpark() {
       <p>Not sure what help you need? Use this free self-serve companion to our existing 15-minute Spark. Four short prompts turn one idea into an editable working brief. The time guidance is optional; pause, skip or leave freely.</p>
       <p>Everything you type stays in the open page’s memory. Nothing is sent to us, stored for later, added to a mailing list or passed to an AI service. Refreshing the page clears your progress, so copy or download the brief if you want to keep it. Please use a general asset description, not names, email addresses, private URLs or files.</p>
       <p>You are opted out and not enrolled by default. Opening the walkthrough or choosing a goal does not join a list, share your contact details, invite a direct-message conversation or authorize future paid work. Each of those would need its own explicit opt-in. Declining or leaving never affects access to free content, and any conversation through a separate platform must be mutually chosen.</p>
-      <details className="spark-walkthrough">
+      <p><a href="#readiness-overview">Return to Creator Readiness overview and free gift kit</a> · <a href="#service-path">Skip to optional service pathways</a></p>
+      <details ref={walkthroughRef} className="spark-walkthrough">
         <summary>Start the optional walkthrough</summary>
         <fieldset>
           <legend>1 · Choose a goal (2 minutes)</legend>
@@ -136,6 +138,10 @@ export default function CreatorSpark() {
         <p role="status" aria-live="polite">{status}</p>
         <p><a className="button secondary" href="mailto:questions@loptrlab.com?subject=Creator%20Readiness%20inquiry">Optional: open an email inquiry</a></p>
         <p>Opens your own email app with a generic subject only. You choose whether and what to send. This does not send answers, book a meeting, request payment or promise a quote.</p>
+        <div className="spark-actions">
+          <button type="button" className="button secondary" onClick={() => { reset(); const walkthrough = walkthroughRef.current; if (walkthrough) { walkthrough.open = false; walkthrough.querySelector("summary")?.focus(); } }}>Stop and clear walkthrough</button>
+          <a href="#readiness-overview">Return to free gift kit without sharing</a>
+        </div>
       </details>
     </section>
   );
