@@ -87,6 +87,20 @@ export default function Home() {
 
       <BandcampFridayEvent />
 
+      {/* Owner-approved original Phuck artwork, resized WebP for this compact house banner; full-size illustration retained on Mayhem On Air. */}
+      <aside className="pif-house-ad" id="house-ad-community-play" aria-label="Loptr Lab house ad">
+        <a className="pif-house-ad-link" href="https://break.loptrlab.com/#community-play">
+          <span className="pif-house-ad-art" aria-hidden="true">
+            <Image src={`${process.env.GITHUB_PAGES ? "/pay-it-forward" : ""}/house-ads/phuck-anti-corporate.webp`} width={384} height={216} alt="" loading="lazy" />
+          </span>
+          <span className="pif-house-ad-copy">
+            <span className="pif-house-ad-label">HOUSE AD · FREE LOPTR LAB EXPERIENCE · PHUCK ART (AI-ASSISTED)</span>
+            <strong>Tired of the feed? Find someone to play with.</strong>
+          </span>
+          <span className="pif-house-ad-action">BREAK THIS BUILD <span aria-hidden="true">↗</span></span>
+        </a>
+      </aside>
+
       <section className="pilot-feature" id="community-playtest" aria-labelledby="playtest-feature-title">
         <div className="pilot-copy">
           <p className="eyebrow">BREAK THIS BUILD 2027 · INAUGURAL PLAYTEST</p>
