@@ -191,6 +191,15 @@ export default function LearnACoverPage() {
           <a href="https://youtube.com/@notatoyofficial" target="_blank" rel="noreferrer">FIND NOT A TOY ON YOUTUBE ↗</a>
         </div>
       </section>
+      <section className="music-story-editorial" id="behind-the-lens" aria-labelledby="behind-the-lens-title">
+        <p className="eyebrow">A DIFFERENT CREATIVE ROLE · BEHIND THE LENS</p>
+        <h2 id="behind-the-lens-title">SEE THE WORK.<br/><em>CREDIT THE MAKER.</em></h2>
+        <p>Learning a song is not only about the person performing it. A photographer or videographer can help preserve the process and make the artist’s work easier to discover. We chose Joseph “Joe” Flack’s <em>Behind the Lens</em> interview with Black Pegasus (August 15, 2023) because it introduces the creative person behind the camera, rather than treating a credited photograph as anonymous promotion.</p>
+        <p><a href="https://www.youtube.com/watch?v=rzDFb94G4mk">Watch the original Behind the Lens interview on Black Pegasus’s official YouTube channel ↗</a></p>
+        <p>For the theme of reflection, <a href="https://www.nme.com/features/ren-interview-sick-boi-glastonbury-hi-ren-3514688">NME’s Sick Boi interview</a> identifies a mirror portrait of Ren credited to Joseph Flack. Follow the original publication; the image is not reproduced here without reuse clearance. The video shown above has its own source frame, not a Flack photo.</p>
+        <p><a href="https://flackerzfotos.darkroom.com/">Explore Flackerzfotos’ own print gallery and contact route ↗</a> · <Link href="/field-notes/media-resources/#photography-credits">Photography credits and hiring pathways ↗</Link></p>
+        <p className="music-story-caption">Independent educational reference; no affiliation, availability or booking is assumed.</p>
+      </section>
     </article>
     <SiteDirectoryFooter />
   </main>;
