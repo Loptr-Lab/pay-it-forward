@@ -25,6 +25,7 @@ const groups = [
     { label: "From Reaction to Reflection", href: "/field-notes/reaction-economy/#from-reaction-to-reflection" },
   ]},
   { title: "PILOT & PROCESS", links: [
+    { label: "Creator Readiness 2027 · Free Gift Kit", href: "/creator-readiness/" },
     { label: "Production / Maker Path", href: "/every-day/#makers" },
     { label: "Music Pilots", href: "/every-day/#pilots" },
     { label: "Fan Opportunities · Connect, Learn, Earn", href: "/every-day/#fan-opportunities" },

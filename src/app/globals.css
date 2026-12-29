@@ -889,3 +889,43 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 .reaction-series a[aria-current="page"]::after { content:" · Current article"; font-weight:400; color:var(--text); }
 .editorial-index #all-field-notes-title { margin-top:2rem; }
 .editorial-index .editorial-grid .button { overflow-wrap:anywhere; white-space:normal; text-align:start; }
+
+/* Creator Readiness: live-text process diagram, no separate stylesheet. */
+.creator-readiness .creator-gift-path {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .75rem;
+}
+.creator-readiness .creator-gift-path li {
+  margin: 0;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.creator-readiness .creator-gift-path strong,
+.creator-readiness .creator-gift-path span { display: block; }
+.creator-readiness .creator-gift-path strong { margin-bottom: .35rem; }
+.creator-readiness .button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.creator-readiness .route-cards > * { min-width: 0; overflow-wrap: anywhere; }
+
+.creator-readiness .route-cards.route-cards-balanced { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+
+/* Optional local-only Spark: native controls, visible labels, shared reading tokens. */
+.creator-spark { overflow-wrap: anywhere; }
+.creator-spark summary { cursor: pointer; color: var(--lime); min-height: 3rem; font-weight: 700; }
+.creator-spark fieldset { min-width: 0; margin: 1.5rem 0; padding: .8rem; border: 1px solid var(--line); }
+.creator-spark legend { font-weight: 700; max-width: 100%; }
+.creator-spark label { display: block; }
+.creator-spark select, .creator-spark textarea {
+  display: block; font: inherit; line-height: 1.5; color: var(--text); background: var(--surface);
+  width: 100%; min-width: 0; min-height: 3rem; max-width: 100%; border: 1px solid var(--muted); border-radius: .25rem; padding: .5rem;
+}
+.creator-spark textarea { resize: vertical; overflow-wrap: anywhere; }
+.creator-spark .spark-checks label { display: flex; align-items: flex-start; gap: .55rem; min-height: 3rem; padding: .25rem 0; cursor: pointer; }
+.creator-spark .spark-checks input { flex: none; width: 1.45rem; height: 1.45rem; accent-color: var(--lime); margin: .25rem 0 0; }
+.creator-spark .spark-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: start; margin: 1rem 0; }
+.creator-spark button, .creator-spark .button { min-height: 3rem; }
