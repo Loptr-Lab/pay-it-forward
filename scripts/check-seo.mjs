@@ -89,6 +89,18 @@ for (const route of ["/", flipPath]) {
 for (const route of ["/", "/culture/", "/field-notes/"]) assert(htmlByRoute.get(route).includes(flipPath), "Field note not discoverable from " + route);
 assert(!/<iframe\b/i.test(flip), "Archive exploration must not silently load third-party embeds");
 const feed = read("out/field-notes/feed.xml");
+const healthyPath = "/field-notes/pixie-healthy-workspace/";
+const healthy = htmlByRoute.get(healthyPath);
+assert(healthy, "PIXIE workspace case-study export missing");
+assert(htmlByRoute.get("/field-notes/").includes(healthyPath), "PIXIE workspace case-study missing from index");
+assert(htmlByRoute.get("/field-notes/from-prompt-to-proof/").includes(healthyPath), "PIXIE case-study missing from related reading");
+assert(feed.includes('<guid isPermaLink="true">' + base + healthyPath + '</guid>'), "PIXIE case-study RSS GUID missing");
+assert(healthy.includes("https://github.com/ibloud/pixie-holdings/pull/83"), "Missing public prototype proposal");
+for (const id of ["wH28MNlV8fs","qPtJMSctyEw","Xzp3fF6AL88","y7MxFS8jgDk"]) {
+  assert(healthy.includes("https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"), "Missing independent video thumbnail: " + id);
+  assert(healthy.includes('href="https://www.youtube.com/watch?v=' + id + '"'), "Missing original video destination: " + id);
+}
+assert(!/<iframe\b/i.test(healthy), "PIXIE case-study must not auto-load external video players");
 const libertyPath = "/field-notes/liberty-and-justice-for-all/";
 assert(htmlByRoute.has(libertyPath), "Veterans and accessible-play editorial missing");
 assert(htmlByRoute.get("/field-notes/").includes(libertyPath), "Veterans editorial missing from Field Notes index");
