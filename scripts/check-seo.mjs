@@ -96,6 +96,10 @@ assert(htmlByRoute.get("/field-notes/").includes(healthyPath), "PIXIE workspace 
 assert(htmlByRoute.get("/field-notes/from-prompt-to-proof/").includes(healthyPath), "PIXIE case-study missing from related reading");
 assert(feed.includes('<guid isPermaLink="true">' + base + healthyPath + '</guid>'), "PIXIE case-study RSS GUID missing");
 assert(healthy.includes("https://github.com/ibloud/pixie-holdings/pull/83"), "Missing public prototype proposal");
+assert(existsSync("out/images/pixie-workspace-phuck-house-ad.webp"), "Missing optimized fictional house-ad illustration");
+assert(healthy.includes('src="/images/pixie-workspace-phuck-house-ad.webp"'), "House-ad asset missing from editorial");
+assert(healthy.includes('href="mailto:questions@loptrlab.com"'), "House-ad written contact path missing");
+assert(healthy.includes("Fictional house ad, unpaid editorial example"), "House-ad disclosure missing");
 for (const id of ["wH28MNlV8fs","qPtJMSctyEw","Xzp3fF6AL88","y7MxFS8jgDk"]) {
   assert(healthy.includes("https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"), "Missing independent video thumbnail: " + id);
   assert(healthy.includes('href="https://www.youtube.com/watch?v=' + id + '"'), "Missing original video destination: " + id);

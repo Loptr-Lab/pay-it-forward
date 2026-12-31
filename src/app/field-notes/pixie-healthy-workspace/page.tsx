@@ -105,6 +105,21 @@ export default function Page() {
         <p><strong>Proposed test contribution:</strong> {reviewer.test}</p>
       </section>)}
       <p className="editorial-note">Thumbnails are retrieved from YouTube when visible; opening a video is voluntary and leaves this site. No video player, autoplay, tracking pixel, account connection or download of another creator&apos;s work is added. Links and evidence remain readable if thumbnails are unavailable. None of these creators has agreed to review, promote or endorse PIXIE. Historical Access Tech Live is another relevant editorial reference (2.73K public subscribers in its cached <a href="https://www.youtube.com/@AccessTechLive">channel listing</a>), but the listed uploads were a year old; current broadcast status was not verified, so we selected the recently active Blind Life.</p>
+      <aside className="editorial-card editorial-card-spaced" aria-labelledby="workspace-house-ad" id="workspace-house-ad-example">
+        <div className="editorial-spotlight">
+          <div>
+            <p className="eyebrow">PHUCK GODFELLOW · FICTIONAL HOUSE AD</p>
+            <h2 id="workspace-house-ad">Good habits. Great deal.</h2>
+            <p>Have a useful way to improve an everyday creative workspace? Tell us about the problem, the equipment you already own, or a small test you would like to explore.</p>
+            <p><a className="button secondary" href="mailto:questions@loptrlab.com">MESSAGE US TODAY ↗</a></p>
+            <p className="editorial-note">Optional editorial intermission. Fictional house ad, unpaid editorial example; no sponsor or endorsed product. No purchase, form, subscription or participation required.</p>
+          </div>
+          <figure className="editorial-spot-art">
+            <Image src="/images/pixie-workspace-phuck-house-ad.webp" alt="Original retro television advertisement illustration: Phuck Godfellow, grinning in orange sunglasses, headset and plaid jacket, holds a vintage phone and presents an adjustable desk and chair. The artwork reads Good Habits. Great Deal. Message Us Today. Play It Forward, fictional house ad." width={960} height={540} unoptimized loading="lazy" />
+            <figcaption className="editorial-note">Original AI-assisted Loptr Lab illustration based on the approved Phuck Godfellow character asset; a fictional sales-host parody. No real phone number or commercial product is depicted.</figcaption>
+          </figure>
+        </div>
+      </aside>
       <h2 id="decision">Which creator would a hypothetical sponsor choose?</h2>
       <div className="editorial-grid editorial-grid-cards">
         <div className="editorial-card"><h3>Start with usefulness</h3><p>First test whether a person can complete the task and remain in control. Include disability-led input and manually operated options. A relevant smaller audience can reveal what a million impressions cannot.</p></div>
