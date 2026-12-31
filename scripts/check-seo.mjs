@@ -100,6 +100,8 @@ assert(existsSync("out/images/pixie-workspace-phuck-house-ad.webp"), "Missing op
 assert(healthy.includes('src="/images/pixie-workspace-phuck-house-ad.webp"'), "House-ad asset missing from editorial");
 assert(healthy.includes('href="mailto:questions@loptrlab.com"'), "House-ad written contact path missing");
 assert(healthy.includes("Fictional house ad, unpaid editorial example"), "House-ad disclosure missing");
+assert.equal((healthy.match(/class="editorial-card pixie-reviewer-card"/g) ?? []).length, 4, "Expected four purpose-built reviewer cards");
+assert(healthy.includes("pixie-workspace-figure"), "Workspace-specific left-caption figure missing");
 for (const id of ["wH28MNlV8fs","qPtJMSctyEw","Xzp3fF6AL88","y7MxFS8jgDk"]) {
   assert(healthy.includes("https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"), "Missing independent video thumbnail: " + id);
   assert(healthy.includes('href="https://www.youtube.com/watch?v=' + id + '"'), "Missing original video destination: " + id);

@@ -929,3 +929,61 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 .creator-spark .spark-checks input { flex: none; width: 1.45rem; height: 1.45rem; accent-color: var(--lime); margin: .25rem 0 0; }
 .creator-spark .spark-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: start; margin: 1rem 0; }
 .creator-spark button, .creator-spark .button { min-height: 3rem; }
+
+
+/* PIXIE workspace case study: use the available reading width, rather than
+   inheriting the small, right-aligned generic spotlight portrait.
+   Flex bases are relative to preferred text size; the pair wraps naturally
+   as text enlarges. Keep captions and full-width test text aligned to the start. */
+.editorial-article.pixie-workspace-case {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 74rem;
+  padding-inline: clamp(1rem, 3.5vw, 2.5rem);
+}
+.pixie-workspace-case > p:not(.eyebrow) { max-inline-size: 82ch; }
+.pixie-workspace-case .pixie-reviewer-card,
+.pixie-workspace-case .pixie-workspace-ad {
+  padding: clamp(.85rem, 2.2vw, 1.5rem);
+  margin-block: 1.25rem;
+}
+.pixie-workspace-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  align-items: flex-start;
+}
+.pixie-workspace-row > * { min-width: 0; }
+.pixie-workspace-copy { flex: 1.25 1 20rem; }
+.pixie-workspace-copy > :first-child { margin-block-start: 0; }
+.pixie-workspace-copy > :last-child { margin-block-end: 0; }
+.pixie-workspace-copy h3 { margin-block: .4em .5em; }
+.pixie-workspace-ad .pixie-workspace-copy h2 { margin-block-start: .4em; }
+.pixie-workspace-figure {
+  flex: 1 1 17rem;
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+  text-align: start;
+}
+.pixie-workspace-figure > a { display: block; }
+.pixie-workspace-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.pixie-workspace-figure figcaption {
+  font-size: var(--reading-body-size);
+  line-height: var(--reading-leading);
+  margin-block-start: .45rem;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.pixie-workspace-figure figcaption a,
+.pixie-workspace-figure figcaption span { display: block; }
+.pixie-reviewer-test {
+  border-top: 1px solid var(--line);
+  padding-block-start: .8rem;
+  margin-block: 1rem 0;
+}

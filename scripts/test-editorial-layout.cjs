@@ -182,6 +182,71 @@ async function run() {
         await page.close();
       }
     }
+
+    // PIXIE workspace reviewer cards: tablet pairs must occupy the whole row,
+    // and large text must wrap the figure under the copy at the start edge.
+    for (const width of [320,390,820,1024,1440]) {
+      for (const zoom of [100,200]) {
+        const page = await browser.newPage({viewport:{width,height:1000}});
+        const ids = ["wH28MNlV8fs","qPtJMSctyEw","Xzp3fF6AL88","y7MxFS8jgDk"];
+        await page.route("**/*", route => {
+          const url=route.request().url();
+          return url.startsWith(origin) || ids.some(id=>url==="https://i.ytimg.com/vi/"+id+"/hqdefault.jpg") ? route.continue() : route.abort();
+        });
+        assert.equal((await page.goto(origin + "/field-notes/pixie-healthy-workspace/", {waitUntil:"domcontentloaded"})).status(),200);
+        if (zoom !== 100) await page.addStyleTag({content:`html {font-size:${zoom}% !important}`});
+        const cards=page.locator(".pixie-reviewer-card");
+        assert.equal(await cards.count(),4);
+        const result=await page.evaluate(() => {
+          const get=el=>el.getBoundingClientRect();
+          const fits=el=>el.scrollWidth<=el.clientWidth+2;
+          const rowCheck=card=>{
+            const row=card.querySelector(".pixie-workspace-row"), copy=row.querySelector(".pixie-workspace-copy"), figure=row.querySelector(".pixie-workspace-figure"), image=figure.querySelector("img"), caption=figure.querySelector("figcaption");
+            const r=get(row), c=get(copy), f=get(figure), i=get(image), rootSize=parseFloat(getComputedStyle(document.documentElement).fontSize);
+            const paired=f.left>=c.right-2&&Math.abs(f.top-c.top)<=2;
+            const stacked=f.top>=c.bottom-2&&Math.abs(f.left-c.left)<=2&&f.width>=r.width-2;
+            const canPair=r.width>=37*rootSize+parseFloat(getComputedStyle(row).columnGap)+2;
+            return {paired,stacked,canPair,leftAligned:["left","start"].includes(getComputedStyle(caption).textAlign), imageUsesColumn:Math.abs(i.width-f.width)<=2,
+              imageProportion:Math.abs(i.width/i.height-parseFloat(image.getAttribute("width"))/parseFloat(image.getAttribute("height")))<.02,
+              captionSize:parseFloat(getComputedStyle(caption).fontSize),
+              fits:[card,row,copy,figure,caption,...copy.querySelectorAll("p,h3"),...caption.querySelectorAll("span,a")].every(fits),
+              imageSrc:image.getAttribute("src"),imageAlt:!!image.getAttribute("alt")};
+          };
+          return {cards:[...document.querySelectorAll(".pixie-reviewer-card")].map(rowCheck),ad:rowCheck(document.querySelector(".pixie-workspace-ad")),
+            noOverflow:document.documentElement.scrollWidth<=innerWidth+1, styles:document.querySelectorAll('link[rel="stylesheet"]').length};
+        });
+        const label=`PIXIE workspace ${width}px / ${zoom}%`;
+        assert.ok(result.noOverflow && result.styles===1,label+" page overflow or duplicated stylesheet");
+        for (const [index,card] of [...result.cards,result.ad].entries()){
+          assert.ok(card.leftAligned&&card.imageUsesColumn&&card.imageProportion&&card.captionSize>=20*zoom/100&&card.fits&&card.imageAlt,label+" card "+index+" "+JSON.stringify(card));
+          assert.ok(card.canPair?card.paired:card.stacked,label+" alignment "+index+" "+JSON.stringify(card));
+        }
+        if (zoom===100 && width>=820) assert.ok(result.cards.every(card=>card.paired),label+" tablet/desktop must pair each reviewer");
+        if (width<=390) assert.ok(result.cards.every(card=>card.stacked),label+" phone must stack full-width");
+        assert.equal(await page.locator("#workspace-house-ad-example a[href='mailto:questions@loptrlab.com']").count(),1);
+        const loaded=[];
+        for (const [index,id] of ids.entries()) {
+          const card=cards.nth(index), img=card.locator("img");
+          assert.equal(await img.getAttribute("src"),"https://i.ytimg.com/vi/"+id+"/hqdefault.jpg");
+          await img.scrollIntoViewIfNeeded();
+          if (width===1024&&zoom===100) {
+            // The official CDN may be unavailable to a test runner; a failed
+            // external fetch is reported separately from responsive geometry.
+            const ok=await img.evaluate(el=>Promise.race([el.decode().then(()=>true,()=>false),new Promise(resolve=>setTimeout(()=>resolve(false),5000))]));
+            loaded.push({id,loaded:ok});
+            await card.screenshot({path:`layout-evidence/pixie-workspace-reviewer-${index+1}-1024.png`});
+          }
+        }
+        const ad=page.locator("#workspace-house-ad-example");
+        await ad.locator("img").scrollIntoViewIfNeeded();
+        await page.waitForFunction(()=>document.querySelector("#workspace-house-ad-example img").naturalWidth===960);
+        if(width===1024&&zoom===100) await ad.screenshot({path:"layout-evidence/pixie-workspace-house-ad-1024.png"});
+        if(width===390&&zoom===200) await cards.first().screenshot({path:"layout-evidence/pixie-workspace-mobile-large-text.png"});
+        console.log("PASS "+label+" "+JSON.stringify({paired:result.cards.map(card=>card.paired),adPaired:result.ad.paired,officialCDN:loaded}));
+        checks++;
+        await page.close();
+      }
+    }
     // Learn a Cover uses the same reading roles, including instructional captions and lists.
     for (const width of [320,390,820,1024,1440]) {
       for (const zoom of [100,200]) {
