@@ -124,13 +124,17 @@ async function run(){
    assert.equal(await recent.getByRole('link',{name:/Credit Is Not Proximity/}).getAttribute('href'),'/field-notes/credit-is-not-proximity/');
    await input.fill('KayKore'); await matches.getByRole('link',{name:'Credit Is Not Proximity',exact:true}).waitFor();
    await visit('/field-notes/credit-is-not-proximity/');
-   const portrait = page.locator('#kayla-portrait img');
-   assert.equal(await portrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');
-   assert.equal(await portrait.getAttribute('width'),'640'); assert.equal(await portrait.getAttribute('height'),'640');
-   const gallery = page.locator('#kayla-work-gallery');
-   const photos=await gallery.locator('img').evaluateAll(els=>els.map(e=>[e.getAttribute('width'),e.getAttribute('height'),e.getAttribute('src')]));
-   assert.deepEqual(photos,[['1280','720','https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg'],['1280','720','https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg']]);
+   const kaylaPortrait = page.locator('#kayla-portrait img');
+   assert.equal(await kaylaPortrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');
+   assert.equal(await kaylaPortrait.getAttribute('width'),'640'); assert.equal(await kaylaPortrait.getAttribute('height'),'640');
+   const kaylaGallery = page.locator('#kayla-work-gallery');
+   const kaylaPhotos=await kaylaGallery.locator('img').evaluateAll(els=>els.map(e=>[e.getAttribute('width'),e.getAttribute('height'),e.getAttribute('src')]));
+   assert.deepEqual(kaylaPhotos,[['1280','720','https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg'],['1280','720','https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg']]);
    assert.equal(await page.locator('#kayla-press li').count(),3);
+   if(width>=768&&zoom===100){
+     const cards=await kaylaGallery.locator('.kayla-work-card').evaluateAll(els=>els.map(e=>{const b=e.getBoundingClientRect(),a=e.querySelector('.kayla-work-action').getBoundingClientRect();return [b.top,b.width,a.bottom];}));
+     assert.ok(Math.abs(cards[0][0]-cards[1][0])<2&&Math.abs(cards[0][1]-cards[1][1])<2&&Math.abs(cards[0][2]-cards[1][2])<2,'Balanced gallery cards and action alignment');
+   }
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`Kayla artist spotlight overflow ${width}/${zoom}`);
    assert.equal(await page.locator('main iframe').count(),0,'No autoplay or embedded music');
    await visit('/field-notes/#site-search');

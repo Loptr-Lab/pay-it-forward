@@ -40,32 +40,32 @@ export default function Page() {
           </div>
           <figure className="editorial-spot-art" id="kayla-portrait">
             <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL"><Image src="https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339" alt="Kayla G in her official artist portrait, wearing a dark top and camouflage cap, reaching for a payphone against a neon-green wall." width={640} height={640} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
-            <figcaption className="editorial-note">Kayla G’s public <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">Spotify artist portrait</a>, linked from her own official channels. Photographer not credited in the profile.</figcaption>
+            <figcaption className="editorial-note">Kayla G’s <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">official artist portrait</a> on Spotify. Photographer not credited.</figcaption>
           </figure>
         </div>
       </section>
       <h2 id="kayla-work">Her work, in her own right</h2>
       <p>I first discovered Kayla G through Token’s <a href="https://www.youtube.com/watch?v=fMK43XDVvX4">Back Burner</a>, where the official video credits her for styling. Her solo recording and featured performance show two more distinct sides of her craft.</p>
       <div className="editorial-grid editorial-grid-cards" id="kayla-work-gallery">
-        <section className="editorial-card" aria-labelledby="kayla-solo-title">
+        <section className="editorial-card kayla-work-card" aria-labelledby="kayla-solo-title">
           <figure className="editorial-media-figure">
             <a className="editorial-media-link" href="https://www.youtube.com/watch?v=JMwl0VkKKf4"><Image src="https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg" alt="Official Block That video thumbnail: Kayla G in a camouflage cap poses with her hands framing her face in a neon-lit room." width={1280} height={720} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
             <figcaption className="editorial-note">Official artist-channel thumbnail. Filmed by @Jyn.xtakesflicks; produced by kylanonline.</figcaption>
           </figure>
-          <p className="eyebrow">SOLO WORK · FEBRUARY 5, 2026</p>
+          <p className="eyebrow">SOLO · FEB 5, 2026</p>
           <h3 id="kayla-solo-title">Block That</h3>
           <p>Kayla G and kylanonline on her own release. <a href="https://music.apple.com/us/album/block-that-single/1870768398">Release credits and artist catalogue</a>.</p>
-          <a className="text-link" href="https://www.youtube.com/watch?v=JMwl0VkKKf4">Watch her official video ↗</a>
+          <a className="text-link kayla-work-action" href="https://www.youtube.com/watch?v=JMwl0VkKKf4">Watch official solo video</a>
         </section>
-        <section className="editorial-card" aria-labelledby="kayla-collab-title">
+        <section className="editorial-card kayla-work-card" aria-labelledby="kayla-collab-title">
           <figure className="editorial-media-figure">
             <a className="editorial-media-link" href="https://www.youtube.com/watch?v=H1nMbfsN2h4"><Image src="https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg" alt="Official Let This Go video thumbnail: Token and Kayla G sit together on a sunlit grassy hillside in the filmed scene." width={1280} height={720} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
             <figcaption className="editorial-note">Official Token-channel thumbnail featuring both artists. Directed by Nic Violets.</figcaption>
           </figure>
-          <p className="eyebrow">COLLABORATION · NOVEMBER 19, 2026</p>
+          <p className="eyebrow">COLLAB · NOV 19, 2026</p>
           <h3 id="kayla-collab-title">Let This Go</h3>
           <p>Token featuring Kayla G. <a href="https://music.apple.com/us/album/let-this-go-feat-kayla-g-single/6831251282">Official single listing and artist credit</a>.</p>
-          <a className="text-link" href="https://www.youtube.com/watch?v=H1nMbfsN2h4">Watch their official video ↗</a>
+          <a className="text-link kayla-work-action" href="https://www.youtube.com/watch?v=H1nMbfsN2h4">Watch official collaboration video</a>
         </section>
       </div>
       <section className="editorial-card editorial-card-spaced" aria-labelledby="kayla-press-title" id="kayla-press">
