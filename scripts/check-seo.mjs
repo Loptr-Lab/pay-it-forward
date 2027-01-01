@@ -50,6 +50,16 @@ for (const file of walk("src/app")) {
   const image = meta(html, "og:image");
   assert(image?.startsWith(base + "/"), "Missing or wrong social image: " + route);
   assert(existsSync(join("out", new URL(image).pathname.slice(1))), "Social image missing from export: " + route);
+  // The shared, approved trailer artwork has known intrinsic dimensions. Keep
+  // one source of metadata for all routes using it (including explicit copy overrides).
+  if (image === base + "/play-it-forward-trailer.jpg") {
+    assert.equal(meta(html, "og:image:width"), "1536", "Default social image width: " + route);
+    assert.equal(meta(html, "og:image:height"), "1024", "Default social image height: " + route);
+    assert(meta(html, "og:image:alt"), "Default social image alt: " + route);
+    assert.equal(meta(html, "twitter:image"), image, "Default social image mismatch: " + route);
+    assert(meta(html, "twitter:image:alt"), "Default Twitter image alt: " + route);
+  }
+
   assert(!/noindex/i.test(meta(html, "robots") ?? ""), "Unexpected noindex: " + route);
   if (!alias.has(route)) expected.add(base + route);
 }

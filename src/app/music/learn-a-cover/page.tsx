@@ -23,13 +23,11 @@ export const metadata: Metadata = definePageMetadata({
     description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
     url: pageUrl,
     type: "article",
-    images: [{ url: `${site}/play-it-forward-trailer.jpg`, alt: "Play It Forward trailer artwork" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Learn a Cover at Your Own Pace",
     description: "Choose a song that matters, work through one part at a time, and share your interpretation when you are ready.",
-    images: [`${site}/play-it-forward-trailer.jpg`],
   },
 });
 
