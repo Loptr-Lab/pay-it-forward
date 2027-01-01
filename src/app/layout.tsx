@@ -16,11 +16,9 @@ export const metadata: Metadata = definePageMetadata({
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Music is a map. Explore cities, discover artists, and make your own fan adventure.",
     url: SITE_ORIGIN + "/",
-    images: [{ url: SITE_ORIGIN + "/play-it-forward-trailer.jpg", alt: "Play It Forward trailer artwork" }],
   },
   twitter: {
     card: "summary_large_image",
-    images: [SITE_ORIGIN + "/play-it-forward-trailer.jpg"],
     title: "PLAY IT FORWARD — Music-Led Fan Adventure",
     description: "Explore music, cities, independent artists, and live shows through an accessible, self-paced fan adventure.",
   },

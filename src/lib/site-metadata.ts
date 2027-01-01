@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import config from "./site-config.json";
 
 export const SITE_ORIGIN = config.origin;
-export const SITE_IMAGE = { url: SITE_ORIGIN + "/play-it-forward-trailer.jpg", alt: "Play It Forward trailer artwork" };
+export const SITE_IMAGE = { url: SITE_ORIGIN + "/play-it-forward-trailer.jpg", width: 1536, height: 1024, alt: "Play It Forward trailer artwork" };
 
 export function definePageMetadata(metadata: Metadata): Metadata {
   const canonical = metadata.alternates?.canonical;
@@ -27,7 +27,7 @@ export function definePageMetadata(metadata: Metadata): Metadata {
     twitter: {
       card: "summary_large_image",
       ...defaults,
-      images: [SITE_IMAGE.url],
+      images: [SITE_IMAGE],
       ...metadata.twitter,
     },
   };

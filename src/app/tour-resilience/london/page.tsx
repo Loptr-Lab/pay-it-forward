@@ -1,4 +1,4 @@
-import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
+import { SITE_ORIGIN, SITE_IMAGE, definePageMetadata } from "@/lib/site-metadata";
 import Link from "next/link";
 import AdventureShare from "./AdventureShare";
 import WembleyExperiment from "./WembleyExperiment";
@@ -9,9 +9,7 @@ const pageUrl = SITE_ORIGIN + "/tour-resilience/london/";
 const description = "Ren Does OVO Wembley: three sold-out shows, ticket access, accessibility, self-paced London fan adventure and the original November archive.";
 const socialTitle = "The Wolf’s Gambit · Road to Wembley | PLAY IT FORWARD";
 const socialImage = {
-  url: SITE_ORIGIN + "/play-it-forward-trailer.jpg",
-  width: 1536,
-  height: 1024,
+  ...SITE_IMAGE,
   alt: "Play It Forward’s illustrated trailer triptych",
 };
 
