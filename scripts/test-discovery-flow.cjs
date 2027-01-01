@@ -127,6 +127,9 @@ async function run(){
    const kaylaPortrait = page.locator('#kayla-portrait img');
    assert.equal(await kaylaPortrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');
    assert.equal(await kaylaPortrait.getAttribute('width'),'640'); assert.equal(await kaylaPortrait.getAttribute('height'),'640');
+   const kaylaSocials=page.locator('#kayla-socials a');
+   assert.deepEqual(await kaylaSocials.evaluateAll(els=>els.map(e=>[e.textContent.trim(),e.getAttribute('href')])),[['Instagram','https://instagram.com/ikaylag'],['TikTok','https://tiktok.com/@kaykoree'],['YouTube','https://www.youtube.com/@kaylag'],['Spotify','https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL'],['KayKore shop','https://kaykore.com/'],['All official links','https://linktr.ee/kaykore']]);
+   assert.ok(await kaylaSocials.evaluateAll(els=>els.every(e=>e.getBoundingClientRect().height>=44)),'All social destinations have a usable hit target');
    const kaylaGallery = page.locator('#kayla-work-gallery');
    const kaylaPhotos=await kaylaGallery.locator('img').evaluateAll(els=>els.map(e=>[e.getAttribute('width'),e.getAttribute('height'),e.getAttribute('src')]));
    assert.deepEqual(kaylaPhotos,[['1280','720','https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg'],['1280','720','https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg']]);

@@ -43,6 +43,18 @@ export default function Page() {
             <figcaption className="editorial-note">Kayla G’s <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">official artist portrait</a> on Spotify. Photographer not credited.</figcaption>
           </figure>
         </div>
+        <section className="kayla-social-section" aria-labelledby="kayla-social-title">
+          <h3 id="kayla-social-title">Follow Kayla’s own work</h3>
+          <p>Her official profiles and storefront are the destination. Discover and support her work on your terms.</p>
+          <div id="kayla-socials" className="kayla-social-grid">
+            <a className="button secondary" href="https://instagram.com/ikaylag">Instagram</a>
+            <a className="button secondary" href="https://tiktok.com/@kaykoree">TikTok</a>
+            <a className="button secondary" href="https://www.youtube.com/@kaylag">YouTube</a>
+            <a className="button secondary" href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">Spotify</a>
+            <a className="button secondary" href="https://kaykore.com/">KayKore shop</a>
+            <a className="button secondary" href="https://linktr.ee/kaykore">All official links</a>
+          </div>
+        </section>
       </section>
       <h2 id="kayla-work">Her work, in her own right</h2>
       <p>I first discovered Kayla G through Token’s <a href="https://www.youtube.com/watch?v=fMK43XDVvX4">Back Burner</a>, where the official video credits her for styling. Her solo recording and featured performance show two more distinct sides of her craft.</p>
