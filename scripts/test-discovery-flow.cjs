@@ -186,7 +186,7 @@ async function run(){
    assert.ok((await art.getAttribute('alt')).includes('Original illustrated design sheet'));
    assert.ok(await revival.getByText('Vertical slice:',{exact:true}).isVisible());
    assert.ok(await revival.getByText('Custom revival:',{exact:true}).isVisible());
-   assert.ok(await page.locator('#commercial-boundary').getByText(/no clearance from Stephen King/).isVisible());
+   assert.ok(await page.locator('aside[aria-labelledby=commercial-boundary]').getByText(/no clearance from Stephen King/).isVisible());
    assert.equal(await page.locator('article a[href="https://www.daddyslittlemortis.com/shop/dallas-xy"]').count(),0);
    assert.ok(await revival.getByRole('link',{name:'Creator Readiness gift kit and Spark'}).isVisible());
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'revival demo must reflow');
