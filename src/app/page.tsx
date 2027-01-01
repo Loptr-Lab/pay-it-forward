@@ -98,8 +98,8 @@ export default function Home() {
         <article className="route-card">
           <p className="eyebrow">FOUNDING STUDIO · GAMEXCEL</p>
           <h3>GameXcel.gg</h3>
-          <p>GameXcel offered Loptr Lab its first complimentary studio playtest and results report. DUET is our chosen first game. Help us learn how real players collaborate and where we can improve accessibility.</p>
-          <div className="hero-actions"><Link className="button primary" href="/playtest/">MEET GAMEXCEL &amp; LEARN MORE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
+          <p>GameXcel offered Loptr Lab a complimentary 30-player studio playtest and results report. DUET is our free guest demonstration; the proposed Mortis by Candlelight industry roundtable will help us decide what works and what needs improvement.</p>
+          <div className="hero-actions"><Link className="button primary" href="/playtest/#founding-roundtable">EXPLORE THE FOUNDING ROUNDTABLE ↗</Link><a className="button secondary" href="https://gamexcel.gg/">GAMEXCEL.GG ↗</a></div>
           <p>Formal playtest dates and registration are not yet announced.</p>
         </article>
       </section>
