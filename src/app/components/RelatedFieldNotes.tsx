@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "credit-is-not-proximity":["from-character-to-commerce","pass-the-mic","the-art-of-staying-independent"],
   "pixie-healthy-workspace":["from-prompt-to-proof","a-break-not-an-exit","the-science-of-wonder"],
   "liberty-and-justice-for-all":["mayhem-on-air-action-plan","hip-hop-lives-beyond-the-feed","who-defines-victory"],
   "a-name-is-not-a-monopoly":["there-can-be-more-than-one","your-pds-your-terms","who-gets-to-steer"],
@@ -23,7 +24,7 @@ const routes: Record<string,string[]> = {
   "fan-relationship":["fan-participation","atproto-music-discovery","catalog-is-not-dead"],
   "from-ghostwriter-to-shared-stage":["keeping-a-promise","pass-the-mic","when-the-audience-becomes-the-infrastructure"],
   "from-plan-b-to-plan-a":["touring-gap","build-the-experience-before-you-market","when-the-audience-becomes-the-infrastructure"],
-  "from-character-to-commerce":["one-billion-mission","nice-jacket-wheres-my-check","build-the-experience-before-you-market"],
+  "from-character-to-commerce":["credit-is-not-proximity","one-billion-mission","nice-jacket-wheres-my-check"],
   "from-prompt-to-proof":["pixie-healthy-workspace","pass-the-mic","one-billion-mission"],
   "from-the-floppy-disk-to-the-feed":["the-flip-side-of-mtv","catalog-is-not-dead","hip-hop-lives-beyond-the-feed"],
   "keeping-a-promise":["from-ghostwriter-to-shared-stage","label-services-and-creative-freedom","who-defines-victory"],

@@ -20,7 +20,7 @@ export default function Page() {
   return <main className="field-notes">
     <article className="editorial-article editorial-article-spaced">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]} />
-      <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 038 · CREATIVE SERVICE ORIGINS · <time dateTime="2026-12-25">DECEMBER 25, 2026</time></p>
+      <p className="eyebrow">PLAY IT FORWARD · FIELD NOTES 038 · CREATIVE SERVICE ORIGINS · <time dateTime="2026-12-25">DECEMBER 25, 2026</time> · UPDATED <time dateTime="2027-01-01">JANUARY 1, 2027</time></p>
       <h1 className="editorial-title-wide">FROM CHARACTER<br/><em>TO COMMERCE.</em></h1>
       <p className="editorial-lede-fluid">The Dallas XY experiment was our first AI-performer case study. The question was never simply whether we could make more merchandise. Could we turn a creative concept into a world people could enter, without making them buy their way in?</p>
       <p>This is a retrospective on Loptr Lab’s independent work, not a Reactor Economy profile. Dallas XY is an independent songwriter and music producer with a distinctive horror-themed on-screen persona. We do not represent the artist, claim ownership of his identity or designs, or assert that a collaboration was accepted. This was our first case study in an AI-assisted digital performer, not a claim that a machine rather than a human created every aspect of his work.</p>
