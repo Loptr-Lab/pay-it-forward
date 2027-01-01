@@ -169,15 +169,27 @@ async function run(){
    for(const id of ['sales-targets','artist-positioning','media-appearances','sample-download'])assert.equal(await page.locator('#'+id).count(),1,id);
 
    await visit('/field-notes/from-character-to-commerce/');
-   for(const id of ['dallas-artist','what-exists','rollout','game-expands-the-concept','homage-and-rights','service-origin'])assert.equal(await page.locator('#'+id).count(),1,id);
-   assert.equal(await page.locator('article figure img').count(),5);
+   for(const id of ['commercial-boundary','dallas-artist','what-exists','rollout','game-expands-the-concept','homage-and-rights','project-revival','service-origin'])assert.equal(await page.locator('#'+id).count(),1,id);
+   assert.equal(await page.locator('article figure img').count(),6);
    for(const source of ['ugc.production.linktr.ee','i.ytimg.com/vi/eBwec9gtuCI','ceo.loptrlab.com/sewers-and-shadows-bot/story-art/derry-arrival.webp']){
      const image=page.locator('article figure img[src*="'+source+'"]');
      assert.equal(await image.count(),1,source);
      assert.ok((await image.getAttribute('alt')).length>20,source+' must have descriptive alt text');
      assert.ok(await image.isVisible(),source);
    }
-   assert.ok(await page.getByRole('link',{name:'PLAY THE FREE SEWERS & SHADOWS DEMO'}).isVisible());
+   assert.ok(await page.getByRole('link',{name:'VIEW THE SEPARATE HISTORICAL FAN DEMO'}).isVisible());
+   const revival=page.locator('#project-revival');
+   assert.ok(await revival.isVisible());
+   const art=revival.locator('img[src="/images/tollkeeper-shadow-host.webp"]');
+   await art.scrollIntoViewIfNeeded();
+   await page.waitForFunction(()=>document.querySelector('#project-revival img')?.naturalWidth>0);
+   assert.ok((await art.getAttribute('alt')).includes('Original illustrated design sheet'));
+   assert.ok(await revival.getByText('Vertical slice:',{exact:true}).isVisible());
+   assert.ok(await revival.getByText('Custom revival:',{exact:true}).isVisible());
+   assert.ok(await page.locator('aside[aria-labelledby=commercial-boundary]').getByText(/no clearance from Stephen King/).isVisible());
+   assert.equal(await page.locator('article a[href="https://www.daddyslittlemortis.com/shop/dallas-xy"]').count(),0);
+   assert.ok(await revival.getByRole('link',{name:'Creator Readiness gift kit and Spark'}).isVisible());
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'revival demo must reflow');
    assert.equal(await page.locator('.reaction-series').count(),0);
    assert.ok(await page.locator('article a[href="/field-notes/one-billion-mission/#reactor-service-fees"]').first().isVisible());
    await visit('/field-notes/what-we-do-with-influence/');
