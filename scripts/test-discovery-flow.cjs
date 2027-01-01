@@ -118,6 +118,14 @@ async function run(){
 
    await visit('/field-notes/#site-search');
    await input.fill('Dallas XY'); await matches.getByRole('link',{name:'From Character to Commerce: The Dallas XY Experiment',exact:true}).waitFor();
+   const recent = page.locator('#recent-updates');
+   assert.equal(await recent.count(),1,'Recent public project links missing');
+   assert.equal(await recent.getByRole('link').count(),6);
+   assert.equal(await recent.getByRole('link',{name:/Credit Is Not Proximity/}).getAttribute('href'),'/field-notes/credit-is-not-proximity/');
+   await input.fill('KayKore'); await matches.getByRole('link',{name:'Credit Is Not Proximity',exact:true}).waitFor();
+   assert.equal(await recent.getByRole('link',{name:/Read the new project revival section/}).getAttribute('href'),'/field-notes/from-character-to-commerce/#project-revival');
+   await input.fill('Tollkeeper'); await matches.getByRole('link',{name:'Sewers & Shadows — Project Revival',exact:true}).waitFor();
+   assert.equal(await matches.getByRole('link',{name:'Sewers & Shadows — Project Revival',exact:true}).getAttribute('href'),'/field-notes/from-character-to-commerce/#project-revival');
    await input.fill('Croatia Ninth Key'); await matches.getByRole('link',{name:'Access Across Borders: Croatia to Ninth Key',exact:true}).waitFor();
    await input.fill('Kaepernick Know Your Rights'); await matches.getByRole('link',{name:'What We Do With Influence: Colin Kaepernick and Know Your Rights Camp',exact:true}).waitFor();
    await input.fill('Fate Condensed'); await matches.getByRole('link',{name:'Who Gets to Steer? Choosing an Open Rules Foundation',exact:true}).waitFor();
