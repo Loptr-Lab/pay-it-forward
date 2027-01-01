@@ -7,6 +7,7 @@ const groups = [
     { label: "Hello, Every Day · Bandcamp Friday", href: "/#event" },
     { label: "Build an Adventure", href: "/adventure/" },
     { label: "Host a Playtest or Gathering", href: "/playtest/#host" },
+    { label: "Founding Roundtable · Build Credits", href: "/playtest/#founding-roundtable" },
     { label: "Radio · Your Week on Air", href: "/radio/" },
     { label: "Ren · Road to Wembley", href: "/tour-resilience/london/#wembley-ticket-access" },
     { label: "NOT A TOY · Artist adventure", href: "/artists/not-a-toy/" },

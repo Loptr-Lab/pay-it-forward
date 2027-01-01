@@ -78,6 +78,8 @@ export const siteDestinations = [
   {title:"DEVOUR · VOILÀ × NOT A TOY",href:"/music/devour/",tag:"Music · featured collaboration",desc:"Official lyric film, artist discovery and listening routes."},
   {title:"Learn a Cover",href:"/music/learn-a-cover/",tag:"Music education · practice",desc:"Learn a cover and discover musical practice."},
   {title:"Community playtest · GameXcel · DUET",href:"/playtest/",tag:"Play · community",desc:"Playtest and community gathering resources."},
+  {title:"Gods of Mayhem founding roundtable",href:"/playtest/#founding-roundtable",tag:"Play · creators",desc:"Proposed professional review, audience learning, portable DLC and Kickstarter readiness."},
+  {title:"Build credits · Creative technology",href:"/playtest/#build-credits",tag:"Sources · training",desc:"Product teams, tool contributions and in-progress interoperability."},
   {title:"Press and Media",href:"/press/",tag:"Research · artist sources",desc:"Music press, interviews, accessible shows and artist credits."},
   {title:"Privacy and Data",href:"/privacy/",tag:"Transparency",desc:"Privacy and data choices."},
   {title:"Your Week on Air",href:"/radio/",tag:"Music · radio",desc:"Build a radio show and discover listening resources."},
