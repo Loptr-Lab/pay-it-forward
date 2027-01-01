@@ -10,6 +10,8 @@ const credits = [
   { title: "Playable prototypes", items: [
     { name: "Aura", href: "https://www.tryaura.dev/", role: "Browser-based playable Slices, asset import and iterative rules testing." },
     { name: "GameXcel", href: "https://gamexcel.gg/", role: "Complimentary Founding Studio Playtest Pass for up to 30 players and feedback tools. Hosted session pending." },
+    { name: "Blender", href: "https://www.blender.org/", role: "Proposed asset cleanup and transfer." },
+    { name: "UEFN", href: "https://dev.epicgames.com/documentation/en-us/fortnite/unreal-editor-for-fortnite-documentation", role: "Proposed island-editor handoff, with native engine implementation and import testing still ahead." },
   ]},
   { title: "Build and publish", items: [
     { name: "OpenAI ChatGPT & Codex", href: "https://openai.com/", role: "AI-assisted research, development, illustration and review under human creative direction." },
@@ -19,20 +21,18 @@ const credits = [
   { title: "Infrastructure and portability", items: [
     { name: "Railway", href: "https://railway.com/", role: "Companion hosting and recovery/export questions; the live upgrade remains separately gated." },
     { name: "Tangled", href: "https://tangled.org/", role: "AT Protocol source-control and mirror pathway; portability work in progress." },
+    { name: "Sifa", href: "https://sifa.id/", role: "Proposed consent-based professional evidence interoperability, not a confirmed production integration." },
   ]},
-  { title: "Learning and enterprise", items: [
+  { title: "Learning and audio creation", items: [
     { name: "Loptr Lab Training", href: "https://loptrlab.com/training/", role: "Free skills practice, accessibility-first QA, portfolio evidence and independent-work lessons." },
     { name: "PIXIE Creator OS", href: "https://ibloud.github.io/pixie-creator-os/", role: "Creator-side workstation and local-first production workflow." },
     { name: "Citizen DJ", href: "https://citizen-dj.labs.loc.gov/", role: "Audio-source research and sampling education in the wider Creator OS workflow." },
     { name: "Suno", href: "https://suno.com/", role: "Original composition experiments; rights and license review applies to each asset, and no soundtrack is cleared merely through tool use." },
-    { name: "AARP Foundation", href: "https://www.aarp.org/aarp-foundation/", role: "The founder credits an invitation that helped catalyze her continued learning and personal reinvention; no endorsement or funding relationship implied." },
   ]},
-  { title: "Next interfaces to explore", items: [
-    { name: "Sifa", href: "https://sifa.id/", role: "Proposed consent-based professional evidence interoperability, not a confirmed production integration." },
+  { title: "Community and distribution", items: [
     { name: "Streamplace", href: "https://stream.place/", role: "Proposed accessible discussion distribution; streaming remains subject to rehearsal and consent." },
+    { name: "AARP Foundation", href: "https://www.aarp.org/aarp-foundation/", role: "The founder credits an invitation that helped catalyze her continued learning and personal reinvention; no endorsement or funding relationship implied." },
     { name: "Squarespace", href: "https://www.squarespace.com/", role: "Draft service offerings; sales and bookings remain disabled pending legal readiness." },
-    { name: "Blender", href: "https://www.blender.org/", role: "Proposed asset cleanup and transfer." },
-    { name: "UEFN", href: "https://dev.epicgames.com/documentation/en-us/fortnite/unreal-editor-for-fortnite-documentation", role: "Proposed island-editor handoff, with native engine implementation and import testing still ahead." },
   ]},
 ];
 
@@ -52,6 +52,7 @@ export default function FoundingRoundtable() {
             <li>Discuss accessibility, production workflows, portable content, distribution and economics.</li>
             <li>Decide whether Kickstarter is appropriate now, whether the build needs revision, or whether to pause. Consider real costs, fulfillment and compensation.</li>
           </ol>
+          <p>We will not harvest or share a contact list. Visitors choose whether to learn, play, follow a creator or engage GameXcel directly. Paid specialist work requires a separate written scope and fair compensation.</p>
         </article>
         <article className="route-card">
           <figure className="editorial-media-figure">
@@ -60,7 +61,6 @@ export default function FoundingRoundtable() {
           </figure>
           <h3>Learn from the discussion.</h3>
           <p>We’re exploring a separately consented, captioned broadcast or recorded discussion for people learning to enter the games and creative-technology fields. Watching would not consume a GameXcel player seat. No live stream, registration, recording or appearance is confirmed.</p>
-          <p>We will not harvest or share a contact list. Visitors choose whether to learn, play, follow a creator or engage GameXcel directly. Paid specialist work requires a separate written scope and fair compensation.</p>
         </article>
       </div>
       <p className="route-note">No signup, purchase, automatic membership or obligation to participate. A public discussion will require a rights-cleared agenda, accessibility and host rehearsal, explicit consent and a confirmed production decision. A recording with captions and transcript is the fallback.</p>
