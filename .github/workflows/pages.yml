@@ -59,6 +59,12 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
+      - name: Checkout published commit for production verification
+        uses: actions/checkout@v4
+
+      - name: Verify public Field Notes and featured images
+        run: node scripts/verify-published-spotlight.mjs
+
       - name: Notify IndexNow about published pages
         env:
           INDEXNOW_KEY: a3a285cf09b84a3ba9128082e43c87b4

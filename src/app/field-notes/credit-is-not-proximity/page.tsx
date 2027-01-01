@@ -30,12 +30,53 @@ export default function Page() {
         <Image src={art} width={1672} height={941} alt={alt} unoptimized />
         <figcaption className="editorial-note">Her Story. Her Choice. Original AI-assisted editorial illustration under Loptr Lab’s creative direction. The anonymous silhouette is not a portrait or a reveal of the private concept.</figcaption>
       </figure>
-      <h2 id="look-at-the-work">Look at the work</h2>
-      <p>I first discovered Kayla G through Token’s <a href="https://www.youtube.com/watch?v=fMK43XDVvX4">Back Burner</a>. The official video credits her for styling. She also appears as the featured artist on <a href="https://www.youtube.com/watch?v=H1nMbfsN2h4">Let This Go</a>. Her own <a href="https://kaykore.com/">KayKore storefront</a> offers individually handmade and sewn items. Those are distinct creative and commercial contributions worth recognizing on their own terms.</p>
-      <div className="editorial-grid editorial-grid-cards">
-        <section className="editorial-card"><h3>Her work on its own terms</h3><p><a href="https://www.youtube.com/watch?v=JMwl0VkKKf4">Block That · Kayla G’s official solo video</a> (filmed by @Jyn.xtakesflicks; produced by kylanonline).</p><p><a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">Kayla G’s own artist profile and portrait</a>, linked from <a href="https://linktr.ee/kaykore">her official links</a>.</p></section>
-        <section className="editorial-card"><h3>Professional collaboration</h3><p><a href="https://www.youtube.com/watch?v=H1nMbfsN2h4">Let This Go · Token featuring Kayla G</a> (directed by Nic Violets). See both artists’ work on the official video page.</p><p>We link to the artist-owned sources and their credits rather than rehost their photographs or footage.</p></section>
+      <section id="look-at-the-work" aria-labelledby="kayla-profile-title" className="editorial-card editorial-card-spaced">
+        <div className="editorial-spotlight editorial-portrait-spotlight">
+          <div>
+            <p className="eyebrow">ARTIST SPOTLIGHT · KAYKORE</p>
+            <h2 id="kayla-profile-title">Meet Kayla G</h2>
+            <p>Kayla G is a recording artist, stylist and the creator behind KayKore. In her <a href="https://music.apple.com/us/artist/kayla-g/1677703445">Apple Music artist Q&amp;A</a>, she recalls writing songs as a child and describes KayKore as her own genre, combining vocal range, voice acting and energetic performance.</p>
+            <p>Her <a href="https://kaykore.com/">KayKore storefront</a> presents her individually handmade and sewn work. Discover her on <a href="https://linktr.ee/kaykore">her official channels</a> and explore what she creates independently.</p>
+          </div>
+          <figure className="editorial-spot-art" id="kayla-portrait">
+            <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL"><Image src="https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339" alt="Kayla G in her official artist portrait, wearing a dark top and camouflage cap, reaching for a payphone against a neon-green wall." width={640} height={640} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
+            <figcaption className="editorial-note">Kayla G’s public <a href="https://open.spotify.com/artist/70a2f8eEAvvtz3uLxq35CL">Spotify artist portrait</a>, linked from her own official channels. Photographer not credited in the profile.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <h2 id="kayla-work">Her work, in her own right</h2>
+      <p>I first discovered Kayla G through Token’s <a href="https://www.youtube.com/watch?v=fMK43XDVvX4">Back Burner</a>, where the official video credits her for styling. Her solo recording and featured performance show two more distinct sides of her craft.</p>
+      <div className="editorial-grid editorial-grid-cards" id="kayla-work-gallery">
+        <section className="editorial-card" aria-labelledby="kayla-solo-title">
+          <figure className="editorial-media-figure">
+            <a className="editorial-media-link" href="https://www.youtube.com/watch?v=JMwl0VkKKf4"><Image src="https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg" alt="Official Block That video thumbnail: Kayla G in a camouflage cap poses with her hands framing her face in a neon-lit room." width={1280} height={720} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
+            <figcaption className="editorial-note">Official artist-channel thumbnail. Filmed by @Jyn.xtakesflicks; produced by kylanonline.</figcaption>
+          </figure>
+          <p className="eyebrow">SOLO WORK · FEBRUARY 5, 2026</p>
+          <h3 id="kayla-solo-title">Block That</h3>
+          <p>Kayla G and kylanonline on her own release. <a href="https://music.apple.com/us/album/block-that-single/1870768398">Release credits and artist catalogue</a>.</p>
+          <a className="text-link" href="https://www.youtube.com/watch?v=JMwl0VkKKf4">Watch her official video ↗</a>
+        </section>
+        <section className="editorial-card" aria-labelledby="kayla-collab-title">
+          <figure className="editorial-media-figure">
+            <a className="editorial-media-link" href="https://www.youtube.com/watch?v=H1nMbfsN2h4"><Image src="https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg" alt="Official Let This Go video thumbnail: Token and Kayla G sit together on a sunlit grassy hillside in the filmed scene." width={1280} height={720} unoptimized loading="lazy" referrerPolicy="no-referrer" /></a>
+            <figcaption className="editorial-note">Official Token-channel thumbnail featuring both artists. Directed by Nic Violets.</figcaption>
+          </figure>
+          <p className="eyebrow">COLLABORATION · NOVEMBER 19, 2026</p>
+          <h3 id="kayla-collab-title">Let This Go</h3>
+          <p>Token featuring Kayla G. <a href="https://music.apple.com/us/album/let-this-go-feat-kayla-g-single/6831251282">Official single listing and artist credit</a>.</p>
+          <a className="text-link" href="https://www.youtube.com/watch?v=H1nMbfsN2h4">Watch their official video ↗</a>
+        </section>
       </div>
+      <section className="editorial-card editorial-card-spaced" aria-labelledby="kayla-press-title" id="kayla-press">
+        <h2 id="kayla-press-title">In her words &amp; in the press</h2>
+        <ul>
+          <li><a href="https://music.apple.com/us/artist/kayla-g/1677703445">Apple Music · In the artist’s words</a> — read Kayla’s own account of her musical beginnings, her genre and creative ambitions.</li>
+          <li><a href="https://www.bostonuncut.com/token-salem-marblehead-rapper-im-leaving-soon-let-this-go-kayla-g-artist-feature/">Boston Uncut · Token Is Closing Out 2026 on a High</a> (November 27, 2026) — independent coverage of the new release, identifying Kayla as the featured artist. This is coverage of their collaboration, not a standalone Kayla interview.</li>
+          <li><a href="https://hiphop.ragnet.co.jp/latest-hiphop-songs/14">RAG Music · recent international hip-hop selections</a> (Japanese) — editorial coverage of their collaboration.</li>
+        </ul>
+        <p className="editorial-note">These source-linked images are artist/profile and official video previews; they load from the original media hosts. All rights remain with their owners. No video or audio plays here, and no artist endorsement is implied.</p>
+      </section>
       <h2 id="gift-not-gateway">A gift, not a gateway</h2>
       <p>Her work impressed us enough to send her a private creative-development kit, free of charge, with editable production guidance, suggested pricing and rights resources. She can use it, adapt it, work with someone else or decline. No reply is required. Saying no, or saying nothing, carries no penalty and does not diminish our respect for her work.</p>
       <p>The private concept is hers to consider. It is not a released product, approved portrayal or endorsement. We will not reveal the character without her agreement.</p>

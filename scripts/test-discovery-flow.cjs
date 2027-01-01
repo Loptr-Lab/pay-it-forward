@@ -123,6 +123,17 @@ async function run(){
    assert.equal(await recent.getByRole('link').count(),6);
    assert.equal(await recent.getByRole('link',{name:/Credit Is Not Proximity/}).getAttribute('href'),'/field-notes/credit-is-not-proximity/');
    await input.fill('KayKore'); await matches.getByRole('link',{name:'Credit Is Not Proximity',exact:true}).waitFor();
+   await visit('/field-notes/credit-is-not-proximity/');
+   const portrait = page.locator('#kayla-portrait img');
+   assert.equal(await portrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');
+   assert.equal(await portrait.getAttribute('width'),'640'); assert.equal(await portrait.getAttribute('height'),'640');
+   const gallery = page.locator('#kayla-work-gallery');
+   const photos=await gallery.locator('img').evaluateAll(els=>els.map(e=>[e.getAttribute('width'),e.getAttribute('height'),e.getAttribute('src')]));
+   assert.deepEqual(photos,[['1280','720','https://i.ytimg.com/vi/JMwl0VkKKf4/maxresdefault.jpg'],['1280','720','https://i.ytimg.com/vi/H1nMbfsN2h4/maxresdefault.jpg']]);
+   assert.equal(await page.locator('#kayla-press li').count(),3);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),`Kayla artist spotlight overflow ${width}/${zoom}`);
+   assert.equal(await page.locator('main iframe').count(),0,'No autoplay or embedded music');
+   await visit('/field-notes/#site-search');
    assert.equal(await recent.getByRole('link',{name:/Read the new project revival section/}).getAttribute('href'),'/field-notes/from-character-to-commerce/#project-revival');
    await input.fill('Tollkeeper'); await matches.getByRole('link',{name:'Sewers & Shadows — Project Revival',exact:true}).waitFor();
    assert.equal(await matches.getByRole('link',{name:'Sewers & Shadows — Project Revival',exact:true}).getAttribute('href'),'/field-notes/from-character-to-commerce/#project-revival');
