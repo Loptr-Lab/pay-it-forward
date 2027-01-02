@@ -150,6 +150,21 @@ async function run(){
      assert.ok(spread.width>=1050,'desktop should have a full editorial spread');
      assert.ok(portrait.x>=copy.x+copy.width&&portrait.width>=280,'Sterling portrait should sit beside the narration at desktop scale');
    }
+   assert.equal(await page.locator('#career-gallery img').count(),4);
+   assert.equal(await page.getByRole('link',{name:'Support Doechii’s work'}).getAttribute('href'),'https://www.iamdoechii.com/');
+   const journey=page.locator('#journey');
+   await journey.getByRole('button',{name:/Begin in 2022/}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/2022/);
+   await journey.getByRole('button',{name:/Continue to 2024/}).click();
+   await journey.getByRole('button',{name:/Continue to 2025/}).click();
+   await journey.getByRole('button',{name:/Continue to 2026/}).click();
+   await journey.getByRole('button',{name:/Continue to 2027/}).click();
+   await journey.getByRole('button',{name:/Choose a five-minute action/}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/15 for 5/);
+   await journey.getByRole('button',{name:'Previous stop'}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/2027/);
+   await journey.getByRole('button',{name:'Restart journey'}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/Sterling/);
    assert.equal(await page.locator('#rights').count(),1);
    const kitDownload=page.getByRole('link',{name:'Download the character kit (PDF)'});
    assert.equal(await kitDownload.getAttribute('href'),'/downloads/all-hail-the-swamp-princess.pdf');

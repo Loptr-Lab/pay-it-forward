@@ -1,4 +1,7 @@
 import Image from "next/image";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import MilestoneJourney from "./journey";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
@@ -21,6 +24,21 @@ export const metadata: Metadata = definePageMetadata({
 });
 
 export default function Page(){
+  const source=readFileSync(join(process.cwd(),"src/app/field-notes/all-hail-the-swamp-princess/milestones.ink"),"utf8");
+  const [entry,...knots]=source.trim().split(/^=== (\w+) ===\n/gm);
+  const start=entry.trim().match(/^-> (\w+)$/)?.[1];
+  const scenes:Record<string,{title:string;text:string;choices:{label:string;next:string}[]}>= {};
+  for(let i=0;i<knots.length;i+=2){
+    const [title,text,...lines]=knots[i+1].trim().split("\n");
+    const choices=lines.flatMap(line=>{
+      if(line==="-> END")return [];
+      const choice=line.match(/^\* \[(.+)\] -> (\w+)$/);
+      if(!choice)throw new Error("Unsupported milestone Ink line: "+line);
+      return [{label:choice[1],next:choice[2]}];
+    });
+    scenes[knots[i]]={title,text,choices};
+  }
+  if(!start||!scenes[start]||Object.values(scenes).some(scene=>scene.choices.some(choice=>!scenes[choice.next])))throw new Error("Unresolved milestone Ink divert");
   return <main className="field-notes">
     <article className="editorial-article editorial-article-spaced editorial-spread">
       <Breadcrumbs items={[{label:"Home",href:"/"},{label:"Field Notes",href:"/field-notes/"},{label:title,href:path}]} />
@@ -31,7 +49,7 @@ export default function Page(){
         <Image src={art} width={1672} height={941} alt={alt} unoptimized />
         <figcaption className="editorial-note">Original fictional character concept, human-directed and AI-assisted by Loptr Lab. Not a portrait of Doechii or an authorized depiction.</figcaption>
       </figure>
-      <p><a className="button primary" href="#character-kit">Explore the character kit</a></p>
+      <div className="pilot-actions"><a className="button primary" href="#15-for-5">15 for 5 · Choose your action</a><a className="button secondary" href="#journey">Walk through her career</a><a className="button secondary" href="#character-kit">Explore the character kit</a></div>
       <section className="editorial-card editorial-card-spaced" aria-labelledby="sterling-welcome">
         <p className="eyebrow">A WORD FROM STERLING · CLUB COTTON</p>
         <h2 id="sterling-welcome">Come on in, darling.</h2>
@@ -48,20 +66,42 @@ export default function Page(){
       <p>Our work is not a reproduction of that label. It is an invitation to reclaim the honor of our own ancestry: making, teaching and preserving cultural memory, with the wearer’s comfort and autonomy at the center. Couture is a discipline, not a test of a person’s worth.</p>
       <section className="editorial-card editorial-card-spaced" aria-labelledby="the-artist"><div className="editorial-spotlight editorial-feature-spread"><div><h2 id="the-artist">Doechii, in her own right</h2>
       <p>Doechii earned the <a href="https://www.grammy.com/awards/categories/best-rap-album/2025/">2025 GRAMMY for Best Rap Album</a> for <em>Alligator Bites Never Heal</em>. In her <a href="https://www.grammy.com/news/2025-grammys-first-time-winners-sabrina-carpenter-chappell-roan/">acceptance speech</a>, she addressed the limiting stereotypes Black women encounter. The work and the achievement are hers. She does not need anyone else to speak on her behalf.</p><p><a className="button secondary" href="https://www.iamdoechii.com/">Explore Doechii’s official website and music</a></p><p><a href="https://www.umusicpub.com/us/artists/doechii">Official publishing artist profile</a> · <a href="https://www.youtube.com/@doechii">Official artist channel</a></p></div><figure className="editorial-spot-art"><a href="https://newsroom.spotify.com/2022-10-13/doechii-our-newest-us-radar-artist-brings-a-piece-of-florida-to-her-fans/"><Image src="https://storage.googleapis.com/pr-newsroom-wp/1/2022/10/Doechii-RADAR.jpeg" width={1440} height={1440} alt="Doechii sitting in a red theater seat wearing a striped ensemble with a sculptural ivory bodice and silver chains." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">Doechii’s 2022 RADAR editorial portrait, sourced from <a href="https://newsroom.spotify.com/2022-10-13/doechii-our-newest-us-radar-artist-brings-a-piece-of-florida-to-her-fans/">Spotify Newsroom</a>. All image rights remain with their owners; not included in the downloadable kit.</figcaption></figure></div></section>
-      <div className="editorial-grid editorial-grid-cards">
-        <section className="editorial-card editorial-card-spaced">
-          <h3>Fashion as storytelling</h3>
-          <p>Her <a href="https://www.vogue.com/slideshow/doechii-tour-style">Vogue tour-style interview</a> explores scholarly styling and credits stylist Sam Woolf; her <a href="https://www.vogue.com/article/doechii-glastonbury-vivienne-westwood-outfits">Glastonbury wardrobe</a> recognizes the work of Vivienne Westwood. We celebrate the artistry of the designers, stylists and ateliers alongside the performer.</p>
-        </section>
-        <section className="editorial-card editorial-card-spaced">
-          <h3>She has already entered gaming</h3>
-          <p><a href="https://newsroom.spotify.com/2022-10-13/doechii-our-newest-us-radar-artist-brings-a-piece-of-florida-to-her-fans/">Spotify’s 2022 RADAR announcement</a> records Doechii’s Swamp in Roblox’s Spotify Island. We respect that existing world; our original concept is neither a replica nor a continuation of it.</p>
-        </section>
-        <section className="editorial-card editorial-card-spaced">
-          <h3>Music meets the runway</h3>
-          <p><a href="https://www.20thcenturystudios.com/movies/the-devil-wears-prada-2">The Devil Wears Prada 2</a> credits Doechii and Lady Gaga’s “Runway.” <a href="https://thewaltdisneycompany.com/news/disney-movie-marketing/">Disney’s campaign recap</a> documents fashion, publishing and physical experiences alongside the film. A precedent for connecting media and lived culture, not a prediction of our own sales.</p>
-        </section>
-      </div>
+      <section id="career-gallery" aria-labelledby="career-gallery-title">
+        <p className="eyebrow">THE ARTIST’S PUBLIC RECORD · 2022–2027</p>
+        <h2 id="career-gallery-title">See the work. Honor the makers.</h2>
+        <div className="editorial-grid editorial-grid-cards">
+          <section className="editorial-card editorial-card-spaced">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://newsroom.spotify.com/2022-09-21/heres-your-first-look-at-planet-hip-hop-spotify-islands-latest-experience-on-roblox/"><Image src="https://storage.googleapis.com/pr-newsroom-wp/1/2022/09/PHH_16x9_5.jpg" width={1920} height={1080} alt="A Roblox avatar looks toward a portrait of Doechii framed in the green swamp environment." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2022 · Spotify Newsroom, Planet Hip-Hop on Roblox.</figcaption></figure>
+            <h3>Her own world</h3><p><a href="https://newsroom.spotify.com/2022-10-13/doechii-our-newest-us-radar-artist-brings-a-piece-of-florida-to-her-fans/">Spotify RADAR</a> introduced Doechii’s Swamp, inspired by her Florida roots. Our original concept is not a replica or sequel to her world.</p>
+          </section>
+          <section className="editorial-card editorial-card-spaced">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/doechii-2026-grammys"><Image src="https://assets.vogue.com/photos/6980fbf7557690a8cafb21f1/16:9/w_1280,c_limit/2259542821" width={1280} height={720} alt="Doechii smiling and holding her golden gramophone in the 2026 GRAMMY press room." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2026 · Jeff Kravitz/FilmMagic, via Vogue.</figcaption></figure>
+            <h3>Best Music Video</h3><p>The <a href="https://www.grammy.com/artists/doechii/57882/">Recording Academy’s artist record</a> credits her 2026 win for “Anxiety.” Vogue documents her Roberto Cavalli and Givenchy looks.</p>
+          </section>
+        </div>
+        <div className="editorial-grid editorial-grid-cards">
+          <section className="editorial-card editorial-card-spaced">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/doechii-tour-style"><Image src="https://assets.vogue.com/photos/673794b8f6399981b883822f/master/w_1024,c_limit/3882.jpg" width={1024} height={1536} alt="Doechii in a navy pinstripe AKNVAS suit, photographed standing with her hands loosely clasped." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2024 · David Jaelin, via Vogue. Atlanta tour look.</figcaption></figure>
+            <h3>Fashion as storytelling</h3><p>Her <a href="https://www.vogue.com/slideshow/doechii-tour-style">tour-style interview</a> explores scholarly styling with Sam Woolf. Her <a href="https://www.vogue.com/article/doechii-glastonbury-vivienne-westwood-outfits">Glastonbury wardrobe</a> recognizes Vivienne Westwood.</p>
+          </section>
+          <section className="editorial-card editorial-card-spaced">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/final-fitting-doechii-grammys-2025"><Image src="https://assets.vogue.com/photos/67a0f9bb3d0b3ad1426d6f50/2:3/w_1600,c_limit/2197320894" width={1600} height={2400} alt="Doechii accepts the 2025 GRAMMY in a custom gray Thom Browne jacket and dramatic tailored trousers." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2025 · Johnny Nunez/Getty Images, via Vogue. Best Rap Album acceptance.</figcaption></figure>
+            <h3>Best Rap Album</h3><p><a href="https://www.grammy.com/awards/categories/best-rap-album/2025/">Alligator Bites Never Heal</a> earned the 2025 award. <a href="https://www.vogue.com/slideshow/final-fitting-doechii-grammys-2025">Vogue’s final fitting</a> shows the craft of her four custom Thom Browne looks, not a commercially licensed design for our kit.</p>
+          </section>
+        </div>
+        <p className="editorial-note">Images are source-hosted editorial references linking to their owners’ original coverage. All rights remain with those owners. None of these photographs or game assets are included in the downloadable character kit.</p>
+        <h3>2027 · Music meets the runway</h3>
+        <p>Her <a href="https://www.grammy.com/artists/doechii/57882/">four 2027 GRAMMY nominations</a> include “Runway” with Lady Gaga and “girl, get up.” featuring SZA. <a href="https://www.20thcenturystudios.com/movies/the-devil-wears-prada-2">The Devil Wears Prada 2</a> credits the soundtrack collaboration. <a href="https://thewaltdisneycompany.com/news/disney-movie-marketing/">Disney’s campaign recap</a> shows the potential of film, fashion and physical experiences working together. Nominations are not wins.</p>
+      </section>
+      <MilestoneJourney start={start} scenes={scenes}/>
+      <section id="15-for-5" className="editorial-card editorial-card-spaced" aria-labelledby="swamp-action-title">
+        <p className="eyebrow">PLAY IT FORWARD · WELCOME TO THE REVOLUTION</p>
+        <div className="editorial-spotlight editorial-feature-spread"><div>
+          <h2 id="swamp-action-title">15 for 5 · The next five minutes are yours.</h2>
+          <p>Take fifteen seconds to choose one thing: listen to Doechii on her official channels, discover a maker whose work you admire, or share a credited article about her actual accomplishments. You can also rest or simply leave. No timer, payment, pledge, sign-up or obligation to post.</p>
+          <div className="pilot-actions"><a className="button primary" href="https://www.iamdoechii.com/">Support Doechii’s work</a><a className="button secondary" href="https://www.vogue.com/slideshow/doechii-tour-style">Learn about her collaborators</a><Link className="button secondary" href="/#15-for-5">Join the free 15 for 5 campaign</Link></div>
+        </div><figure className="editorial-spot-art"><Image src="/campaign/15-for-5.png" width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs." unoptimized loading="lazy"/><figcaption className="editorial-note">The free Play It Forward action card.</figcaption></figure></div>
+      </section>
       <section id="character-kit" className="editorial-card editorial-card-spaced" aria-labelledby="kit-title">
         <p className="eyebrow">VIOLET’S HOUSE OF GOOD FORM · ORIGINAL CONCEPT</p>
         <h2 id="kit-title">The Scholar-Commander</h2>
