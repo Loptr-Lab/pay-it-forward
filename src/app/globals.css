@@ -835,7 +835,7 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
   overflow-wrap:anywhere;
 }
 .editorial-video-load:focus-visible { outline-offset:4px; }
-.editorial-media-figure > .button { margin-block:.75rem; }
+.editorial-media-figure > .button { margin-block:.75rem; }\n/* Optional editorial media should not overwhelm an adjacent text or portrait. */\n.editorial-video-compact { width:min(100%,24rem); margin-inline:0; }\n.editorial-video-compact .music-video-frame { width:100%; }
 
 /* Keep the adventure tool compact beside the editorial spec concept, without shrinking controls. */
 .adventure-builder-section.builder-with-spec { grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); align-items:start; gap:clamp(24px,4vw,56px); }
