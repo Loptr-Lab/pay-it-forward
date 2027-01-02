@@ -31,6 +31,7 @@ export default function Page(){
         <Image src={art} width={1672} height={941} alt={alt} unoptimized />
         <figcaption className="editorial-note">Original fictional character concept, human-directed and AI-assisted by Loptr Lab. Not a portrait of Doechii or an authorized depiction.</figcaption>
       </figure>
+      <p><a className="button primary" href="#character-kit">Explore the character kit</a></p>
       <section className="editorial-card editorial-card-spaced" aria-labelledby="sterling-welcome">
         <p className="eyebrow">A WORD FROM STERLING · CLUB COTTON</p>
         <h2 id="sterling-welcome">Come on in, darling.</h2>
@@ -78,6 +79,17 @@ export default function Page(){
       <h2 id="positive-change">The next generation deserves better</h2>
       <p>The history of Ivy Park underscores the distinction between ownership and operational independence. In 2018, <a href="https://find-and-update.company-information.service.gov.uk/company/02317752/filing-history/MzI0Mzk4MjYwOGFkaXF6a2N4/document#page=37">Topshop’s filed accounts</a> record a $7 million transfer of the venture’s Ivy Park intellectual property to Parkwood. The <a href="https://www.prnewswire.com/news-releases/adidas-and-beyonce-announce-iconic-partnership-300824775.html">2019 Adidas partnership announcement</a> acknowledged Beyoncé’s ownership. A partner’s distribution capacity is valuable, but it should not become the only way an artist can manufacture or reach customers. Our proposed agreements would address ownership, source files, inventory, distribution and a practical exit before launch.</p>
       <p>Our invitation to artists, studios, makers and fashion professionals is practical: pay the person who does the work; credit the source; design the garment around the wearer; let each person choose what they share; and review results before expanding production. Make the means of creating and earning more accessible, not more conditional. That is how we intend to support positive change.</p>
+      <section className="editorial-card editorial-card-spaced" aria-labelledby="brand-commitments">
+        <h3 id="brand-commitments">Good form for brand decision-makers</h3>
+        <ol>
+          <li><strong>Know whom you serve.</strong> State your purpose and intended community plainly. Do not borrow a culture’s visibility while offering its people inferior service.</li>
+          <li><strong>Design with, not merely for.</strong> Pay representative wearers and makers to test comfort, movement, fit, sizing, repair and accessibility. Publish what changed in response.</li>
+          <li><strong>Protect the craft.</strong> Name and compensate designers, patternmakers, seamstresses, stylists and production artists. Preserve their credits and agreed rights through distribution.</li>
+          <li><strong>Make the business terms honorable.</strong> Agree in writing on ownership, minimum guarantees, source materials, revenue reporting, inventory, returns and an exit that leaves each creator free to operate.</li>
+          <li><strong>Show your work.</strong> Measure fit-related returns, customer satisfaction, on-time payment, accessible participation and repeat purchases. If a promise cannot be kept, disclose it and fix the service before another campaign.</li>
+        </ol>
+        <p>A brand need not be everything to everyone. Be honest about what you can do, serve the people you invite with distinction, and allow them to choose freely.</p>
+      </section>
       <p><a href="https://ceo.loptrlab.com/ecosystem/projects/deaths-daughter/#armoury">Explore the Armoury and Death’s Daughter development roadmap.</a> <Link href="/creator-readiness/">See the general Creator Readiness pathway.</Link></p>
       <section id="rights" className="editorial-card editorial-card-spaced" aria-labelledby="rights-title">
         <h2 id="rights-title">A dedication, not a commercial license</h2>
