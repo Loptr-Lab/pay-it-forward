@@ -139,7 +139,7 @@ async function run(){
    await input.fill('Doechii'); await matches.getByRole('link',{name:'All Hail the Swamp Princess',exact:true}).waitFor();
    await visit('/field-notes/all-hail-the-swamp-princess/');
    assert.equal(await page.locator('#sterling-welcome').count(),1);
-   const sterlingPortrait=page.locator('#sterling-introduction img');
+   const sterlingPortrait=page.locator('#sterling-introduction > figure img');
    assert.equal(await sterlingPortrait.getAttribute('src'),'/images/club-cotton-sterling-portrait.webp');
    await sterlingPortrait.scrollIntoViewIfNeeded();
    assert.deepEqual(await sterlingPortrait.evaluate(async img=>{await img.decode();return [img.naturalWidth,img.naturalHeight]}),[1024,1536]);
