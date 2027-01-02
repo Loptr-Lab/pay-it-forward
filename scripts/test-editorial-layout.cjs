@@ -34,6 +34,32 @@ async function run() {
         assert.ok(typography.body >= 20*zoom/100 && typography.bodyLine >= 1.55, label + " body " + JSON.stringify(typography));
         assert.ok(typography.titleFits && typography.bodyFits, label + " text overflow");
         assert.equal(typography.styles,1,label+" shared stylesheet");
+        if(path === "/field-notes/all-hail-the-swamp-princess/"){
+          const arrangement = await page.evaluate(() => {
+            const kit=document.querySelector("#character-kit");
+            const grid=kit.querySelector(".editorial-feature-spread");
+            const spot=document.querySelector("#15-for-5 .editorial-spotlight-balanced");
+            const copy=spot.querySelector("div"), art=spot.querySelector("figure");
+            const c=copy.getBoundingClientRect(), a=art.getBoundingClientRect();
+            return {
+              columns:getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+              centered:Math.abs((a.top+a.height/2)-(c.top+c.height/2)),
+              sideBySide:a.left>=c.right-2,
+              overflow:document.documentElement.scrollWidth>innerWidth+2,
+              clipped:[...kit.querySelectorAll("h3,p,li,a")].filter(el=>el.clientWidth>0&&el.scrollWidth>el.clientWidth+2).length,
+              download:kit.querySelector('a[download]')?.getAttribute("href"),
+              buttonsOutsideCopy:!!document.querySelector("#15-for-5 > .pilot-actions"),
+              copyParagraphs:copy.querySelectorAll("p").length
+            };
+          });
+          assert.ok(!arrangement.overflow && !arrangement.clipped,label+" kit reflow");
+          assert.equal(arrangement.download,"/downloads/all-hail-the-swamp-princess.pdf");
+          assert.equal(arrangement.copyParagraphs,2);
+          assert.ok(arrangement.buttonsOutsideCopy);
+          if(arrangement.sideBySide)assert.ok(arrangement.centered<2,label+" centered campaign artwork");
+          if(width>=1024 && zoom===100)assert.equal(arrangement.columns,2,label+" broad kit composition");
+          if(width===390 || zoom===200&&width<=820)assert.equal(arrangement.columns,1,label+" stacked kit composition");
+        }
         if(path === "/field-notes/"){
           await page.locator(".editorial-spot-art img").scrollIntoViewIfNeeded();
           await page.waitForFunction(() => document.querySelector(".editorial-spot-art img")?.naturalWidth > 0);

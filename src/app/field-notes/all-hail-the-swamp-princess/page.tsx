@@ -132,11 +132,12 @@ export default function Page(){
       </section>
       <section id="15-for-5" className="editorial-card editorial-card-spaced" aria-labelledby="swamp-action-title">
         <p className="eyebrow">PLAY IT FORWARD · WELCOME TO THE REVOLUTION</p>
-        <div className="editorial-spotlight editorial-feature-spread"><div>
+        <div className="editorial-spotlight editorial-feature-spread editorial-spotlight-balanced"><div>
           <h2 id="swamp-action-title">15 for 5 · The next five minutes are yours.</h2>
-          <p>Take fifteen seconds to choose one thing: listen to Doechii on her official channels, discover a maker whose work you admire, or share a credited article about her actual accomplishments. If you choose to purchase music, the Capitol Store lists physical releases and Qobuz offers digital downloads. Prices and availability are set by the sellers. You can also rest or simply leave. No timer, required payment, pledge, sign-up or obligation to post.</p>
-          <div className="pilot-actions"><a className="button primary" href="https://shop.capitolmusic.com/collections/doechii">Purchase her music · Capitol Store</a><a className="button secondary" href="https://www.qobuz.com/us-en/album/alligator-bites-never-heal-doechii/pisgp8ehfuiyb">Buy Alligator Bites Never Heal digitally</a><a className="button secondary" href="https://www.iamdoechii.com/">Explore her official channels</a><a className="button secondary" href="https://www.vogue.com/slideshow/doechii-tour-style">Learn about her collaborators</a><Link className="button secondary" href="/#15-for-5">Join the free 15 for 5 campaign</Link></div>
+          <p>Take fifteen seconds to choose one thing: listen to Doechii on her official channels, discover a maker whose work you admire, or share a credited article about her actual accomplishments.</p><p>If you choose to purchase music, the Capitol Store lists physical releases and Qobuz offers digital downloads. Prices and availability are set by the sellers. You can also rest or simply leave. No timer, required payment, pledge, sign-up or obligation to post.</p>
+
         </div><figure className="editorial-spot-art"><Image src="/campaign/2027/15-for-5.png" width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs." unoptimized loading="lazy"/><figcaption className="editorial-note">The free Play It Forward action card.</figcaption></figure></div>
+        <div className="pilot-actions"><a className="button primary" href="https://shop.capitolmusic.com/collections/doechii">Purchase her music · Capitol Store</a><a className="button secondary" href="https://www.qobuz.com/us-en/album/alligator-bites-never-heal-doechii/pisgp8ehfuiyb">Buy Alligator Bites Never Heal digitally</a><a className="button secondary" href="https://www.iamdoechii.com/">Explore her official channels</a><a className="button secondary" href="https://www.vogue.com/slideshow/doechii-tour-style">Learn about her collaborators</a><Link className="button secondary" href="/#15-for-5">Join the free 15 for 5 campaign</Link></div>
       </section>
       <section id="character-kit" className="editorial-card editorial-card-spaced" aria-labelledby="kit-title">
         <p className="eyebrow">VIOLET’S HOUSE OF GOOD FORM · ORIGINAL CONCEPT</p>
@@ -146,13 +147,21 @@ export default function Page(){
           <Image src="/images/swamp-princess-character-sheet.webp" width={1672} height={941} alt="Original Scholar-Commander wardrobe reference with front, profile and back views, embroidered fabric details and dispatch folio." unoptimized loading="lazy"/>
           <figcaption className="editorial-note">Illustrative wardrobe development only, not a fitted, manufactured or licensed product. Original design interpretation by Loptr Lab.</figcaption>
         </figure>
-        <h3>Cut for a life in motion</h3>
-        <p>Soft woven olive and charcoal, ivory collar, warm brass and oxblood detail; removable shoulder mantle, pleated cargo trousers, real pockets and stable footwear. The proposed Dispatch Folio is a non-weapon prop for creative briefs and optional local notes. No prototype engineering or fit testing has been completed.</p>
-        <h3>Four proposed moments of play</h3>
-        <ol><li>Arrival: Sterling welcomes the guest into the Reed Assembly.</li><li>Study: research credited sources and distinguish inspiration from permission.</li><li>Fit: explore garment ease, articulation and access in a visual or text alternative, without body measurements.</li><li>Dispatch: create a personal brief, export locally if desired and leave freely.</li></ol>
-        <p>Concept stage only. A playable build, physical garment, accessory, teaser and native accessibility testing are proposed, not completed.</p>
-        <p><a className="button primary" href={download} download>Download the character kit (PDF)</a></p>
-        <p className="editorial-note">The full reading version is on this page. No account, purchase, tracking form or attachment exchange is required.</p>
+        <div className="editorial-feature-spread editorial-followup">
+          <div>
+            <h3>Cut for a life in motion</h3>
+            <p>Soft woven olive and charcoal, ivory collar, warm brass and oxblood detail; removable shoulder mantle, pleated cargo trousers, real pockets and stable footwear. The proposed Dispatch Folio is a non-weapon prop for creative briefs and optional local notes. No prototype engineering or fit testing has been completed.</p>
+            <p>Concept stage only. A playable build, physical garment, accessory, teaser and native accessibility testing are proposed, not completed.</p>
+          </div>
+          <div>
+            <h3>Four proposed moments of play</h3>
+            <ol><li>Arrival: Sterling welcomes the guest into the Reed Assembly.</li><li>Study: research credited sources and distinguish inspiration from permission.</li><li>Fit: explore garment ease, articulation and access in a visual or text alternative, without body measurements.</li><li>Dispatch: create a personal brief, export locally if desired and leave freely.</li></ol>
+          </div>
+        </div>
+        <div className="editorial-feature-spread">
+          <div><p><a className="button primary" href={download} download>Download the character kit (PDF)</a></p></div>
+          <div><p className="editorial-note">The full reading version is on this page. No account, purchase, tracking form or attachment exchange is required.</p></div>
+        </div>
       </section>
       <h2 id="positive-change">The next generation deserves better</h2>
       <p>The history of Ivy Park underscores the distinction between ownership and operational independence. In 2018, <a href="https://find-and-update.company-information.service.gov.uk/company/02317752/filing-history/MzI0Mzk4MjYwOGFkaXF6a2N4/document#page=37">Topshop’s filed accounts</a> record a $7 million transfer of the venture’s Ivy Park intellectual property to Parkwood. The <a href="https://www.prnewswire.com/news-releases/adidas-and-beyonce-announce-iconic-partnership-300824775.html">2019 Adidas partnership announcement</a> acknowledged Beyoncé’s ownership. A partner’s distribution capacity is valuable, but it should not become the only way an artist can manufacture or reach customers. Our proposed agreements would address ownership, source files, inventory, distribution and a practical exit before launch.</p>
