@@ -139,6 +139,17 @@ async function run(){
    await input.fill('Doechii'); await matches.getByRole('link',{name:'All Hail the Swamp Princess',exact:true}).waitFor();
    await visit('/field-notes/all-hail-the-swamp-princess/');
    assert.equal(await page.locator('#sterling-welcome').count(),1);
+   const sterlingPortrait=page.locator('#sterling-introduction img');
+   assert.equal(await sterlingPortrait.getAttribute('src'),'/images/club-cotton-sterling-portrait.webp');
+   await sterlingPortrait.scrollIntoViewIfNeeded();
+   assert.deepEqual(await sterlingPortrait.evaluate(async img=>{await img.decode();return [img.naturalWidth,img.naturalHeight]}),[1024,1536]);
+   if(width>=1280&&zoom===100){
+     const spread=await page.locator('article.editorial-spread').boundingBox();
+     const copy=await page.locator('#sterling-introduction > div').boundingBox();
+     const portrait=await sterlingPortrait.boundingBox();
+     assert.ok(spread.width>=1050,'desktop should have a full editorial spread');
+     assert.ok(portrait.x>=copy.x+copy.width&&portrait.width>=280,'Sterling portrait should sit beside the narration at desktop scale');
+   }
    assert.equal(await page.locator('#rights').count(),1);
    const kitDownload=page.getByRole('link',{name:'Download the character kit (PDF)'});
    assert.equal(await kitDownload.getAttribute('href'),'/downloads/all-hail-the-swamp-princess.pdf');
