@@ -4,6 +4,7 @@ const site = SITE_ORIGIN;
 // Historical GUIDs remain stable so existing subscribers do not receive older entries as new.
 const legacyGuidOrigin = "https://loptr-lab.github.io/pay-it-forward";
 const entries = [
+{"title":"All Hail the Swamp Princess","path":"/field-notes/all-hail-the-swamp-princess/","description":"Club Cotton honors Doechii’s artistry, family lineage and original artist-led character design.","pubDate":"Sat, 02 Jan 2027 09:45:00 GMT","currentGuid":true},
 {"title":"Credit Is Not Proximity","path":"/field-notes/credit-is-not-proximity/","description":"Recognizing independent creative professionals, a private no-obligation gift, and a reusable method paid forward to EVEN.","pubDate":"Fri, 01 Jan 2027 12:25:00 GMT","currentGuid":true},
 {"title":"A Workspace Worth Working In: The PIXIE Reviewer Case Study","path":"/field-notes/pixie-healthy-workspace/","description":"Four independent technology creators illustrate how a hypothetical sponsor could fund accessible workspace testing around actual utility rather than audience size alone.","pubDate":"Thu, 31 Dec 2026 14:58:00 GMT","currentGuid":true},
 {"title":"Liberty and Justice for All: From Noise to Care","path":"/field-notes/liberty-and-justice-for-all/","description":"A documented USO-inspired example of accessible entertainment, independent media and veterans’ dignity; Break the Grid’s playable status and next voluntary test.","pubDate":"Tue, 29 Dec 2026 13:07:00 GMT","currentGuid":true},

@@ -136,6 +136,65 @@ async function run(){
    assert.equal(await recent.getByRole('link').count(),6);
    assert.equal(await recent.getByRole('link',{name:/Credit Is Not Proximity/}).getAttribute('href'),'/field-notes/credit-is-not-proximity/');
    await input.fill('KayKore'); await matches.getByRole('link',{name:'Credit Is Not Proximity',exact:true}).waitFor();
+   await input.fill('Doechii'); await matches.getByRole('link',{name:'All Hail the Swamp Princess',exact:true}).waitFor();
+   await visit('/field-notes/all-hail-the-swamp-princess/');
+   assert.equal(await page.locator('#sterling-welcome').count(),1);
+   const sterlingPortrait=page.locator('#sterling-introduction > figure img');
+   assert.equal(await sterlingPortrait.getAttribute('src'),'/images/club-cotton-sterling-portrait.webp');
+   await sterlingPortrait.scrollIntoViewIfNeeded();
+   assert.deepEqual(await sterlingPortrait.evaluate(async img=>{await img.decode();return [img.naturalWidth,img.naturalHeight]}),[1024,1536]);
+   if(width>=1280&&zoom===100){
+     const spread=await page.locator('article.editorial-spread').boundingBox();
+     const copy=await page.locator('#sterling-introduction > div').boundingBox();
+     const portrait=await sterlingPortrait.boundingBox();
+     assert.ok(spread.width>=1050,'desktop should have a full editorial spread');
+     assert.ok(portrait.x>=copy.x+copy.width&&portrait.width>=280,'Sterling portrait should sit beside the narration at desktop scale');
+   }
+   assert.equal(await page.locator('#career-gallery img').count(),4);
+   assert.equal(await page.getByRole('link',{name:'Purchase her music · Capitol Store'}).getAttribute('href'),'https://shop.capitolmusic.com/collections/doechii');
+   assert.equal(await page.locator('#collaborations h3').count(),6);
+   assert.equal(await page.locator('#reaction-accountability li').count(),4);
+   for(const [selector,id] of [['#sterling-introduction','lZaHvDpctPU'],['#collaborations','AcIqoSLeATs']]){
+     const external=page.locator(selector+' [data-official-video="'+id+'"]');
+     assert.equal(await external.count(),1);
+     if(width>=1280&&zoom===100){const frame=await external.locator(".music-video-frame").boundingBox();assert.ok(frame.width<=385&&frame.width>=300,"Compact player at desktop width");}
+     const trigger=external.getByRole('button',{name:/Load /});
+     assert.equal(await trigger.locator('img').getAttribute('src'),'https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg');
+     assert.equal(await external.locator('iframe').count(),0);
+     await trigger.click();
+     assert.equal(await external.locator('iframe').getAttribute('src'),'https://www.youtube-nocookie.com/embed/'+id);
+     await external.getByRole('button',{name:'Close external video'}).click();
+     assert.equal(await external.locator('iframe').count(),0);
+     assert.ok(await trigger.evaluate(el=>el===document.activeElement));
+   }
+   if(width>=1280&&zoom===100){
+     const pair=await page.locator('#collaborations .editorial-card').all();
+     assert.equal(pair.length,6);
+     const penultimate=await pair[4].boundingBox(),last=await pair[5].boundingBox();
+     assert.ok(Math.abs(penultimate.y-last.y)<=2&&last.x>penultimate.x,'Last collaboration and Nosebleeds share a balanced desktop row');
+   }
+   const journey=page.locator('#journey');
+   await journey.getByRole('button',{name:/Begin in 2022/}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/2022/);
+   await journey.getByRole('button',{name:/Continue to 2024/}).click();
+   await journey.getByRole('button',{name:/Continue to 2025/}).click();
+   await journey.getByRole('button',{name:/Continue to 2026/}).click();
+   await journey.getByRole('button',{name:/Continue to 2027/}).click();
+   await journey.getByRole('button',{name:/Choose a five-minute action/}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/15 for 5/);
+   await journey.getByRole('button',{name:'Previous stop'}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/2027/);
+   await journey.getByRole('button',{name:'Restart journey'}).click();
+   assert.match(await journey.locator('#journey-scene-title').innerText(),/Sterling/);
+   assert.equal(await page.locator('#rights').count(),1);
+   const kitDownload=page.getByRole('link',{name:'Download the character kit (PDF)'});
+   assert.equal(await kitDownload.getAttribute('href'),'/downloads/all-hail-the-swamp-princess.pdf');
+   assert.notEqual(await kitDownload.getAttribute('download'),null);
+   assert.ok((await page.request.get(origin+'/downloads/all-hail-the-swamp-princess.pdf')).ok());
+   for (const pic of await page.locator('article img[src^="/images/swamp-princess-"]').all()){
+     await pic.scrollIntoViewIfNeeded(); await pic.evaluate(img=>img.decode());
+   }
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
    await visit('/field-notes/credit-is-not-proximity/');
    const kaylaPortrait = page.locator('#kayla-portrait img');
    assert.equal(await kaylaPortrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');

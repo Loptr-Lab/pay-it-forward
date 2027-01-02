@@ -389,6 +389,31 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 .editorial-resource-lede { max-width: 760px; line-height: 1.7; color: var(--text); }
 .editorial-article { max-width: 900px; margin: auto; padding: 5vw; }
 .editorial-article-spaced { padding: clamp(28px,6vw,80px) 5vw; }
+/* Visual editorial features use a wider composition without sacrificing
+   readable prose or the normal narrow article measure. */
+.editorial-article.editorial-spread {
+  width: 100%;
+  max-width: 78rem;
+  padding-inline: clamp(1rem, 3.5vw, 2.5rem);
+}
+.editorial-spread > p:not(.eyebrow) { max-inline-size: 76ch; }
+.editorial-spread .editorial-card > p:not(.eyebrow),
+.editorial-spread .editorial-card > ol,
+.editorial-spread .editorial-card > ul { max-inline-size: 76ch; }
+.editorial-feature-spread {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  align-items: start;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+.editorial-feature-spread > .editorial-spot-art {
+  width: min(100%, 24rem);
+  max-width: 100%;
+  justify-self: center;
+  text-align: start;
+}
+.editorial-feature-spread > div > :first-child { margin-block-start: 0; }
+
 .editorial-table-scroll { overflow-x: auto; }
 .editorial-table-cell { padding: 10px; border-bottom: 1px solid var(--line); }
 .editorial-table { width: 100%; border-collapse: collapse; text-align: left; }
@@ -811,6 +836,9 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
 }
 .editorial-video-load:focus-visible { outline-offset:4px; }
 .editorial-media-figure > .button { margin-block:.75rem; }
+/* Optional editorial media should not overwhelm an adjacent text or portrait. */
+.editorial-video-compact { width:min(100%,24rem); margin-inline:0; }
+.editorial-video-compact .music-video-frame { width:100%; }
 
 /* Keep the adventure tool compact beside the editorial spec concept, without shrinking controls. */
 .adventure-builder-section.builder-with-spec { grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); align-items:start; gap:clamp(24px,4vw,56px); }
