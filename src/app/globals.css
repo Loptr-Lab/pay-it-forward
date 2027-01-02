@@ -413,6 +413,20 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
   text-align: start;
 }
 .editorial-feature-spread > div > :first-child { margin-block-start: 0; }
+/* Long editorial passages and lists can use the full feature shell. The
+   reading measure stays comfortable in each column and stacks at large text. */
+.editorial-spread .editorial-reading-flow {
+  max-inline-size: none;
+  columns: 2 24rem;
+  column-gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin-block: 1rem 1.25rem;
+}
+.editorial-reading-flow > p { break-inside: avoid; margin-block: 0 1em; }
+.editorial-reading-flow > li { break-inside: avoid; margin-block: 0 .65em; }
+.editorial-article .editorial-reading-flow > li + li { margin-block-start: 0; }
+.editorial-spread .editorial-card > :is(ol, ul).editorial-reading-flow { max-inline-size: none; padding-inline-start: 1.5em; }
+.editorial-spread .editorial-card > .editorial-reading-close { max-inline-size: none; }
+
 
 .editorial-table-scroll { overflow-x: auto; }
 .editorial-table-cell { padding: 10px; border-bottom: 1px solid var(--line); }
@@ -773,6 +787,7 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
   align-items:start;
 }
 .editorial-spotlight > * { min-width:0; }
+.editorial-spotlight.editorial-spotlight-balanced { align-items:center; }
 .editorial-spot-art { margin:0; width:min(100%,17rem); justify-self:end; text-align:right; }
 .editorial-spot-art img { display:block; width:100%; height:auto; }
 /* Portrait-led feature: keep the photo beside the introduction at tablet
