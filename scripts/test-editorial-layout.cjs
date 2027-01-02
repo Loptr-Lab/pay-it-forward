@@ -38,7 +38,7 @@ async function run() {
           const arrangement = await page.evaluate(() => {
             const kit=document.querySelector("#character-kit");
             const grid=kit.querySelector(".editorial-feature-spread");
-            const spot=document.querySelector("#15-for-5 .editorial-spotlight-balanced");
+            const spot=document.getElementById("15-for-5").querySelector(".editorial-spotlight-balanced");
             const copy=spot.querySelector("div"), art=spot.querySelector("figure");
             const c=copy.getBoundingClientRect(), a=art.getBoundingClientRect();
             return {
@@ -48,7 +48,7 @@ async function run() {
               overflow:document.documentElement.scrollWidth>innerWidth+2,
               clipped:[...kit.querySelectorAll("h3,p,li,a")].filter(el=>el.clientWidth>0&&el.scrollWidth>el.clientWidth+2).length,
               download:kit.querySelector('a[download]')?.getAttribute("href"),
-              buttonsOutsideCopy:!!document.querySelector("#15-for-5 > .pilot-actions"),
+              buttonsOutsideCopy:!!document.getElementById("15-for-5").querySelector(":scope > .pilot-actions"),
               copyParagraphs:copy.querySelectorAll("p").length
             };
           });
