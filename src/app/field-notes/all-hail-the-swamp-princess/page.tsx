@@ -69,16 +69,10 @@ export default function Page(){
       <section id="career-gallery" aria-labelledby="career-gallery-title">
         <p className="eyebrow">THE ARTIST’S PUBLIC RECORD · 2022–2027</p>
         <h2 id="career-gallery-title">See the work. Honor the makers.</h2>
-        <div className="editorial-grid editorial-grid-cards">
-          <section className="editorial-card editorial-card-spaced">
-            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://newsroom.spotify.com/2022-09-21/heres-your-first-look-at-planet-hip-hop-spotify-islands-latest-experience-on-roblox/"><Image src="https://storage.googleapis.com/pr-newsroom-wp/1/2022/09/PHH_16x9_5.jpg" width={1920} height={1080} alt="A Roblox avatar looks toward a portrait of Doechii framed in the green swamp environment." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2022 · Spotify Newsroom, Planet Hip-Hop on Roblox.</figcaption></figure>
+        <section className="editorial-card editorial-card-spaced"><div className="editorial-spotlight">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://newsroom.spotify.com/2022-09-21/heres-your-first-look-at-planet-hip-hop-spotify-islands-latest-experience-on-roblox/"><Image src="https://storage.googleapis.com/pr-newsroom-wp/1/2022/09/PHH_16x9_5.jpg" width={1920} height={1080} alt="A Roblox avatar looks toward a portrait of Doechii framed in the green swamp environment." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2022 · Spotify Newsroom, Planet Hip-Hop on Roblox.</figcaption></figure><div>
             <h3>Her own world</h3><p><a href="https://newsroom.spotify.com/2022-10-13/doechii-our-newest-us-radar-artist-brings-a-piece-of-florida-to-her-fans/">Spotify RADAR</a> introduced Doechii’s Swamp, inspired by her Florida roots. Our original concept is not a replica or sequel to her world.</p>
-          </section>
-          <section className="editorial-card editorial-card-spaced">
-            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/doechii-2026-grammys"><Image src="https://assets.vogue.com/photos/6980fbf7557690a8cafb21f1/16:9/w_1280,c_limit/2259542821" width={1280} height={720} alt="Doechii smiling and holding her golden gramophone in the 2026 GRAMMY press room." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2026 · Jeff Kravitz/FilmMagic, via Vogue.</figcaption></figure>
-            <h3>Best Music Video</h3><p>The <a href="https://www.grammy.com/artists/doechii/57882/">Recording Academy’s artist record</a> credits her 2026 win for “Anxiety.” Vogue documents her Roberto Cavalli and Givenchy looks.</p>
-          </section>
-        </div>
+          </div></div></section>
         <div className="editorial-grid editorial-grid-cards">
           <section className="editorial-card editorial-card-spaced">
             <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/doechii-tour-style"><Image src="https://assets.vogue.com/photos/673794b8f6399981b883822f/master/w_1024,c_limit/3882.jpg" width={1024} height={1536} alt="Doechii in a navy pinstripe AKNVAS suit, photographed standing with her hands loosely clasped." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2024 · David Jaelin, via Vogue. Atlanta tour look.</figcaption></figure>
@@ -89,6 +83,10 @@ export default function Page(){
             <h3>Best Rap Album</h3><p><a href="https://www.grammy.com/awards/categories/best-rap-album/2025/">Alligator Bites Never Heal</a> earned the 2025 award. <a href="https://www.vogue.com/slideshow/final-fitting-doechii-grammys-2025">Vogue’s final fitting</a> shows the craft of her four custom Thom Browne looks, not a commercially licensed design for our kit.</p>
           </section>
         </div>
+        <section className="editorial-card editorial-card-spaced"><div className="editorial-spotlight">
+            <figure className="editorial-media-figure"><a className="editorial-media-link" href="https://www.vogue.com/slideshow/doechii-2026-grammys"><Image src="https://assets.vogue.com/photos/6980fbf7557690a8cafb21f1/16:9/w_1280,c_limit/2259542821" width={1280} height={720} alt="Doechii smiling and holding her golden gramophone in the 2026 GRAMMY press room." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">2026 · Jeff Kravitz/FilmMagic, via Vogue.</figcaption></figure><div>
+            <h3>Best Music Video</h3><p>The <a href="https://www.grammy.com/artists/doechii/57882/">Recording Academy’s artist record</a> credits her 2026 win for “Anxiety.” Vogue documents her Roberto Cavalli and Givenchy looks.</p>
+          </div></div></section>
         <p className="editorial-note">Images are source-hosted editorial references linking to their owners’ original coverage. All rights remain with those owners. None of these photographs or game assets are included in the downloadable character kit.</p>
         <h3>2027 · Music meets the runway</h3>
         <p>Her <a href="https://www.grammy.com/artists/doechii/57882/">four 2027 GRAMMY nominations</a> include “Runway” with Lady Gaga and “girl, get up.” featuring SZA. <a href="https://www.20thcenturystudios.com/movies/the-devil-wears-prada-2">The Devil Wears Prada 2</a> credits the soundtrack collaboration. <a href="https://thewaltdisneycompany.com/news/disney-movie-marketing/">Disney’s campaign recap</a> shows the potential of film, fashion and physical experiences working together. Nominations are not wins.</p>
@@ -100,7 +98,7 @@ export default function Page(){
           <h2 id="swamp-action-title">15 for 5 · The next five minutes are yours.</h2>
           <p>Take fifteen seconds to choose one thing: listen to Doechii on her official channels, discover a maker whose work you admire, or share a credited article about her actual accomplishments. You can also rest or simply leave. No timer, payment, pledge, sign-up or obligation to post.</p>
           <div className="pilot-actions"><a className="button primary" href="https://www.iamdoechii.com/">Support Doechii’s work</a><a className="button secondary" href="https://www.vogue.com/slideshow/doechii-tour-style">Learn about her collaborators</a><Link className="button secondary" href="/#15-for-5">Join the free 15 for 5 campaign</Link></div>
-        </div><figure className="editorial-spot-art"><Image src="/campaign/15-for-5.png" width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs." unoptimized loading="lazy"/><figcaption className="editorial-note">The free Play It Forward action card.</figcaption></figure></div>
+        </div><figure className="editorial-spot-art"><Image src="/campaign/2027/15-for-5.png" width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs." unoptimized loading="lazy"/><figcaption className="editorial-note">The free Play It Forward action card.</figcaption></figure></div>
       </section>
       <section id="character-kit" className="editorial-card editorial-card-spaced" aria-labelledby="kit-title">
         <p className="eyebrow">VIOLET’S HOUSE OF GOOD FORM · ORIGINAL CONCEPT</p>
