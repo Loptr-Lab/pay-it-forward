@@ -152,8 +152,26 @@ async function run(){
    }
    assert.equal(await page.locator('#career-gallery img').count(),4);
    assert.equal(await page.getByRole('link',{name:'Purchase her music · Capitol Store'}).getAttribute('href'),'https://shop.capitolmusic.com/collections/doechii');
-   assert.equal(await page.locator('#collaborations h3').count(),5);
+   assert.equal(await page.locator('#collaborations h3').count(),6);
    assert.equal(await page.locator('#reaction-accountability li').count(),4);
+   for(const [selector,id] of [['#sterling-introduction','lZaHvDpctPU'],['#collaborations','AcIqoSLeATs']]){
+     const external=page.locator(selector+' [data-official-video="'+id+'"]');
+     assert.equal(await external.count(),1);
+     const trigger=external.getByRole('button',{name:/Load /});
+     assert.equal(await trigger.locator('img').getAttribute('src'),'https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg');
+     assert.equal(await external.locator('iframe').count(),0);
+     await trigger.click();
+     assert.equal(await external.locator('iframe').getAttribute('src'),'https://www.youtube-nocookie.com/embed/'+id);
+     await external.getByRole('button',{name:'Close external video'}).click();
+     assert.equal(await external.locator('iframe').count(),0);
+     assert.ok(await trigger.evaluate(el=>el===document.activeElement));
+   }
+   if(width>=1280&&zoom===100){
+     const pair=await page.locator('#collaborations .editorial-card').all();
+     assert.equal(pair.length,6);
+     const penultimate=await pair[4].boundingBox(),last=await pair[5].boundingBox();
+     assert.ok(Math.abs(penultimate.y-last.y)<=2&&last.x>penultimate.x,'Last collaboration and Nosebleeds share a balanced desktop row');
+   }
    const journey=page.locator('#journey');
    await journey.getByRole('button',{name:/Begin in 2022/}).click();
    assert.match(await journey.locator('#journey-scene-title').innerText(),/2022/);

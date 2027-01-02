@@ -2,6 +2,7 @@ import Image from "next/image";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import MilestoneJourney from "./journey";
+import OfficialArtistVideo from "../../components/OfficialArtistVideo";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SITE_ORIGIN, definePageMetadata } from "@/lib/site-metadata";
@@ -56,8 +57,9 @@ export default function Page(){
         <div className="editorial-spotlight editorial-feature-spread" id="sterling-introduction"><div>
         <p>Before you admire the dress, remember the hands that made it. Before you ask a young woman to prove she belongs, ask whether the door was ever built wide enough for her to enter. The women who came before us did not pass down their wisdom so we could spend another generation exchanging our dignity for admission.</p>
         <p>Here at Club Cotton, we remember who we are. We honor the work, pay the maker, fit the garment to the person and leave the next guest a little more room than we found. We have not gathered to point fingers at yesterday. We have gathered to decide what tomorrow deserves.</p>
-        </div><figure className="editorial-spot-art"><Image src="/images/club-cotton-sterling-portrait.webp" width={1024} height={1536} alt="Sterling, a smiling older Black woman with silver curls, gold earrings, a plum scarf and cream lapel embroidered with cotton flowers." unoptimized/><figcaption className="editorial-note">Sterling, concierge of <a href="https://ceo.loptrlab.com/showreel/#club-cotton">Club Cotton</a>. Original character artwork; creative direction by Dominique Devereaux, AI-assisted illustration.</figcaption></figure></div>
         <p>Now, let me introduce a woman whose work speaks for itself. All hail the Swamp Princess.</p>
+        <OfficialArtistVideo videoId="lZaHvDpctPU" title="BULLFROG | Swamp Sessions" caption="2024 · The Swamp Sessions. A confident, uncompromising early performance, before the Best Rap Album award."/>
+        </div><figure className="editorial-spot-art"><Image src="/images/club-cotton-sterling-portrait.webp" width={1024} height={1536} alt="Sterling, a smiling older Black woman with silver curls, gold earrings, a plum scarf and cream lapel embroidered with cotton flowers." unoptimized/><figcaption className="editorial-note">Sterling, concierge of <a href="https://ceo.loptrlab.com/showreel/#club-cotton">Club Cotton</a>. Original character artwork; creative direction by Dominique Devereaux, AI-assisted illustration.</figcaption></figure></div>
         <p className="editorial-note">Original fictional narration by Sterling, the Club Cotton concierge; not words attributed to Doechii.</p>
       </section>
       <h2 id="lineage">The house that remembers</h2>
@@ -96,12 +98,13 @@ export default function Page(){
         <p className="eyebrow">INFLUENCE WITHOUT BORDERS · CREDIT THE COLLABORATORS</p>
         <h2 id="collaborations-title">Her reach crosses genres</h2>
         <p>Doechii’s creative range is documented in released collaborations, not a hypothetical marketing opportunity. Explore these five routes into her work:</p>
-        <div className="editorial-grid editorial-grid-cards">
-          <section className="editorial-card"><h3>R&amp;B · SZA</h3><p><a href="https://www.universalmusic.ca/2022/07/22/doechii-and-sza-join-forces-for-a-mesmerizing-new-version-of-persuasive/">“Persuasive” (2022)</a> and <a href="https://www.grammy.com/songs/girl-get-up/">“girl, get up.”</a> connect rap, R&amp;B and the voices of two independent artists.</p><p><a href="https://www.qobuz.com/us-en/album/persuasive-sza-doechii/xdlcrro0jnwgc">Buy the digital single on Qobuz</a>.</p></section>
+        <div className="editorial-spotlight editorial-feature-spread">
+          <section className="editorial-card"><h3>R&amp;B · SZA</h3><p><a href="https://www.universalmusic.ca/2022/07/22/doechii-and-sza-join-forces-for-a-mesmerizing-new-version-of-persuasive/">“Persuasive” (2022)</a> and <a href="https://www.grammy.com/songs/girl-get-up/">“girl, get up.”</a> connect rap, R&amp;B and the voices of two distinct artists.</p><p><a href="https://www.qobuz.com/us-en/album/persuasive-sza-doechii/xdlcrro0jnwgc">Buy the digital single on Qobuz</a>.</p></section>
           <section className="editorial-card"><h3>Club and electronic music · JT and KAYTRANADA</h3><p><a href="https://www.universalmusic.ca/2024/05/31/doechii-drops-alter-ego-swamp-mix-pack-featuring-remixes-by-kaytranada-precious-and-von-boch/">“Alter Ego (Swamp Mix)” (2024)</a> moves from Eurodance-inspired rap into a set of distinct DJ remixes.</p><p><a href="https://www.beatport.com/release/alter-ego-swamp-mix/5351228">Purchase the remix pack on Beatport</a>.</p></section>
           <section className="editorial-card"><h3>Pop · Katy Perry</h3><p><a href="https://www.universalmusic.ca/2024/09/20/katy-perrys-new-studio-album-143-is-out-today/">“I’m His, He’s Mine” (2024)</a> brings Doechii into club-pop and a shared performance at the VMAs.</p></section>
           <section className="editorial-card"><h3>Global pop and K-pop · JENNIE</h3><p><a href="https://www.sonymusic.ca/press_release/28432">“ExtraL” (2025)</a> is a collaboration with the BLACKPINK member on her solo project <em>Ruby</em>.</p><p><a href="https://www.qobuz.com/us-en/album/extral-jennie-doechii/r9tgobw165b4b">Buy the single on Qobuz</a>.</p></section>
           <section className="editorial-card"><h3>Film and dance-pop · Lady Gaga</h3><p><a href="https://www.grammy.com/artists/doechii/57882/">“Runway” (2026)</a> links pop, cinema and fashion; the two artists received 2027 GRAMMY nominations for the collaboration.</p><p><a href="https://www.qobuz.com/us-en/album/runway-lady-gaga-doechii/ylpaoxy0qbdc2">Buy the single on Qobuz</a>.</p></section>
+          <section className="editorial-card"><h3>Nosebleeds · the victory lap</h3><OfficialArtistVideo videoId="AcIqoSLeATs" title="Nosebleeds (official audio)" caption="2025 · Released in celebration of her Best Rap Album GRAMMY. From Swamp Sessions to a moment of vindication, on her own terms."/></section>
         </div>
         <p>Dominique’s <a href="https://bsky.app/profile/ibloud.xyz/post/3lcnz764i6s2e">December 2024 reflection on Doechii’s NPR Tiny Desk concert</a> predates the awards and much of the later commentary. The work was worth recognizing before the industry’s accolades.</p>
       </section>
