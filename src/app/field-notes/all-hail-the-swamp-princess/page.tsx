@@ -120,6 +120,16 @@ export default function Page(){
         <p>Our founder questioned how online communities respond to disrespect toward women in music in a <a href="https://bsky.app/profile/ibloud.xyz/post/3mbtxunrlnk2c">January 7, 2026 Blacksky post</a>. Her separate <a href="https://bsky.app/profile/ibloud.xyz/post/3mbkm7hosos2k">January 3 reference to Shuri in <em>Black Panther: Wakanda Forever</em></a> uses fictional storytelling to reflect on responding to hostility. These are personal perspectives, not proof of any coordinated campaign or allegations made by commentators.</p>
         <p>Criticism of art is legitimate. Degrading a person, repeating unsupported claims or encouraging retaliation is not necessary to critique the work. We can support artists and music journalism by paying for music, crediting the people who make it, checking sources, and choosing not to reward abuse with engagement. We do not ask anyone to target or harass another person.</p>
       </section>
+      <section id="sterling-mind-your-manners" className="editorial-card editorial-card-spaced" aria-labelledby="sterling-manners-title">
+        <p className="eyebrow">RADIO CLUB COTTON · A NOTE FROM STERLING</p>
+        <div className="editorial-spotlight editorial-feature-spread"><div>
+          <h2 id="sterling-manners-title">Mind Your Manners, darling.</h2>
+          <p>There is room at this table for disagreement. There is no need to take away someone’s dignity to make a point. Let the work speak, give credit where it is due, and leave the door open for the next guest.</p>
+          <p>Sent with love and graciousness,<br/>Sterling.</p>
+          <p><a className="button secondary" href="https://suno.com/s/6daF9ezWhe0FJmn9">Listen to Mind Your Manners (Doechii Remix) on Suno</a></p>
+          <p className="editorial-note">An independent, AI-assisted Club Cotton dedication by IBLoud_IVXX, hosted on Suno. Not an official remix, recording, collaboration or endorsement by Doechii. Sharing the original listening link; no audio file is reproduced or offered for sale here.</p>
+        </div><figure className="editorial-spot-art"><a className="editorial-media-link" href="https://suno.com/s/6daF9ezWhe0FJmn9"><Image src="https://cdn2.suno.ai/image_large_8e0ba230-0fc7-42d9-8d2e-a36c93c5ebea.jpeg" width={1024} height={1024} alt="Cover artwork for Sterling’s Mind Your Manners dedication." unoptimized loading="lazy" referrerPolicy="no-referrer"/></a><figcaption className="editorial-note">Cover artwork from IBLoud_IVXX’s Suno release.</figcaption></figure></div>
+      </section>
       <section id="15-for-5" className="editorial-card editorial-card-spaced" aria-labelledby="swamp-action-title">
         <p className="eyebrow">PLAY IT FORWARD · WELCOME TO THE REVOLUTION</p>
         <div className="editorial-spotlight editorial-feature-spread"><div>
