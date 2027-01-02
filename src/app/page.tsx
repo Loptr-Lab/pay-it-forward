@@ -49,17 +49,23 @@ export default function Home() {
           </div>
           <p>With gratitude to Whoopi Goldberg, Billy Crystal, the late Robin Williams, and the performers, crews, organizers and volunteers who made room for others. An independent tribute and invitation; no endorsement or affiliation is implied.</p>
           <a className="text-link" href="#your-first-15">The wisdom in the room · our inspiration <span aria-hidden="true">↓</span></a>
-          <aside className="route-card" id="purple-heart-awareness" aria-labelledby="purple-heart-awareness-title">
-            <p className="eyebrow">PUBLIC SERVICE · LISTEN FIRST</p>
-            <h3 id="purple-heart-awareness-title">Stand with those who served.</h3>
-            <p>Military families deserve to be heard. Explore the documented overdraft findings, how to request a fee review and survivor records, and independent sources of support.</p>
-            <a className="text-link" href="https://www.daddyslittlemortis.com/#military-family-accountability">Read the free public-service guide <span aria-hidden="true">↗</span></a>
-            <p>No purchase, signup or obligation to share.</p>
-          </aside>
         </div>
         <figure className="wembley-feature-art">
           <Image src={`${campaignPath}/15-for-5.png`} width={1080} height={1350} alt="15 for 5. Fifteen seconds to choose, five minutes for you. One person can change a life. Theirs. Welcome to the Revolution." />
           <figcaption>Choose something that feels like you. No sign-up, purchase or obligation to share.</figcaption>
+        </figure>
+        <aside className="route-card" id="purple-heart-awareness" aria-labelledby="purple-heart-awareness-title">
+          <p className="eyebrow">PUBLIC SERVICE · LISTEN FIRST</p>
+          <h3 id="purple-heart-awareness-title">Stand with those who served.</h3>
+          <p>Military families deserve to be heard. Explore the documented overdraft findings, how to request a fee review and survivor records, and independent sources of support.</p>
+          <a className="text-link" href="https://www.daddyslittlemortis.com/#military-family-accountability">Read the free public-service guide <span aria-hidden="true">↗</span></a>
+          <p>No purchase, signup or obligation to share.</p>
+        </aside>
+        <figure className="wembley-feature-art" id="purple-heart-history">
+          <a href="https://history.army.mil/Research/Reference-Topics/Purple-Heart/">
+            <Image src="https://upload.wikimedia.org/wikipedia/commons/1/19/The_Purple_Heart.jpg" width={1000} height={1505} alt="A Purple Heart medal cradled in two open hands, its purple ribbon and gold-edged heart visible." loading="lazy" unoptimized referrerPolicy="no-referrer" />
+          </a>
+          <figcaption><a className="text-link" href="https://history.army.mil/Research/Reference-Topics/Purple-Heart/">The Purple Heart: from 1782 to today <span aria-hidden="true">↗</span></a><br />Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Purple_Heart.jpg">Lance Cpl. Sarah M. Hickey, U.S. Marine Corps (2004, public domain)</a>. Historical reference; no endorsement.</figcaption>
         </figure>
       </section>
 
