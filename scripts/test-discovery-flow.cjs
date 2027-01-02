@@ -156,7 +156,8 @@ async function run(){
    assert.equal(await page.locator('#reaction-accountability li').count(),4);
    for(const [selector,id] of [['#sterling-introduction','lZaHvDpctPU'],['#collaborations','AcIqoSLeATs']]){
      const external=page.locator(selector+' [data-official-video="'+id+'"]');
-     assert.equal(await external.count(),1);\n     if(width>=1280&&zoom===100){const frame=await external.locator(".music-video-frame").boundingBox();assert.ok(frame.width<=385&&frame.width>=300,"Compact player at desktop width");}
+     assert.equal(await external.count(),1);
+     if(width>=1280&&zoom===100){const frame=await external.locator(".music-video-frame").boundingBox();assert.ok(frame.width<=385&&frame.width>=300,"Compact player at desktop width");}
      const trigger=external.getByRole('button',{name:/Load /});
      assert.equal(await trigger.locator('img').getAttribute('src'),'https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg');
      assert.equal(await external.locator('iframe').count(),0);
