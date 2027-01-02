@@ -4,6 +4,7 @@ import { posts } from "@/lib/discovery-index";
 // Editorial recommendations, keyed to the existing canonical Field Notes index.
 // These links are deliberately curated, not based on visitor tracking.
 const routes: Record<string,string[]> = {
+  "all-hail-the-swamp-princess":["credit-is-not-proximity","from-character-to-commerce","nice-jacket-wheres-my-check"],
   "credit-is-not-proximity":["from-character-to-commerce","pass-the-mic","the-art-of-staying-independent"],
   "pixie-healthy-workspace":["from-prompt-to-proof","a-break-not-an-exit","the-science-of-wonder"],
   "liberty-and-justice-for-all":["mayhem-on-air-action-plan","hip-hop-lives-beyond-the-feed","who-defines-victory"],

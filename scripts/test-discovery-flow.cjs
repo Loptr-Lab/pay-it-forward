@@ -136,6 +136,18 @@ async function run(){
    assert.equal(await recent.getByRole('link').count(),6);
    assert.equal(await recent.getByRole('link',{name:/Credit Is Not Proximity/}).getAttribute('href'),'/field-notes/credit-is-not-proximity/');
    await input.fill('KayKore'); await matches.getByRole('link',{name:'Credit Is Not Proximity',exact:true}).waitFor();
+   await input.fill('Doechii'); await matches.getByRole('link',{name:'All Hail the Swamp Princess',exact:true}).waitFor();
+   await visit('/field-notes/all-hail-the-swamp-princess/');
+   assert.equal(await page.locator('#sterling-welcome').count(),1);
+   assert.equal(await page.locator('#rights').count(),1);
+   const kitDownload=page.getByRole('link',{name:'Download the character kit (PDF)'});
+   assert.equal(await kitDownload.getAttribute('href'),'/downloads/all-hail-the-swamp-princess.pdf');
+   assert.notEqual(await kitDownload.getAttribute('download'),null);
+   assert.ok((await page.request.get(origin+'/downloads/all-hail-the-swamp-princess.pdf')).ok());
+   for (const pic of await page.locator('article img[src^="/images/swamp-princess-"]').all()){
+     await pic.scrollIntoViewIfNeeded(); await pic.evaluate(img=>img.decode());
+   }
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
    await visit('/field-notes/credit-is-not-proximity/');
    const kaylaPortrait = page.locator('#kayla-portrait img');
    assert.equal(await kaylaPortrait.getAttribute('src'),'https://i.scdn.co/image/ab6761610000e5eba41cfb85251a8fabc8227339');
