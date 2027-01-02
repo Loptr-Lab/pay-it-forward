@@ -151,7 +151,9 @@ async function run(){
      assert.ok(portrait.x>=copy.x+copy.width&&portrait.width>=280,'Sterling portrait should sit beside the narration at desktop scale');
    }
    assert.equal(await page.locator('#career-gallery img').count(),4);
-   assert.equal(await page.getByRole('link',{name:'Support Doechii’s work'}).getAttribute('href'),'https://www.iamdoechii.com/');
+   assert.equal(await page.getByRole('link',{name:'Purchase her music · Capitol Store'}).getAttribute('href'),'https://shop.capitolmusic.com/collections/doechii');
+   assert.equal(await page.locator('#collaborations h3').count(),5);
+   assert.equal(await page.locator('#reaction-accountability li').count(),4);
    const journey=page.locator('#journey');
    await journey.getByRole('button',{name:/Begin in 2022/}).click();
    assert.match(await journey.locator('#journey-scene-title').innerText(),/2022/);
