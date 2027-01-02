@@ -47,14 +47,14 @@ async function run() {
               sideBySide:a.left>=c.right-2,
               overflow:document.documentElement.scrollWidth>innerWidth+2,
               clipped:[...kit.querySelectorAll("h3,p,li,a")].filter(el=>el.clientWidth>0&&el.scrollWidth>el.clientWidth+2).length,
-              readingFlows:[...document.querySelectorAll(".editorial-reading-flow")].map(el=>({width:el.clientWidth,parent:el.parentElement.clientWidth,scroll:el.scrollWidth,overflow:el.scrollWidth>el.clientWidth+2,columns:getComputedStyle(el).columnCount,minimum:getComputedStyle(el).columnWidth})),
+              readingFlows:[...document.querySelectorAll(".editorial-reading-flow")].map(el=>({width:el.clientWidth,parent:el.parentElement.clientWidth,usableParent:el.parentElement.clientWidth-parseFloat(getComputedStyle(el.parentElement).paddingLeft)-parseFloat(getComputedStyle(el.parentElement).paddingRight),scroll:el.scrollWidth,overflow:el.scrollWidth>el.clientWidth+2,columns:getComputedStyle(el).columnCount,minimum:getComputedStyle(el).columnWidth})),
               download:kit.querySelector('a[download]')?.getAttribute("href"),
               buttonsOutsideCopy:!!document.getElementById("15-for-5").querySelector(":scope > .pilot-actions"),
               copyParagraphs:copy.querySelectorAll("p").length
             };
           });
           assert.ok(!arrangement.overflow && !arrangement.clipped,label+" kit reflow");
-          assert.ok(arrangement.readingFlows.length>=5 && arrangement.readingFlows.every(f=>!f.overflow),label+" wide-format reading flows");
+          assert.ok(arrangement.readingFlows.length>=5 && arrangement.readingFlows.every(f=>!f.overflow && Math.abs(f.width-f.usableParent)<=3),label+" wide-format reading flows");
           assert.equal(arrangement.download,"/downloads/all-hail-the-swamp-princess.pdf");
           assert.equal(arrangement.copyParagraphs,2);
           assert.ok(arrangement.buttonsOutsideCopy);

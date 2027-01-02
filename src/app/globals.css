@@ -421,10 +421,10 @@ main :where(p, li, figcaption, blockquote, dd, dt, td, th):not(:where(nav *, foo
   column-gap: clamp(1.25rem, 3vw, 2.5rem);
   margin-block: 1rem 1.25rem;
 }
-.editorial-reading-flow > p { margin-block: 0 1em; }
+.editorial-reading-flow > p { break-inside: avoid; margin-block: 0 1em; }
 .editorial-reading-flow > li { break-inside: avoid; margin-block: 0 .65em; }
 .editorial-article .editorial-reading-flow > li + li { margin-block-start: 0; }
-.editorial-spread :is(ol, ul).editorial-reading-flow { padding-inline-start: 1.5em; }
+.editorial-spread .editorial-card > :is(ol, ul).editorial-reading-flow { max-inline-size: none; padding-inline-start: 1.5em; }
 .editorial-spread .editorial-card > .editorial-reading-close { max-inline-size: none; }
 
 
